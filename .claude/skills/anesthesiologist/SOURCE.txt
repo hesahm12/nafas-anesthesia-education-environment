@@ -1,0 +1,5 @@
+Source: https://github.com/K-Dense-AI/scientific-agents
+Commit: 98c7fae46648724e1a43a1f2b207b0c82fcc462e
+License: MIT
+Installed: 2026-12-24
+Changes: none; license file copied in from repo root

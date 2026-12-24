@@ -1,0 +1,5 @@
+Source: https://github.com/Premansh12/med-mentor
+Commit: 4c90217448409a7a4bec4c46bbc38ae3fcda3bc7
+License: GPL-3.0
+Installed: 2026-12-24
+Changes: bin/, package.json and banner image omitted; text unmodified
