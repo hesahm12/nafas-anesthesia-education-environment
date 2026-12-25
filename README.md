@@ -1,6 +1,6 @@
 # nafas-anesthesia-education-environment
 
-Anesthesia residency training. The project and its pages are in English. Days 1 and 2 and the chat trainer also teach in Egyptian Arabic.
+Anesthesia residency training. The project and its pages are in English. Days 1 to 3 and the chat trainer also teach in Egyptian Arabic.
 
 Education only. All cases are fictional. Simulation performance never authorises independent patient care. Never add patient data to this repository.
 
@@ -11,9 +11,10 @@ Education only. All cases are fictional. Simulation performance never authorises
   - `anesthesiologist`, `clinical-case-simulator`, `med-mentor`: third-party, see `THIRD_PARTY.md`
 - `day1-simulator/index.html`: Day 1 page with machine parts, six picture scenarios, pre-use check, five equipment failures and an error notebook. `ar.html` is the Egyptian Arabic version. `photos/` holds AI-generated equipment pictures (made with Higgsfield), not photographs of real devices. Opened from here it saves in the browser only. The hosted copy is private: https://claude.ai/artifact/NDGM49DcUbUSiFNR6PFpUX
 - `day2-simulator/index.html`: gas supply and vaporisers, with an oxygen cylinder calculator, a vaporiser lab and six cases. One file, with an English and Arabic switch. Its pictures are AI-generated too. Hosted copy, private: https://claude.ai/artifact/ViSk9nJq8CaDGJL9sj6Ur9
+- `day3-simulator/index.html`: breathing systems and CO2 absorption. A machine connected to a patient with moving gas, faults, a live CO2 trace, low flow and Mapleson calculators, and six cases. English and Arabic switch. AI-generated pictures. Hosted copy, private: https://claude.ai/artifact/NGUJ4kR1UCVshXuzqKanH9
 - `project-overview/index.html`: what is built and a proposed six-month plan, for showing the project to others
 - `simulators/fetch.sh`: downloads four reviewed third-party simulators at pinned commits
-- `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js [output folder] [ar.html]`, `node tests/check_day2.js [output folder]` (need Playwright)
+- `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js [output folder] [ar.html]`, `node tests/check_day2.js [output folder]`, `node tests/check_day3.js [output folder]` (need Playwright)
 
 ## Third-party simulators
 
