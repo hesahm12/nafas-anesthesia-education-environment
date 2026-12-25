@@ -13,6 +13,7 @@ Education only. All cases are fictional. Simulation performance never authorises
 - `day2-simulator/index.html`: gas supply and vaporisers, with an oxygen cylinder calculator, a vaporiser lab and six cases. One file, with an English and Arabic switch. Its pictures are AI-generated too. Hosted copy, private: https://claude.ai/artifact/ViSk9nJq8CaDGJL9sj6Ur9
 - `day3-simulator/index.html`: breathing systems and CO2 absorption. A machine connected to a patient with moving gas, faults, a live CO2 trace, low flow and Mapleson calculators, and six cases. English and Arabic switch. AI-generated pictures. Hosted copy, private: https://claude.ai/artifact/NGUJ4kR1UCVshXuzqKanH9
 - `day4-simulator/index.html`: capnography and pulse oximetry. A live monitor inside a realistic picture, eleven wave patterns, an apnoea comparison, the oxygen dissociation curve and six cases. English and Arabic switch. AI-generated picture. Hosted copy, private: https://claude.ai/artifact/6gSz3Z35kSSbJxcQiu3DrE
+- `AGENTS.md`: how several AI assistants share this project
 - `project-overview/index.html`: what is built and a proposed six-month plan, for showing the project to others
 - `simulators/fetch.sh`: downloads four reviewed third-party simulators at pinned commits
 - `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js [output folder] [ar.html]`, `node tests/check_day2.js [output folder]`, `node tests/check_day3.js [output folder]`, `node tests/check_day4.js [output folder]` (need Playwright)
