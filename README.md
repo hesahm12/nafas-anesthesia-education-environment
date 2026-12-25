@@ -1,6 +1,6 @@
 # nafas-anesthesia-education-environment
 
-Anesthesia residency training: Egyptian Arabic explanations, English medical terms.
+Anesthesia residency training. The project and its pages are in English. Day 1 and the chat trainer also teach in Egyptian Arabic.
 
 Education only. All cases are fictional. Simulation performance never authorises independent patient care. Never add patient data to this repository.
 
@@ -9,9 +9,10 @@ Education only. All cases are fictional. Simulation performance never authorises
 - `.claude/skills/`: four skills that Claude Code loads when it opens this repository
   - `anesthesia-or-trainer`: virtual shifts, vivas, error notebook and 1/3/7/14-day review. Start with "Start Day 1".
   - `anesthesiologist`, `clinical-case-simulator`, `med-mentor`: third-party, see `THIRD_PARTY.md`
-- `day1-simulator/index.html`: Day 1 page with machine parts, pre-use check, five equipment failures and an error notebook. Opened from here it saves in the browser only. The hosted copy is private: https://claude.ai/artifact/NDGM49DcUbUSiFNR6PFpUX
+- `day1-simulator/index.html`: Day 1 page with machine parts, six picture scenarios, pre-use check, five equipment failures and an error notebook. `ar.html` is the Egyptian Arabic version. `photos/` holds AI-generated equipment pictures (made with Higgsfield), not photographs of real devices. Opened from here it saves in the browser only. The hosted copy is private: https://claude.ai/artifact/NDGM49DcUbUSiFNR6PFpUX
+- `project-overview/index.html`: what is built and a proposed six-month plan, for showing the project to others
 - `simulators/fetch.sh`: downloads four reviewed third-party simulators at pinned commits
-- `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js` (needs Playwright)
+- `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js [output folder] [ar.html]` (needs Playwright)
 
 ## Third-party simulators
 

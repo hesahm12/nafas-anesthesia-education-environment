@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>أول يوم في العمليات</title>
+<meta name="claude:search" content="Interactive anesthesia machine trainer in Egyptian Arabic with English terms. Tap parts of a realistic anesthesia workstation picture, take a recognition quiz, tick a pre-use check, answer six picture scenarios by tapping a numbered part, manage five simulated equipment failures on a live monitor, and review mistakes at 1, 3, 7 and 14 days. Teal operating room look. Also: anesthesia simulator, equipment failure drill.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a2224);--ink:light-dark(#10292b,#e9f4f3);--soft:light-dark(#e3f0ef,#123437);--line:light-dark(#9dbfbe,#2f5b5e);--teal:#0c4c50;--hot:#e4502a;--hotink:light-dark(#b23413,#ff9474)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.25;margin:0}
+h1{font-size:clamp(30px,5vw,44px)}h2{font-size:22px}h3{font-size:18px}
+p{margin:8px 0;max-width:68ch}
+.pad{padding-inline:max(4vw,16px)}
+header{background:var(--teal);color:#fff;padding-block:22px 14px}
+header p{margin:6px 0 14px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 16px/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer;text-align:start}
+nav button{background:transparent;color:#fff;border-color:#6fa3a4}
+nav button[aria-pressed=true]{background:#fff;color:#0c4c50;border-color:#fff}
+button:focus-visible,[data-p]:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;padding-block:22px 36px;max-width:1300px;margin:auto;align-items:start}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}}
+#rig{width:100%;height:auto;display:block;background:var(--soft);border-radius:10px}
+#rig text{font:700 30px Arial,sans-serif;fill:#fff;text-anchor:middle}#tags{pointer-events:none}#tags circle{fill:#c23f1b;stroke:#fff;stroke-width:4}#tags .sel circle{fill:#0c4c50}
+[data-p]{cursor:pointer}[data-p] .b{fill:#fff0;stroke:#fff0;stroke-width:7}[data-p]:hover .b{stroke:#fff}[data-p].on .b{stroke:var(--hot);fill:#e4502a22}[data-p]:focus-visible{outline:0}[data-p]:focus-visible .b{stroke:#ffd23f}
+.mon{background:#071517;color:#fff;border-radius:10px;padding:12px;direction:ltr;margin-bottom:14px}
+.mon svg{display:block;width:100%;height:92px;overflow:hidden}
+.mon line{stroke:#7fa3a4;stroke-width:1.5;stroke-dasharray:5 5}
+@media(max-width:860px){main.f>:first-child{display:none}}
+.mon path{fill:none;stroke:#ffe14d;stroke-width:2.5}
+#wave{animation:go 3.2s linear infinite}@keyframes go{to{transform:translateX(-80px)}}
+@media(prefers-reduced-motion:reduce){#wave{animation:none}}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px 10px;margin-top:8px}
+.nums div{font:400 13px/1.3 Arial,sans-serif;color:#bcd3d3}.nums b{display:block;font:700 23px/1.2 Arial,sans-serif;color:#fff}.nums .bad b{color:#ff8a66}
+.opts{display:grid;gap:8px;margin-top:12px}
+.say{border:1.5px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:12px;background:var(--soft)}
+.say b{color:var(--hotink)}
+.go{background:var(--hot);border-color:var(--hot);color:#fff;background:#c23f1b}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer}
+input[type=checkbox]{width:24px;height:24px;flex:none;margin:2px 0;accent-color:#c23f1b}
+.item{padding:12px 0;border-bottom:1px solid var(--line)}
+.sub{font-size:14px}
+main.q #panel{order:-1}@media(min-width:861px){main.q #panel{order:0}}
+.key{direction:ltr;display:flex;flex-wrap:wrap;gap:4px 18px;background:#071517;color:#fff;border-radius:8px;padding:8px 14px;font:700 17px/1.5 Arial,sans-serif}.key .bad{color:#ff8a66}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+figure{margin:0}figure svg{display:block;width:100%;height:auto;background:#e3f0ef;border-radius:8px}figure text{font:700 13px Arial,sans-serif;fill:#10292b;text-anchor:middle;direction:ltr}
+figcaption{font-size:15px;line-height:1.55;margin-top:6px}
+.shot{display:block;width:100%;height:auto;border-radius:10px;margin:14px 0 18px}
+header a{color:#fff;display:inline-block;padding:8px 0}
+footer{background:var(--teal);color:#fff;padding-block:18px 26px;font-size:14px}footer a{color:#fff}
+</style>
+</head>
+<body>
+<header class="pad"><h1>أول يوم في العمليات</h1>
+<p>دوس على أي جزء في الجهاز، اتعلّمه، وبعدين اتعامل معاه لما يعطل.</p>
+<a href="index.html" lang="en">English</a>
+<nav id="tabs"></nav></header>
+<main class="pad">
+<section aria-label="جهاز التخدير">
+<svg id="rig" viewBox="0 0 1400 1050" role="group" aria-label="Anesthesia machine">
+<image href="photos/machine.jpg" width="1400" height="1050"/>
+<g data-p="pipe"><path class="b" d="M125 298h66l18 125 55 85 50-12v36l-58 18-75-62-45-135z"/></g>
+<g data-p="cyl"><rect class="b" x="212" y="622" width="164" height="424" rx="12"/></g>
+<g data-p="gauge"><rect class="b" x="404" y="216" width="140" height="80" rx="12"/></g>
+<g data-p="flow"><rect class="b" x="424" y="306" width="108" height="238" rx="12"/></g>
+<g data-p="vap"><rect class="b" x="562" y="260" width="106" height="220" rx="12"/></g>
+<g data-p="bellows"><rect class="b" x="670" y="404" width="108" height="144" rx="12"/></g>
+<g data-p="scav"><path class="b" d="M764 736l66 22 60 70 48 92v82l-54 26-16-36 32-34-10-70-36-60-34-42-56-14z"/></g>
+<g data-p="circuit"><path class="b" d="M518 648l44-6 126 152 20-152h36l4 98-18 110 58 70 40-40 4-180h56v160l-34 100-62 32-62-22-38-70-6-30-86-136-82-44z"/></g>
+<g data-p="valves"><ellipse class="b" cx="508" cy="601" rx="62" ry="38"/><ellipse class="b" cx="783" cy="587" rx="58" ry="36"/></g>
+<g data-p="flush"><circle class="b" cx="785" cy="652" r="26"/></g>
+<g data-p="apl"><rect class="b" x="634" y="572" width="78" height="56" rx="12"/></g>
+<g data-p="bag"><ellipse class="b" cx="945" cy="620" rx="58" ry="130"/></g>
+<g data-p="lime"><rect class="b" x="468" y="694" width="152" height="176" rx="12"/></g>
+<g data-p="mon"><rect class="b" x="874" y="90" width="248" height="228" rx="12"/></g>
+<g data-p="suct"><rect class="b" x="1068" y="416" width="178" height="186" rx="12"/></g>
+<g data-p="ambu"><rect class="b" x="1118" y="596" width="280" height="126" rx="12"/></g>
+<g id="tags"></g>
+</svg>
+<p class="sub">صورة تعليمية متولّدة بالـ AI. الجهاز الحقيقي هيختلف في الترتيب والتفاصيل.</p>
+</section>
+<section id="panel" aria-live="polite"></section>
+</main>
+<footer class="pad"><p>للتعليم بس، وكل الحالات خيالية. نجاحك في المحاكاة مش تصريح إنك تشتغل لوحدك مع مريض: لازم إشراف مباشر واعتماد عملي. بروتوكول المستشفى ودليل الجهاز دايمًا الأول.</p>
+<p>المراجع: <a href="https://doi.org/10.1111/j.1365-2044.2012.07163.x">AAGBI, Checking Anaesthetic Equipment 2012</a> (تحت المراجعة)، <a href="https://www.apsf.org/article/new-guidelines-available-for-pre-anesthesia-checkout/">ASA pre-anesthesia checkout 2008</a>، <a href="https://vam.anest.ufl.edu/hypoxicpipediscussion2.html">UF Virtual Anesthesia Machine</a>. اتراجعت من ملخصات البحث، فارجع للنص الأصلي.</p></footer>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// id, English name, function, what goes wrong
+const P=[
+['pipe','O2 pipeline','بيوصّل O2 من شبكة المستشفى للجهاز','لو الضغط وقع، افتح الـ backup cylinder. لو الغاز نفسه غلط (crossover)، لازم كمان تفصل الخرطوم من الحيطة.'],
+['cyl','Backup O2 cylinder','مصدر O2 احتياطي على الجهاز لو الشبكة فشلت','بيتقفل بعد الفحص، عشان ما يفضاش من غير ما تاخد بالك.'],
+['gauge','Pressure gauges','بتعرض ضغط الشبكة والأسطوانة','الضغط الطبيعي مش دليل إن الغاز O2. الدليل هو الـ O2 analyser.'],
+['flow','Flowmeters','بتحدد كمية الـ fresh gas من كل غاز','اتأكد إن الـ hypoxic guard شغال: ما ينفعش تدي N2O من غير O2 كفاية.'],
+['vap','Vaporiser','بيضيف تركيز محسوب من الـ volatile agent للغاز','راجع إنه راكب صح، ومليان، وغطا الملء مقفول. لو مش راكب صح ممكن يعمل leak.'],
+['flush','O2 flush','بيدخّل O2 بتدفق عالي جدًا من غير ما يعدي على الـ vaporiser','استخدامه في الـ inspiration مع الـ ventilator ممكن يعمل barotrauma، وبيخفف الـ volatile.'],
+['bellows','Ventilator bellows','بيدفع النفس للمريض أوتوماتيك','الـ bellows الصاعد اللي ما بيرجعش يتملي معناه غالبًا leak أو disconnection.'],
+['valves','Unidirectional valves','بتخلي الغاز يمشي في اتجاه واحد جوه الـ circle','لو صمام علّق مفتوح، المريض يعيد تنفس CO2.'],
+['apl','APL valve','بيتحكم في أقصى ضغط وإنت بتعمل manual ventilation','لو سيبته مقفول، الضغط يعلى بسرعة: خطر barotrauma ووقوع الـ cardiac output.'],
+['bag','Reservoir bag','بتخزن الغاز وبتهوّي بيها المريض بإيدك','إيدك هنا monitor: بتحس الـ compliance والـ leak ونَفَس المريض.'],
+['circuit','Breathing circuit و Y-piece','بيوصّل الغاز للمريض ويرجّعه','أشهر مكان للـ disconnection. اتبعه بإيدك من المريض للجهاز.'],
+['lime','Soda lime (CO2 absorber)','بيشيل الـ CO2 من الغاز الراجع','لما يخلص، الـ inspired CO2 يعلى. اللون بيساعد، بس الـ capnogram أهم.'],
+['scav','Scavenging','بيسحب الغازات الزيادة بره الأوضة','بيحمي الفريق من التعرّض للـ volatile والـ N2O.'],
+['mon','Patient monitor','بيعرض SpO2 و ECG و NIBP و capnography','اظبط حدود الـ alarms قبل كل حالة. الشاشة ما بتغنيش عن عينك على المريض.'],
+['suct','Suction','بيشفط الإفرازات والقيء من مجرى الهوا','لازم يبقى شغال وفي متناول إيدك قبل الـ induction.'],
+['ambu','Self-inflating bag','بتهوّي المريض حتى لو الجهاز كله وقف','أول حاجة تتأكد منها كل يوم، ومعاها مصدر O2 مستقل.']];
+const by=Object.fromEntries(P.map(p=>[p[0],p]));
+const N={hr:76,spo2:99,et:36,fico2:0,fio2:50,paw:18,pipe:4.1,cap:'n'};
+const F=[
+{t:'الضغط بيقع',c:'مريض خيالي، 45 سنة، تحت general anesthesia. فجأة alarm: O2 supply pressure low.',end:'المريض أمان على الأسطوانة. احسب الوقت الباقي، بلّغ الصيانة، واتفقوا مع الجراح على خطة.',s:[
+{id:'f1a',v:{pipe:1.2,fio2:48},q:'الـ pipeline pressure واقع. أول خطوة؟',o:['افتح الـ backup O2 cylinder بالكامل واطلب مساعدة','زوّد الـ volatile','اقفل صوت الـ alarm وراقب','ابعت الـ cylinder للصيانة'],w:'محتاج مصدر O2 بديل فورًا. افتحها بالكامل، وبص على الـ FiO2 عشان تتأكد إن فيه O2 واصل فعلًا.'},
+{id:'f1b',v:{pipe:0,fio2:50},q:'الأسطوانة شغالة. إزاي تخليها تكفي أطول؟',o:['قلّل الـ fresh gas flow، وهوّي يدوي لو الـ ventilator بيشتغل بـ O2','زوّد الـ fresh gas flow لـ 10 L/min','استخدم الـ O2 flush كل نفس','افتح الـ N2O مكان الـ O2'],w:'الـ ventilator اللي بيشتغل بـ O2 ممكن يخلّص أسطوانة E (حوالي 600 L) في ساعة أو أقل.'}]},
+{t:'الشاشة بتقول ضغط طبيعي',c:'بعد صيانة في شبكة الغازات، الـ FiO2 بينزل مع إنك فاتح O2 بس. الـ pipeline pressure طبيعي.',end:'وصلت O2 حقيقي من مصدر معروف. ما ترجعش للشبكة غير لما تتفحص رسميًا، وبلّغ كل الأوض.',s:[
+{id:'f2a',v:{fio2:14,spo2:91,hr:96},q:'إيه أخطر تفسير لازم تتصرف على أساسه؟',o:['Pipeline crossover: الغاز اللي جاي من الشبكة مش O2','الـ soda lime خلص','الـ APL valve مقفول','المريض نايم زيادة'],w:'ضغط طبيعي مع FiO2 واقع معناه إن فيه غاز، بس مش O2. صدّق الـ analyser لحد ما يثبت العكس.'},
+{id:'f2b',v:{fio2:10,spo2:84,hr:112},q:'تعمل إيه دلوقتي؟',o:['افصل خرطوم الـ O2 من الحيطة وافتح الـ cylinder','افتح الـ cylinder بس','دوس O2 flush','غيّر الـ SpO2 probe'],w:'فتح الأسطوانة لوحدها مش كفاية: ضغط الشبكة أعلى من ضغط الأسطوانة بعد الـ regulator، فالغاز الغلط هيفضل داخل. والـ flush هيدخّل منه أكتر.'},
+{id:'f2c',v:{fio2:12,spo2:80,hr:118,pipe:0},q:'الـ FiO2 لسه ما طلعش. الخطوة الأضمن؟',o:['هوّي بـ self-inflating bag من أسطوانة O2 مستقلة، وكمّل التخدير IV','استنى دقيقتين','زوّد الـ tidal volume على نفس الجهاز','ابدأ تغيّر الـ soda lime'],w:'لما تشك في الجهاز، افصل المريض عنه. الأول oxygenation، وبعدين دوّر على السبب.'}]},
+{t:'الـ capnogram اختفى',c:'الجراح طلب تحريك الترابيزة. بعدها على طول الـ EtCO2 بقى خط مستقيم، والـ airway pressure صفر تقريبًا.',end:'الوصلة رجعت والموجة رجعت. ثبّت الـ circuit وراجعه بعد كل تحريك للمريض.',s:[
+{id:'f3a',v:{et:0,cap:'f',paw:1,spo2:98},q:'أرجح سبب؟',o:['Circuit disconnection','Bronchospasm','Malignant hyperthermia','الـ soda lime خلص'],w:'ضغط واقع مع capnogram مسطح بعد حركة: disconnection. في الـ bronchospasm الضغط بيعلى مش بيوقع.'},
+{id:'f3b',v:{et:0,cap:'f',paw:1,spo2:95,hr:88},q:'تتصرف إزاي؟',o:['بص على المريض والنبض، واتبع الـ circuit من المريض للجهاز ووصّله','اطلب ABG واستنى','زوّد الـ respiratory rate','غيّر الـ capnograph'],w:'ابدأ من المريض: الـ EtCO2 المسطح ممكن يكون cardiac arrest كمان. لو ما لقيتش المشكلة في ثواني، استخدم الـ self-inflating bag.'}]},
+{t:'الخط مش بيرجع للصفر',c:'حالة طويلة بـ low-flow anesthesia. لاحظت إن قاعدة الـ capnogram بتعلى.',end:'الـ inspired CO2 رجع صفر. غيّر الـ absorbent حسب تعليمات الجهاز.',s:[
+{id:'f4a',v:{fico2:7,et:47,cap:'r',hr:92},q:'الشكل ده معناه إيه؟',o:['Rebreathing: المريض بيتنفس CO2 تاني','Esophageal intubation','Circuit disconnection','Hyperventilation'],w:'المفروض الـ inspired CO2 يبقى صفر تقريبًا. لو القاعدة عليت: soda lime خلص، أو unidirectional valve مش بيقفل.'},
+{id:'f4b',v:{fico2:8,et:50,cap:'r',hr:96},q:'أسرع حل مؤقت؟',o:['زوّد الـ fresh gas flow','قلّل الـ fresh gas flow','اقفل الـ APL valve','وقّف الـ ventilator'],w:'التدفق العالي بيطرد الـ CO2 من الـ circle ويديك وقت تغيّر الـ soda lime. لو ما اتحسنش، فكّر في الصمامات.'}]},
+{t:'ضغط عالي',c:'المريض intubated. الـ peak airway pressure طلع 42 والـ capnogram بقى شكله shark fin.',end:'لقيت الأنبوبة متنية وعدلتها، والضغط رجع. لو ما كانتش هي، الخطوة الجاية bronchospasm و pneumothorax و endobronchial intubation.',s:[
+{id:'f5a',v:{paw:42,et:44,cap:'s',spo2:96,hr:98},q:'أول تصرف؟',o:['O2 100% وهوّي بإيدك وحِس الـ compliance، واطلب مساعدة','زوّد الـ tidal volume','ارفع حد الـ pressure alarm','استنى الجراح يخلّص'],w:'الـ manual ventilation بيأكد إن المشكلة حقيقية وبيديك feedback بإيدك.'},
+{id:'f5b',v:{paw:42,et:46,cap:'s',spo2:94,hr:102},q:'الـ bag ناشفة. تفحص إيه الأول؟',o:['الأنبوبة: تنية أو عض أو انسداد، ومرّر suction catheter','الـ scavenging','الـ NIBP cuff','مستوى الـ vaporiser'],w:'امشي بالترتيب: circuit، بعدين tube، بعدين المريض. لو الـ catheter ما عداش، الانسداد في الأنبوبة.'}]}];
+const C=[['ambu','Self-inflating bag شغالة ومعاها مصدر O2 مستقل'],['gauge','الكهربا والبطارية والـ self-test بتاع الشركة'],['pipe','Tug test لخراطيم الغاز، والـ pressures طبيعية'],['cyl','الـ cylinder فيها O2 كفاية، وبعدين اقفلها'],['flow','Flowmeters و hypoxic guard و O2 analyser و O2 failure alarm'],['suct','Suction قوي وفي متناول إيدك'],['vap','Vaporisers راكبة ومليانة وغطا الملء مقفول'],['valves','الـ valves بتتحرك، ومفيش leak أو انسداد في الـ circuit'],['lime','Soda lime لونه سليم'],['apl','الـ APL valve بيفتح ويقفل'],['bellows','الـ ventilator شغال على test lung'],['scav','Scavenging متوصّل'],['mon','Monitors شغالة وحدود الـ alarms مظبوطة'],['bag','Two-bag test في الآخر، ويتكرر فحص الـ breathing system قبل كل حالة']];
+// Picture lesson. a: part to tap, k: readings [text, abnormal], w: lesson, do: steps, f: photo, p: optional drawings [svg, caption]
+const cap=(y,d)=>`<path d="M12 104h176" stroke="#567" stroke-dasharray="5 5"/><text x="26" y="120">0</text><path d="${d}" fill="none" stroke="#8a5a00" stroke-width="4"/>`,
+G=[
+{id:'v1',f:'ambu',a:'ambu',c:'الماكينة كلها وقفت: لا كهربا ولا غاز. المريض نايم ومش بيتنفس لوحده.',k:[['Machine OFF',1],['Gas flow 0',1]],q:'أنهي رقم تهوّي بيه المريض؟',o:['bag','bellows','flush'],
+w:'الـ self-inflating bag بترجع لشكلها لوحدها، فمش محتاجة الماكينة. الـ reservoir bag بتتملي من غاز الماكينة، فلو الغاز وقف هتفضى.',
+do:['نادي على مساعدة بدري.','وصّل الـ self-inflating bag بمصدر O2 مستقل. من غيره المريض بياخد هوا الأوضة، حوالي 21% O2.','كمّل التخدير IV، لأن الـ volatile وقف مع الماكينة.']},
+{id:'v2',f:'cylinder',a:'cyl',c:'الماكينة شغالة والمريض مستقر، بس ضغط الأكسجين اللي جاي من الحيطة بيقع.',k:[['O2 pipe 1.2 bar',1],['SpO2 99%'],['FiO2 48%']],q:'أنهي رقم هو مصدر الأكسجين الاحتياطي اللي هتفتحه؟',o:['flush','flow','pipe'],
+w:'الـ backup O2 cylinder هي الخزان الاحتياطي على الماكينة. افتحها بالكامل، واتأكد من الـ FiO2.',
+do:['افتح الـ cylinder بالكامل ونادي على مساعدة.','بص على الـ FiO2 عشان تتأكد إن O2 واصل فعلًا.','قلّل الـ fresh gas flow، وهوّي يدوي لو الـ ventilator بيشتغل بـ O2.','بلّغ الصيانة.']},
+{id:'v3',f:'pipeline',a:'pipe',c:'بعد صيانة في شبكة الغازات، الـ FiO2 بينزل مع إن ضغط الشبكة طبيعي. يعني فيه غاز داخل، بس غالبًا مش O2. فتحت الـ cylinder، والـ FiO2 لسه بينزل.',k:[['FiO2 14%',1],['O2 pipe 4.1 bar'],['SpO2 91%',1]],q:'أنهي رقم لازم تفصله من الحيطة؟',o:['cyl','gauge','scav'],
+w:'ده pipeline crossover. ضغط الشبكة أعلى من ضغط الـ cylinder بعد الـ regulator، فالغاز الغلط بيفضل داخل لحد ما تفصل الخرطوم.',
+do:['افصل خرطوم الـ O2 من الحيطة، وسيب الـ cylinder مفتوحة.','لو الـ FiO2 ما طلعش فورًا، هوّي بـ self-inflating bag من O2 مستقل.','ما تدوسش O2 flush والخرطوم متوصّل: هيدخّل من الغاز الغلط أكتر.','بلّغ كل أوض العمليات.']},
+{id:'v4',f:'circuit',a:'circuit',c:'حرّكوا ترابيزة العمليات. بعدها على طول الـ capnogram بقى خط مسطح والضغط وقع. النبض موجود.',k:[['EtCO2 0',1],['Paw 1',1],['SpO2 98%'],['HR 78']],q:'أنهي رقم تتبعه بإيدك الأول؟',o:['lime','vap','scav'],
+w:'ضغط واقع مع capnogram مسطح بعد حركة: غالبًا circuit disconnection. امشي بإيدك من المريض للماكينة لحد ما تلاقي الوصلة.',
+do:['بص على المريض والنبض: الـ EtCO2 المسطح ممكن يكون cardiac arrest.','اتبع الـ circuit من المريض للماكينة ووصّله.','لو ما لقيتش الفصل فورًا، هوّي بـ self-inflating bag.']},
+{id:'v5',f:'sodalime',a:'lime',c:'عملية طويلة بـ low flow. قاعدة الـ capnogram بتعلى ومش بترجع للصفر. الصمامات بتتحرك طبيعي، بس الحبيبات اللي بتشيل الـ CO2 لونها اتغير.',k:[['FiCO2 7',1],['EtCO2 47',1],['SpO2 98%']],q:'أنهي رقم خلص ومحتاج يتغير؟',o:['vap','bellows','suct'],
+w:'الـ soda lime بتشيل الـ CO2 من الغاز الراجع. لما تخلص، المريض يتنفس CO2 تاني (rebreathing) وقاعدة الـ capnogram تعلى.',
+do:['زوّد الـ fresh gas flow كحل مؤقت سريع.','غيّر الـ absorbent حسب تعليمات الجهاز.','لو ما اتحسنش، راجع الـ unidirectional valves.'],
+p:[[cap(0,'M12 88h8l6-56 28-5 6 61h26l6-56 28-5 6 61h26l6-56 26-5'),'القاعدة فوق الصفر: rebreathing.'],[cap(0,'M12 104h8l6-68 28-5 6 73h26l6-68 28-5 6 73h26l6-68 26-5'),'القاعدة رجعت للصفر: طبيعي.']]},
+{id:'v6',f:'apl',a:'apl',c:'بتهوّي المريض بإيدك بالـ reservoir bag. الـ bag بتتنفخ وتنشف، والضغط بيعلى وما بينزلش بين الأنفاس.',k:[['Paw 38, rising',1],['SpO2 97%'],['BP 88/50',1]],q:'أنهي صمام لازم تفتحه؟',o:['valves','flush','gauge'],
+w:'الـ APL valve بيخرّج الغاز الزيادة وإنت بتهوّي يدوي. لو مقفول، الضغط بيتراكم: خطر barotrauma ووقوع الـ cardiac output.',
+do:['افتح الـ APL valve فورًا وراقب الضغط والـ BP.','لو الضغط ما نزلش، افصل المريض عن الـ circuit وهوّي بـ self-inflating bag.','بعدها دوّر على انسداد في الـ circuit أو الأنبوبة أو سبب في المريض.']}];
+const NUM={pipe:[225,490],cyl:[300,900],gauge:[475,222],flow:[530,330],vap:[617,440],flush:[785,704],bellows:[724,424],valves:[508,560],apl:[673,556],bag:[945,620],circuit:[765,960],lime:[545,780],scav:[918,890],mon:[1090,110],suct:[1122,480],ambu:[1290,650]},no=id=>P.findIndex(p=>p[0]===id)+1;
+const Q={};F.forEach(f=>f.s.forEach(s=>Q[s.id]={q:f.c+' '+s.q,o:s.o,w:s.w}));
+G.forEach(g=>Q[g.id]={q:g.c+' '+g.q.replace('أنهي رقم','أنهي جزء'),o:[g.a,...g.o].map(x=>by[x][1]),w:g.w});
+P.forEach((p,i)=>Q['p-'+p[0]]={q:'أنهي جزء ده: '+p[2]+'؟',o:[p,P[(i+3)%16],P[(i+7)%16],P[(i+11)%16]].map(x=>x[1]),w:p[3]});
+let S={tab:'learn',part:'ambu',find:null,n:0,ok:0,f:null,st:0,hit:0,checks:[],g:0,gd:0,gw:[]},E={},db=null,saveMsg='بحمّل الدفتر...';
+const day=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const GAP=[1,3,7,14],due=()=>Object.keys(E).filter(k=>Q[k]&&E[k].due&&E[k].due<=day(0));
+let line=Promise.resolve();
+const put=(k,e)=>{E[k]=e;try{localStorage.setItem('day1-errors',JSON.stringify(E))}catch{}
+ if(db)line=line.then(()=>db.doc('errors/'+k).set(e)).then(()=>{saveMsg='محفوظ في حسابك.'},()=>{saveMsg='الحفظ في حسابك فشل. النسخة على الجهاز ده بس.'}).then(()=>{const m=$('#save');if(m)m.textContent=saveMsg});tabs()};
+const miss=k=>put(k,{question:Q[k].q,lesson:Q[k].w,misses:(E[k]?.misses||0)+1,stage:0,due:day(1)});
+const T=[['learn','اتعرّف'],['pic','بالصور'],['find','امتحان الأجزاء'],['check','الفحص'],['fault','الأعطال'],['book','دفتر الأخطاء']];
+function tabs(){const d=due().length;$('#tabs').innerHTML=T.map(([k,n])=>`<button data-t="${k}" aria-pressed="${S.tab===k}">${n}${k==='book'&&d?' ('+d+')':''}</button>`).join('')}
+function mark(id){document.querySelectorAll('[data-p]').forEach(g=>g.classList.toggle('on',g.dataset.p===id));
+ const k=innerWidth<861?1.45:1;$('#tags').innerHTML=S.tab==='learn'||S.tab==='pic'?P.map((p,i)=>{const[x,y]=NUM[p[0]];return`<g class="${p[0]===id?'sel':''}"><circle cx="${x}" cy="${y}" r="${25*k}"/><text x="${x}" y="${y+11*k}" style="font-size:${30*k}px">${i+1}</text></g>`}).join(''):''}
+const shape={n:x=>`L${x+8} 78L${x+14} 24L${x+42} 17L${x+48} 78L${x+80} 78`,f:x=>`L${x+80} 78`,r:x=>`L${x+8} 60L${x+14} 18L${x+42} 11L${x+48} 60L${x+80} 60`,s:x=>`L${x+8} 78L${x+20} 50L${x+44} 10L${x+50} 78L${x+80} 78`};
+function monitor(v,drop=0){v={...N,...v};v.spo2-=drop;let d='M0 '+(v.cap==='r'?60:78);for(let i=0;i<16;i++)d+=shape[v.cap](i*80);
+ const c=[['HR',v.hr,v.hr>110],['SpO2 %',v.spo2,v.spo2<94],['EtCO2 mmHg',v.et,v.et<25||v.et>45],['FiCO2 mmHg',v.fico2,v.fico2>2],['FiO2 %',v.fio2,v.fio2<25],['Paw cmH2O',v.paw,v.paw>35||v.paw<5],['O2 pipe bar',v.pipe,v.pipe<3]];
+ return `<div class="mon"><svg viewBox="0 0 640 92" preserveAspectRatio="none" role="img" aria-label="Capnogram"><line x1="0" x2="640" y1="80" y2="80"/><g id="wave"><path d="${d}"/></g></svg><div class="nums">${c.map(([k,x,b])=>`<div class="${b?'bad':''}">${k}<b>${x}</b></div>`).join('')}</div></div>`}
+function ask(k,done){const q=Q[k],box=$('#ask');box.innerHTML=`<div class="opts">${mix(q.o.map((t,i)=>[t,i])).map(([t,i])=>`<button data-i="${i}">${esc(t)}</button>`).join('')}</div><div id="say"></div>`;
+ box.onclick=e=>{const b=e.target.closest('[data-i]');if(!b||b.disabled)return;done(b.dataset.i==='0',b)}}
+const say=(h,next,fn)=>{$('#say').innerHTML=`<div class="say">${h}${next?`<p><button class="go" id="next">${next}</button></p>`:''}</div>`;if(next)$('#next').onclick=fn};
+const lock=()=>document.querySelectorAll('[data-i]').forEach(b=>b.disabled=true);
+const V={
+learn(){const p=by[S.part];mark(S.part);$('#panel').innerHTML=`<h2>${no(p[0])}. ${p[1]}</h2><h3 style="margin-top:16px">بيعمل إيه</h3><p>${p[2]}.</p><h3 style="margin-top:16px">خد بالك</h3><p>${p[3]}</p><p><button class="go" id="next">الجزء اللي بعده</button></p>`;$('#next').onclick=()=>{S.part=P[(P.indexOf(p)+1)%16][0];draw()}},
+pic(){const g=G[S.g];
+ if(!g){mark();$('#panel').innerHTML=`<h2>${6-S.gw.length} من 6 من أول مرة</h2><p>${S.gw.length?'اللي غلطت فيه راح دفتر الأخطاء ومعاده بكرة.':'ممتاز. جرّب تبويب الأعطال: نفس الأفكار بقرارات أصعب.'}</p><button class="go" id="next">ابدأ من الأول</button>`;$('#next').onclick=()=>{S.g=S.gd=0;S.gw=[];draw()};return}
+ mark(S.gd?g.a:'');
+ $('#panel').innerHTML=`<p>موقف ${S.g+1} من 6</p><p>${g.c}</p><div class="key">${g.k.map(([t,b])=>`<span class="${b?'bad':''}">${t}</span>`).join('')}</div><h2 style="margin-top:14px">${g.q}</h2>`+(S.gd?`<div class="say"><b>صح: رقم ${no(g.a)}، ${by[g.a][1]}.</b> ${g.w}</div><img class="shot" src="photos/${g.f}.jpg" width="1200" height="900" alt="${by[g.a][1]}">${g.p?`<div class="pics">${g.p.map(([d,t])=>`<figure><svg viewBox="0 0 200 130" aria-hidden="true">${d}</svg><figcaption>${t}</figcaption></figure>`).join('')}</div>`:''}<h3>تعمل إيه بالترتيب</h3><ol>${g.do.map(t=>`<li>${t}</li>`).join('')}</ol><button class="go" id="next">${S.g<5?'الموقف اللي بعده':'النتيجة'}</button>`:'<p class="sub">دوس على الرقم في الصورة.</p><div id="say"></div>');
+ if(S.gd)$('#next').onclick=()=>{S.g++;S.gd=0;draw();$('#panel').scrollIntoView({block:'start'})}},
+find(){if(!S.find){S.find=mix(P.map(p=>p[0]));S.n=S.ok=0}mark();
+ if(S.n>=16){$('#panel').innerHTML=`<h2>${S.ok} من 16</h2><p>اللي غلطت فيه راح دفتر الأخطاء ومعاده بكرة.</p><button class="go" id="next">امتحان جديد</button>`;$('#next').onclick=()=>{S.find=null;draw()};return}
+ const p=by[S.find[S.n]];$('#panel').innerHTML=`<p>${S.n+1} من 16، الصح ${S.ok}</p><h2>دوس على الجزء ده في الصورة:</h2><p>${p[2]}.</p><div id="say"></div>`},
+check(){mark();$('#panel').innerHTML=`<h2>فحص بداية اليوم</h2><p>ملخّص تعليمي. قائمة مستشفاك ودليل الجهاز هما المرجع.</p>${C.map(([k,t],i)=>`<label><input type="checkbox" id="chk${i}" ${S.checks.includes(i)?'checked':''}><span>${t}</span></label>`).join('')}<p id="cnt"></p><button id="next">ابدأ من الأول</button>`;
+ const cnt=()=>$('#cnt').textContent=S.checks.length===14?'خلصت القائمة. في الحقيقة الـ senior بيراجعها معاك ويتسجل الفحص.':`اتعمل ${S.checks.length} من 14`;cnt();
+ $('#panel').onchange=e=>{const i=+e.target.id.slice(3);S.checks=S.checks.filter(x=>x!==i);if(e.target.checked){S.checks.push(i);mark(C[i][0])}cnt()};$('#next').onclick=()=>{S.checks=[];draw()}},
+fault(){mark();if(S.f===null){$('#panel').innerHTML=monitor({})+`<p>الخط المتقطع هو صفر CO2.</p><h2>اختار حالة</h2><div class="opts">${F.map((f,i)=>`<button data-f="${i}">${f.t}</button>`).join('')}</div>`;$('#panel').onclick=e=>{const b=e.target.closest('[data-f]');if(b){S.f=+b.dataset.f;S.st=S.hit=0;draw()}};return}
+ const f=F[S.f],s=f.s[S.st];if(!s){$('#panel').innerHTML=monitor({})+`<h2>المريض استقر</h2><p>${f.end}</p><p>${S.hit?'غلطات في الحالة دي: '+S.hit+'. هتلاقيها في دفتر الأخطاء.':'كل قراراتك كانت صح من أول مرة.'}</p><button class="go" id="next">حالة تانية</button>`;$('#next').onclick=()=>{S.f=null;draw()};return}
+ $('#panel').innerHTML=`<div id="m">${monitor(s.v)}</div><p>${f.c}</p><h2>${s.q}</h2><div id="ask"></div>`;let bad=0;
+ ask(s.id,(ok,b)=>{if(ok){lock();say(`<b>صح.</b> ${s.w}`,'كمّل',()=>{S.st++;draw()})}else{b.disabled=true;bad++;S.hit++;if(bad===1)miss(s.id);$('#m').innerHTML=monitor(s.v,Math.min(bad*3,9));say('<b>مش دي الخطوة.</b> المريض لسه في خطر. بص على الشاشة تاني وجرّب قرار غيره.')}})},
+book(){mark();const d=due(),all=Object.keys(E).filter(k=>Q[k]);if(d.length){const k=d[0];$('#panel').innerHTML=`<p>مراجعات النهارده: ${d.length}</p><h2>${Q[k].q}</h2><div id="ask"></div>`;
+ ask(k,ok=>{lock();const e={...E[k]};if(ok){e.stage++;e.due=e.stage<4?day(GAP[e.stage]):null}else{e.stage=0;e.misses++;e.due=day(1)}put(k,e);say(`<b>${ok?'صح.':'الإجابة: '+esc(Q[k].o[0])+'.'}</b> ${Q[k].w}<br>${e.due?'المراجعة الجاية: '+e.due:'خلصت الأربع مراجعات.'}`,'اللي بعده',draw)});return}
+ $('#panel').innerHTML=`<h2>دفتر الأخطاء</h2><p>كل غلطة بترجعلك بعد 1 و3 و7 و14 يوم. <span id="save">${saveMsg}</span></p>`+(all.length?all.sort((a,b)=>(E[a].due||'9')<(E[b].due||'9')?-1:1).map(k=>`<div class="item"><strong>${Q[k].q}</strong><p>${Q[k].w}</p><span class="sub">${E[k].due?'المراجعة الجاية: '+esc(E[k].due):'اتقنتها'}، غلطات: ${+E[k].misses||0}</span></div>`).join(''):'<p>لسه مفيش أخطاء. ابدأ امتحان الأجزاء أو الأعطال.</p>')}};
+function draw(){const o=$('#panel');o.onclick=o.onchange=null;$('main').classList.toggle('f',S.tab==='fault'||S.tab==='book');$('main').classList.toggle('q',S.tab==='pic');tabs();V[S.tab]()}
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){S.tab=b.dataset.t;draw()}};
+function tap(id){if(S.tab==='pic'){const g=G[S.g];if(!g||S.gd)return;
+  if(id===g.a){S.gd=1;draw();$('#panel .say').scrollIntoView({block:'nearest'})}
+  else{if(!S.gw.includes(g.id)){S.gw.push(g.id);miss(g.id)}mark(id);say(`<b>مش رقم ${no(id)}.</b> ده ${by[id][1]}: ${by[id][2]}. جرّب تاني.`);$('#say').scrollIntoView({block:'nearest'})}return}
+ if(S.tab==='find'){if(S.n>=16||$('#next'))return;const k=S.find[S.n],ok=k===id;mark(k);if(ok)S.ok++;else miss('p-'+k);say(`<b>${ok?'صح':'لأ، دي '+by[id][1]}.</b> المطلوب: ${by[k][1]}. ${by[k][3]}`,'اللي بعده',()=>{S.n++;draw()})}
+ else{S.part=id;S.tab='learn';draw()}}
+P.forEach((p,i)=>{const g=$(`[data-p=${p[0]}]`);g.setAttribute('tabindex',0);g.setAttribute('role','button');g.setAttribute('aria-label','جزء '+(i+1));g.onclick=()=>tap(p[0]);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tap(p[0])}}});
+try{E=JSON.parse(localStorage.getItem('day1-errors'))||{}}catch{}
+const start=s=>{if(s&&s.tab)S={...S,...s};draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
+const refresh=()=>{tabs();if(S.tab==='book'&&!$('#ask'))draw()};
+if(window.claude?.use)claude.use('db').then(async d=>{if(!d)throw 0;const r=await d.collection('errors').get();if(r.metadata?.fromCache&&!r.docs.length)throw 0;
+ const local=E,remote={};r.docs.forEach(x=>remote[x.id]=x.data());E={...local,...remote};db=d;saveMsg='محفوظ في حسابك.';for(const k in local)if(!remote[k])put(k,local[k]);refresh()}).catch(()=>{saveMsg='محفوظ على الجهاز ده بس.';refresh()});
+else{saveMsg='محفوظ على الجهاز ده بس.'}
+}
+</script>
+</body>
+</html>
