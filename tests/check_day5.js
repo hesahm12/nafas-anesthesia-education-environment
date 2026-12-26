@@ -1,0 +1,22 @@
+// node tests/check_day5.js [output folder]
+const {chromium}=require('playwright');(async()=>{
+const b=await chromium.launch(),u=require('url').pathToFileURL(require('path').join(__dirname,'../day5-simulator/index.html')).href,D=process.argv[2]||require('os').tmpdir(),errs=[];
+const ok=(c,m)=>{if(!c)throw Error(m);console.log('ok',m)};
+const mk=async(w,h,o)=>{const p=await(await b.newContext({viewport:{width:w,height:h},...o})).newPage();p.setDefaultTimeout(5000);p.on('pageerror',e=>errs.push(e.message));await p.goto(u,{waitUntil:'domcontentloaded'});await p.waitForTimeout(700);return p};
+const set=(p,id,v)=>p.$eval('#'+id,(e,v)=>{e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}))},v),txt=(p,s)=>p.$eval(s,e=>e.textContent),num=async(p,s)=>parseFloat(await txt(p,s));
+let p=await mk(1300,1050,{colorScheme:'light'});await p.screenshot({path:D+'/1.png'});
+const bel=()=>p.$eval('#bel',e=>+e.getAttribute('height')),span=async()=>{const h=[];for(let i=0;i<26;i++){h.push(await bel());await p.waitForTimeout(200)}return Math.max(...h)-Math.min(...h)};
+ok(await span()>50,'bellows move');await p.click('[data-k=vent][data-v="0"]');ok(await span()<1,'ventilator off: bellows stop');await p.waitForTimeout(5500);ok(await num(p,'#nC')===0&&(await txt(p,'#aT')).startsWith('NO CO2'),'ventilator off: CO2 alarm');
+p=await mk(1300,1050,{colorScheme:'light',reducedMotion:'reduce'});ok(await txt(p,'#run')==='Play','reduced motion starts paused');
+ok(await num(p,'#nC')===36&&!await txt(p,'#aT'),'normal live machine');await set(p,'rr',6);ok(await num(p,'#nC')>50,'slow ventilation raises CO2');await set(p,'rr',24);ok(await num(p,'#nC')<25,'fast ventilation lowers CO2');await set(p,'rr',12);await p.click('[data-v=b]');ok(await num(p,'#r-ppv')===20&&await num(p,'#nH')===114,'bleeding: fast heart and large swing');await p.screenshot({path:D+'/live-b.png'});
+await p.click('[data-t=learn]');const seen={};for(let i=0;i<12;i++){const k=await p.$eval('.seg [aria-pressed=true]',e=>e.dataset.p);seen[k]=[await txt(p,'#nH'),await txt(p,'#nA'),await txt(p,'#nM'),await txt(p,'#nC'),await txt(p,'#nN'),await txt(p,'#aT')];await(await p.$('.mon')).screenshot({path:D+`/w-${k}.png`});if(!i)await p.screenshot({path:D+'/2.png'});await p.click('#next')}
+console.log(JSON.stringify(seen));ok(Object.keys(seen).length===12,'twelve patterns');const bp=k=>seen[k][1].split('/').map(Number),mean=k=>parseInt(seen[k][2].slice(1));
+ok(bp('ok').join()==='120,70'&&!seen.ok[5],'normal has no alarm');ok(seen.pea[0]==='78'&&seen.pea[1]==='16','PEA: ECG rate without pressure');ok(seen.vf[5]==='VENTRICULAR FIBRILLATION','VF alarm');ok(seen.dia[0]==='214'&&seen.dia[1]==='120/70','diathermy: pressure normal');
+ok(bp('ovd')[0]<115&&Math.abs(mean('ovd')-91)<=2,'overdamped: systolic falls, mean kept');ok(bp('und')[0]>125&&bp('und')[1]<70&&Math.abs(mean('und')-mean('ok'))<=1,'underdamped: systolic overshoots, mean kept');
+await p.click('[data-t=lab]');ok(await txt(p,'#r-art')==='120/70'&&await txt(p,'#r-nb')==='120/70','level: true pressure');await set(p,'hgt',-10);ok(await num(p,'#r-err')===7.4,'10 cm low reads 7.4 high');await p.click('[data-v=und]');await p.click('[data-v=sm]');ok(await txt(p,'#r-nb')==='144/84','small cuff reads high');await p.screenshot({path:D+'/3.png',fullPage:true});await p.click('[data-v=ovd]');await set(p,'arm',10);ok(await num(p,'#r-nb')<144,'raised arm reads lower');await p.screenshot({path:D+'/3b.png',fullPage:true});
+await p.click('[data-t=case]');for(let i=0;i<6;i++){if(i===0)await p.click('[data-i="1"]');if(i===2)await p.screenshot({path:D+'/4.png'});await p.click('[data-i="0"]');await p.click('#next')}
+ok((await txt(p,'main h2')).startsWith('5 of 6'),'case score');
+await p.evaluate(()=>{const e=JSON.parse(localStorage['day5-errors']);e.c1.due='2020-01-01';localStorage['day5-errors']=JSON.stringify(e)});
+await p.reload();await p.click('[data-t=book]');await p.click('[data-i="0"]');await p.click('#next');ok((await txt(p,'main')).includes('Next review'),'notebook review reschedules');
+p=await mk(390,844,{colorScheme:'dark',reducedMotion:'reduce'});await p.click('#lang');for(const t of['live','learn','lab','case','book']){await p.click(`[data-t=${t}]`);await p.waitForTimeout(150);ok(await p.evaluate(()=>document.documentElement.scrollWidth)<=390,'Arabic phone width: '+t);if(t!=='book')await p.screenshot({path:D+`/m-${t}.png`,fullPage:true})}
+ok(!errs.length,'no page errors '+errs);await b.close()})().catch(e=>{console.error('FAIL',e.message);process.exit(1)})

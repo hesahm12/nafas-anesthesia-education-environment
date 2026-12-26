@@ -11,7 +11,7 @@ This skill was written as an interim trainer. It is not the learner's own `nafas
 ## Every session
 
 1. Run `python3 scripts/progress.py status` (path relative to this skill). It shows the current day, due reviews and open errors. If the learner uses the Day 1 web page, its notebook is separate: read it with the artifact database tools if they are available.
-2. Do due reviews first, then continue at the current day in `references/curriculum.md`. For Day 1 read `references/day1.md`, for Day 2 `references/day2.md`, for Day 3 `references/day3.md`, for Day 4 `references/day4.md`.
+2. Do due reviews first, then continue at the current day in `references/curriculum.md`. For Day 1 read `references/day1.md`, for Day 2 `references/day2.md`, for Day 3 `references/day3.md`, for Day 4 `references/day4.md`, for Day 5 `references/day5.md`.
 3. Read `references/safety.md` once per session.
 4. After each answer that shows an error, run `progress.py miss`. After each review, run `progress.py review`.
 5. End with three lines: what went well, what to fix, what is due next.

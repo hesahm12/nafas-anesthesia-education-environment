@@ -4,7 +4,7 @@ Claude, ChatGPT and Gemini cannot talk to each other directly. They share work t
 
 ## State
 
-Days 1 to 4 of the 42 teaching days are built. Next is Day 5: ECG, NIBP and arterial line. The full list is in `.claude/skills/anesthesia-or-trainer/references/curriculum.md`, and the facts and sources for each day are in `day1.md` to `day4.md` beside it.
+Days 1 to 5 of the 42 teaching days are built. Next is Day 6: airway assessment. The full list is in `.claude/skills/anesthesia-or-trainer/references/curriculum.md`, and the facts and sources for each day are in `day1.md` to `day5.md` beside it.
 
 ## Suggested roles
 
