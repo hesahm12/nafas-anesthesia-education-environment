@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Day 6: read the airway</title>
+<meta name="claude:search" content="Interactive lesson on airway assessment, in English with an Egyptian Arabic switch. A 3D open mouth lit by a torch the learner moves, with sliders for the tongue and mouth opening and a Mallampati quiz, a 3D head and neck that measures thyromental distance, a thousand-patient picture of how often bedside tests miss, six cases and a spaced review notebook. Teal operating room look. Also: airway exam simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a2224);--ink:light-dark(#10292b,#e9f4f3);--soft:light-dark(#e3f0ef,#123437);--line:light-dark(#9dbfbe,#2f5b5e);--bar:light-dark(#1c7d82,#2c969b);--hot:#e4502a;--hotink:light-dark(#b23413,#ff9474)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans","IBM Plex Sans Arabic",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alexandria,Arial,sans-serif;line-height:1.25;margin:0}
+h1{font-size:clamp(30px,5vw,44px)}h2{font-size:23px}h3{font-size:18px;margin-top:16px}
+p{margin:8px 0;max-width:68ch}
+header,main,footer{padding-inline:max(4vw,16px,calc((100vw - 1240px)/2))}
+header{background:#0c4c50;color:#fff;padding-block:22px 14px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button{font:600 16px/1.5 "IBM Plex Sans","IBM Plex Sans Arabic",Arial,sans-serif;min-height:44px;padding:8px 16px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer;text-align:start}
+button[aria-pressed=true]{background:#0c4c50;color:#fff;border-color:#0c4c50}
+header button{background:transparent;color:#fff;border-color:#6fa3a4}header button[aria-pressed=true]{background:#fff;color:#0c4c50;border-color:#fff}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}#lang{flex:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+main{padding-block:24px 40px;min-height:60vh}
+.cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:start}
+.photo{display:block;width:100%;height:auto;border-radius:10px}
+#rig{direction:ltr}#rig text{font:700 28px Arial,sans-serif;fill:#fff;text-anchor:middle}
+#rig g[data-p]{cursor:pointer}#rig .b{fill:#fff0;stroke:#fff0;stroke-width:5}#rig g:hover .b{stroke:#fff}#rig .on .b{stroke:var(--hot);fill:#e4502a22}#rig g:focus{outline:0}#rig g:focus-visible .b{stroke:#ffd23f}
+#rig circle.n{fill:#c23f1b;stroke:#fff;stroke-width:3}#rig .on circle.n{fill:#0c4c50}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.sub{font-size:14px}
+.key{direction:ltr;display:flex;flex-wrap:wrap;gap:4px 18px;background:#071517;color:#fff;border-radius:8px;padding:8px 14px;font:700 17px/1.5 Arial,sans-serif}.key .bad{color:#ff8a66}
+.opts{display:grid;gap:8px;margin-top:12px}button:disabled{opacity:.55;cursor:default}
+.say{border:1.5px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:12px;background:var(--soft)}.say b{color:var(--hotink)}
+.go{background:#c23f1b;border-color:#c23f1b;color:#fff}
+.lab{padding:0 0 30px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+label{display:block;font-weight:600;margin-top:14px}input[type=range]{width:100%;height:44px;accent-color:#c23f1b;display:block;direction:ltr}
+output{font-weight:600;color:var(--hotink)}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:12px 0}.res b{display:block;font:700 clamp(24px,4vw,36px)/1.15 Alexandria,Arial,sans-serif;color:var(--hotink);direction:ltr}.res div{font-size:15px;line-height:1.4}:dir(rtl)>.res b{text-align:right}
+.tank{height:26px;background:var(--soft);border-radius:6px;overflow:hidden;margin:6px 0 12px}.tank i{display:block;height:100%;background:var(--bar)}
+.item{padding:12px 0;border-bottom:1px solid var(--line)}
+footer{background:#0c4c50;color:#fff;padding-block:18px 26px;font-size:14px}footer a{color:#fff}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr);gap:18px}}
+.wide{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:start}
+.mon{display:block;width:100%;height:auto;background:#050d0f;border:10px solid #d5dcdc;border-radius:16px;margin-top:12px;direction:ltr}.mon text{font-family:Arial,sans-serif;font-weight:700}
+.stage svg.photo{direction:ltr}.curve{display:block;width:100%;max-width:560px;direction:ltr}.curve text{font:600 14px Arial,sans-serif;fill:var(--ink)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;margin:10px 0}.leg i{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid #0c4c50;margin-inline-end:7px;vertical-align:-2px}
+#dots{pointer-events:none}
+@media(max-width:860px){.wide{grid-template-columns:minmax(0,1fr);gap:18px}}
+svg.photo{direction:ltr}.big input{margin-bottom:2px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}@media(max-width:600px){.pair{grid-template-columns:minmax(0,1fr)}}
+.bars div{display:grid;grid-template-columns:110px 1fr 48px;gap:10px;align-items:center;margin:8px 0}.bars .tank{margin:0}
+.view{position:relative;direction:ltr}.view canvas{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:10px;background:#0b2a2d;touch-action:pan-y}.view svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.view text{font:700 17px Arial,sans-serif;fill:#fff;stroke:#0a2224;stroke-width:4;paint-order:stroke}.view line{stroke:#fff;stroke-width:2}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;padding:0;list-style:none}.pills li{border:1.5px solid var(--line);border-radius:8px;padding:3px 12px;opacity:.55}.pills .hit{opacity:1;background:#c23f1b;border-color:#c23f1b;color:#fff;font-weight:600}
+#crowd{display:block;width:100%;height:auto}.leg .c1{background:#c23f1b;border-color:#c23f1b}.leg .c2{background:var(--bar);border-color:var(--bar)}.leg .c3{background:#e2a72e;border-color:#e2a72e}.leg .c4{background:var(--line);border-color:var(--line)}
+</style>
+</head>
+<body>
+<header><div class="top"><h1 id="h"></h1><button id="lang"></button></div><p id="intro"></p><nav id="tabs"></nav></header>
+<main id="main"></main>
+<footer id="foot"></footer>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let lang='en';try{lang=localStorage.getItem('day6-lang')||'en'}catch{}
+const t=(en,ar)=>lang==='ar'?ar:en;
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// All lesson text. Built again when the language changes.
+const build=()=>({
+// id, group, name, what you see, why, first action
+P:[
+['ask',['h',12,0,0],t('Ask first','اسأل الأول'),t('Ask about past anesthetics and read the old charts. Ask about snoring, sleep apnoea, neck surgery or radiation, reflux and the last meal.','اسأل عن أي تخدير قبل كده واقرا الملفات القديمة. واسأل عن الشخير وsleep apnoea وعمليات أو radiation في الرقبة والـ reflux وآخر أكل.'),t('A written record of a difficult airway is one of the strongest warnings. But most difficult patients have no such record.','وجود تسجيل قديم لـ difficult airway من أقوى التحذيرات. بس أغلب الحالات الصعبة ما عندهاش تسجيل.'),'1111'],
+['open',['m',2,2.1],t('Mouth opening','فتحة الفم'),t('Ask for the widest opening. Measure the gap between the upper and lower front teeth.','اطلب أوسع فتحة. وقيس المسافة بين الأسنان الأمامية فوق وتحت.'),t('Less than about 3 cm, or two finger widths, leaves little room for a blade or a supraglottic airway.','أقل من حوالي 3 cm، أو صباعين، مش بيسيب مكان للـ blade أو الـ supraglottic airway.'),'0110'],
+['mal',['m',3,4.5],t('Mallampati','Mallampati'),t('Patient sitting, head neutral, mouth wide open, tongue fully out, no sound.','المريض قاعد، الراس عادي، الفم مفتوح على الآخر، اللسان بره كله، ومن غير صوت.'),t('Class III or IV: a large tongue for the space behind it. Alone it misses about half of difficult intubations.','Class III أو IV: لسان كبير على المساحة اللي وراه. ولوحده بيفوّت حوالي نص الـ intubations الصعبة.'),'1010'],
+['jaw',['h',12,-1.6,0],t('Jaw movement','حركة الفك'),t('Ask the patient to bite the upper lip with the lower teeth.','اطلب من المريض يعض الشفة اللي فوق بأسنانه اللي تحت.'),t('Class I covers the lip edge, class II bites below it, class III cannot reach the lip. Class III is the warning. This was the most sensitive bedside test in the Cochrane review.','Class I بيغطي حرف الشفة، وclass II بيعض تحته، وclass III مش بيوصل للشفة. وclass III هو التحذير. وده كان أكتر اختبار حساس في مراجعة Cochrane.'),'1010'],
+['tmd',['h',32,-2.6,0],t('Chin to larynx','من الدقن للحنجرة'),t('Neck fully extended, mouth closed. Measure from the thyroid notch to the tip of the chin.','الرقبة مفرودة لورا على الآخر والفم مقفول. قيس من الـ thyroid notch لطرف الدقن.'),t('Less than about 6 cm: there is little space to push the tongue into, so the larynx looks anterior.','أقل من حوالي 6 cm: مفيش مساحة تزق فيها اللسان، فالحنجرة بتبان لقدام.'),'0010'],
+['neck',['h',3,0,0],t('Neck movement','حركة الرقبة'),t('Ask the patient to look at the ceiling, then put the chin on the chest. Ask about pain or tingling.','اطلب من المريض يبص للسقف، وبعدين يحط دقنه على صدره. واسأل عن ألم أو تنميل.'),t('A stiff neck: ankylosing spondylitis, rheumatoid arthritis, fusion, collar. Do not force movement.','رقبة ناشفة: ankylosing spondylitis أو rheumatoid arthritis أو fusion أو collar. ما تجبرهاش تتحرك.'),'1111'],
+['fona',['h',22,0,1],t('Front of the neck','قدام الرقبة'),t('Extend the neck and feel for the cricothyroid membrane. Mark it before induction if you are worried.','افرد الرقبة وحس الـ cricothyroid membrane. ولو قلقان علّم عليها قبل الـ induction.'),t('A thick, scarred, swollen or irradiated neck. If you cannot feel the membrane, use ultrasound.','رقبة تخينة أو فيها scar أو ورم أو radiation. ولو مش حاسس الـ membrane استخدم ultrasound.'),'1011'],
+['mask',['h',8,-1,.7],t('Will the mask seal?','الـ mask هيقفل؟'),t('Look at the face from the front and side: beard, missing teeth, large neck, small jaw.','بص على الوش من قدام ومن الجنب: دقن، أسنان ناقصة، رقبة كبيرة، فك صغير.'),t('Older age, obesity, a beard, no teeth and snoring make the mask harder. A beard is the only one you can remove today. Neck radiation was the strongest predictor of impossible mask ventilation.','السن الكبير والسمنة والدقن وغياب الأسنان والشخير بيصعّبوا الـ mask. والدقن هي الوحيدة اللي تقدر تشيلها النهارده. والـ neck radiation كان أقوى علامة على إن الـ mask هيبقى مستحيل.'),'1000']],
+// id, view, story, readings, question, options (first is right), why, steps
+C:[
+['c1',['m',4,3.4],t('Planned hernia repair. BMI 43, loud snoring, and the patient stops breathing in sleep. The neck is wide.','عملية hernia مش مستعجلة. BMI 43، شخير عالي، والمريض نفسه بيقف وهو نايم. والرقبة عريضة.'),[['SpO2 93% air']],t('What is your plan?','خطتك إيه؟'),[t('Call a senior now and discuss an awake intubation','كلم الـ senior دلوقتي وناقشوا awake intubation'),t('Give propofol and see how it goes','ادي propofol وشوف هيحصل إيه'),t('Use a longer blade','استخدم blade أطول'),t('Cancel anesthesia for this patient forever','الغي التخدير للمريض ده للأبد')],t('The tongue hides everything except the hard palate, and the mask may also fail. Oxygen stores are small. Several problems together matter more than one test.','اللسان مغطي كل حاجة ما عدا الـ hard palate، والـ mask كمان ممكن يفشل. ومخزون الـ O2 قليل. وكذا مشكلة مع بعض أهم من أي اختبار لوحده.'),[t('Ask if a regional technique can avoid the airway, and still prepare for the airway.','اسأل ينفع regional يغنيك عن الـ airway، وجهّز للـ airway برضه.'),t('Head-up position and high-flow nasal oxygen.','راس مرفوعة وhigh-flow nasal oxygen.'),t('Say plans A to D aloud before you start.','قول الخطط من A لـ D بصوت عالي قبل ما تبدأ.')]],
+['c2',['h',2,0,0],t('Ankylosing spondylitis. Mallampati is class I. Your colleague writes "easy airway".','Ankylosing spondylitis. والـ Mallampati class I. وزميلك كتب "easy airway".'),[],t('What did they miss?','فاته إيه؟'),[t('The neck does not extend, so tube, mask and front of neck may all be difficult','الرقبة مش بتتفرد، فالأنبوبة والـ mask وقدام الرقبة ممكن يبقوا صعبين'),t('Nothing, class I is always easy','ولا حاجة، class I دايمًا سهل'),t('Only the blood pressure','الضغط بس'),t('The patient needs a larger tube','المريض محتاج أنبوبة أكبر')],t('Mallampati looks only at the mouth. A fixed neck stops you from lining up the view and from reaching the cricothyroid membrane.','الـ Mallampati بيبص على الفم بس. والرقبة الثابتة بتمنعك تظبط الرؤية وتمنعك توصل للـ cricothyroid membrane.'),[t('Never force the neck: the spine can break.','ما تجبرش الرقبة أبدًا: العمود الفقري ممكن يتكسر.'),t('Get a senior. Consider awake intubation with a flexible scope.','هات senior. وفكّر في awake intubation بالـ flexible scope.')]],
+['c3',['m',2,1.5],t('A dental abscess with swelling under the jaw. This is the widest opening. The surgeon says: "It will open once you give the relaxant."','Dental abscess مع ورم تحت الفك. ودي أوسع فتحة. الجراح بيقول: "هيفتح لما تدي الـ relaxant."'),[['Gap 1.5 cm',1],['Temp 38.9']],t('What is the safest answer?','إيه الرد الأأمن؟'),[t('Keep the patient breathing: awake nasal intubation with a senior, surgical airway ready','خلي المريض بيتنفس: awake nasal intubation مع senior، وsurgical airway جاهز'),t('Give the relaxant and hope','ادي الـ relaxant واتمنى'),t('Put in a supraglottic airway','ركّب supraglottic airway'),t('Give a large dose of midazolam first','ادي جرعة كبيرة midazolam الأول')],t('Swelling can block opening even after a relaxant, and the airway can close completely at induction. There is no space for a blade or a supraglottic airway.','الورم ممكن يمنع الفتح حتى بعد الـ relaxant، والـ airway ممكن يقفل خالص مع الـ induction. ومفيش مكان لـ blade ولا supraglottic airway.'),[t('Listen for stridor. Look for drooling, a raised tongue and sitting forward.','اسمع stridor. وبص على سيلان اللعاب ولسان مرفوع وقعدة لقدام.'),t('Keep the patient sitting up with oxygen.','خلي المريض قاعد ومعاه O2.'),t('Agree who does the front-of-neck airway before you begin.','اتفقوا مين هيعمل الـ front-of-neck airway قبل ما تبدأوا.')]],
+['c4',['m',1,4.8],t('Every bedside test is normal. An old chart says: "Difficult intubation, four attempts."','كل الاختبارات طبيعية. وفيه ملف قديم مكتوب فيه: "Difficult intubation, four attempts."'),[],t('Which do you believe?','تصدّق مين؟'),[t('The old chart. Plan for a difficult airway','الملف القديم. خطّط لـ difficult airway'),t('The tests. Continue as normal','الاختبارات. كمّل عادي'),t('Neither. Toss a coin','ولا واحد. اعمل قرعة'),t('Repeat Mallampati until it changes','أعد الـ Mallampati لحد ما يتغير')],t('A documented difficult intubation strongly predicts another one. Normal bedside tests do not cancel it.','الـ difficult intubation المسجّلة بتتنبأ بقوة إنها تتكرر. والاختبارات الطبيعية مش بتلغيها.'),[t('Find out what was difficult and what finally worked.','اعرف إيه اللي كان صعب وإيه اللي نجح في الآخر.'),t('Have a videolaryngoscope and a senior in the room.','خلي videolaryngoscope وsenior في الأوضة.'),t('Afterwards, give the patient a written airway alert.','بعد العملية ادي المريض airway alert مكتوب.')]],
+['c5',['m',4,4.2],t('A woman after ten hours of labour needs a cesarean. The clinic note from last month says "Mallampati II". This is the view now.','ست في الولادة بقالها 10 ساعات ومحتاجة cesarean. ورقة العيادة من شهر مكتوب فيها "Mallampati II". وده المنظر دلوقتي.'),[],t('What do you learn?','تتعلم إيه؟'),[t('Examine again now. The airway can change during labour','افحص تاني دلوقتي. الـ airway ممكن يتغير أثناء الولادة'),t('Trust the clinic note','صدّق ورقة العيادة'),t('The class depends only on weight','الـ class معتمد على الوزن بس'),t('Skip the exam, there is no time','سيب الفحص، مفيش وقت')],t('Swelling can raise the Mallampati class during labour, and it may not be fully back to normal two days later.','الورم ممكن يزوّد الـ Mallampati class أثناء الولادة، وممكن ما يرجعش طبيعي تمامًا بعد يومين.'),[t('Tell a senior and the obstetric team at once.','بلّغ الـ senior وفريق الولادة فورًا.'),t('Consider a spinal, or top up a working epidural.','فكّر في spinal، أو زوّد epidural شغالة.'),t('Prepare for a difficult airway even if you plan a regional block.','جهّز لـ difficult airway حتى لو ناوي regional.')]],
+['c6',['m',1,5],t('A healthy patient. All eight checks are normal. The nurse asks: "So, nothing to worry about?"','مريض سليم. والثمن فحوصات طبيعية. الممرضة بتسأل: "يبقى مفيش قلق؟"'),[],t('What do you say?','تقول إيه؟'),[t('"It looks easy, but here are plans A, B, C and D."','"شكلها سهلة، بس دي الخطط A وB وC وD."'),t('"Nothing can go wrong."','"مفيش حاجة هتحصل."'),t('"Put the airway trolley away."','"رجّعوا الـ airway trolley."'),t('"I will think of a plan if it fails."','"هفكر في خطة لو فشلت."')],t('In a Danish study of 188,064 patients, 93% of the difficult intubations were not expected. Normal tests never replace a backup plan.','في دراسة دنماركية على 188,064 مريض، 93% من الـ intubations الصعبة ما كانتش متوقعة. والاختبارات الطبيعية عمرها ما تغني عن خطة بديلة.'),[t('A: tracheal tube. B: supraglottic airway. C: face mask. D: front-of-neck airway.','A: tracheal tube. B: supraglottic airway. C: face mask. D: front-of-neck airway.'),t('At most three attempts, plus one by a more experienced colleague.','3 محاولات بالكتير، وواحدة كمان لزميل خبرته أكبر.')]]],
+T:[['look',t('Open mouth','جوه الفم')],['learn',t('Eight checks','ثمن فحوصات')],['lab',t('Neck and numbers','الرقبة والأرقام')],['case',t('Cases','الحالات')],['book',t('Notebook','دفتر الأخطاء')]]});
+let D=build();
+let S={tab:'look',part:'ask',c:0,done:0,bad:[],cls:1,gap:4.6,names:1,quiz:0,right:0,asked:0,ext:0,chin:0,test:'lip'},E={},db=null,saved=['Saved on this device only.','محفوظ على الجهاز ده بس.'];
+const day=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const GAP=[1,3,7,14],by=id=>D.C.find(c=>c[0]===id),due=()=>Object.keys(E).filter(k=>by(k)&&E[k].due&&E[k].due<=day(0));
+let line=Promise.resolve();
+const put=(k,e)=>{E[k]=e;try{localStorage.setItem('day6-errors',JSON.stringify(E))}catch{}
+ if(db)line=line.then(()=>db.doc('errors/'+k).set(e)).then(()=>{saved=['Saved to your account.','محفوظ في حسابك.']},()=>{saved=['Saving to your account failed. This copy is on this device only.','الحفظ في حسابك فشل. النسخة على الجهاز ده بس.']}).then(()=>{const m=$('#save');if(m)m.textContent=t(...saved)});tabs()};
+const miss=k=>put(k,{misses:(E[k]?.misses||0)+1,stage:0,due:day(1)});
+// Traces are drawn for teaching, not recorded from patients. Events start at T0 seconds and run faster than in life.
+// Two 3D models, drawn by the graphics card. Distances are in centimetres. No photograph is used.
+const GLSL=`precision highp float;
+uniform vec2 R,T,O;uniform float C,G,N;
+float h1(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float ns(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(h1(i),h1(i+vec3(1,0,0)),f.x),mix(h1(i+vec3(0,1,0)),h1(i+vec3(1,1,0)),f.x),f.y),mix(mix(h1(i+vec3(0,0,1)),h1(i+vec3(1,0,1)),f.x),mix(h1(i+vec3(0,1,1)),h1(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float smin(float a,float b,float k){float h=max(k-abs(a-b),0.)/k;return min(a,b)-h*h*k*.25;}
+float smax(float a,float b,float k){return -smin(-a,-b,k);}
+float ell(vec3 p,vec3 r){float k=length(p/r);return k*(k-1.)/length(p/(r*r));}
+float box(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+float cap(vec3 p,vec3 a,vec3 b,float r1,float r2){vec3 q=p-a,d=b-a;float h=clamp(dot(q,d)/dot(d,d),0.,1.);return length(q-d*h)-mix(r1,r2,h);}`,MOUTH=`float hy(){return G*.5+.55;}
+float hump(){return C<2.?mix(-1.25,-.35,C-1.):C<3.?mix(-.35,.3,C-2.):mix(.3,1.42,C-3.);}
+vec2 un(vec2 a,vec2 b){return a.x<b.x?a:b;}
+vec2 map(vec3 p){
+float ax=abs(p.x),H=hy(),W=3.05-.12*G;
+float zf=-.017*p.x*p.x-.008*p.y*p.y;
+vec2 q=vec2(p.x/W,p.y/(H));float e=(length(q)-1.)*min(W,H)*.92;
+float face=p.z-zf+.25+.16*exp(-ax*ax*3.5)*smoothstep(H,H+1.,p.y);
+float lipr=.42+.1*(1.-smoothstep(0.,1.,ax))*(p.y>0.?.6:1.2);lipr*=mix(1.,.45,smoothstep(1.6,3.,ax));
+float bow=p.y>0.?.12*exp(-ax*ax*5.):0.;
+float lip=length(vec2((e-.28+bow)*.95,(p.z-zf+.04)*1.05))-lipr;
+float cav=max(max(e+.05,p.z-1.),-(p.z+2.6));
+vec3 cp=p-vec3(0,.05,-2.2);float cv=ell(cp,vec3(2.8,1.25+H*.42,3.35));
+float ph=ell(p-vec3(0,-.6,-7.3),vec3(2.,2.6,1.5));
+float ar=length(vec2(p.x*.92,max(p.y+.75,0.)*1.05))-1.42;ar=max(ar,-(p.z+8.));ar=max(ar,p.z+3.6);
+float ar2=length(vec2(p.x,max(p.y+.75,0.)*1.12))-1.2;ar2=max(max(ar2,-(p.z+8.)),p.z+6.35);
+float back=max(ar,-(p.z+6.7));
+float air=smin(min(cav,cv),smin(back,ar2,.12),.35);air=smin(air,max(ph,p.z+6.3),.25);
+float body=smax(face,-air,.25);
+float mucosa=body+.018*ns(p*2.2);
+vec2 d=vec2(mucosa,(e>.0&&p.z>-2.2)?1.:2.);
+float sl=smin(lip,d.x,.7);if(p.z>-2.2&&lip<d.x+.1)d=vec2(sl,3.);else d.x=min(d.x,sl);
+float uv=cap(p,vec3(0,.95,-5.75),vec3(0,-.02,-5.5),.36,.17);uv=smin(uv,length(p-vec3(0,-.1,-5.48))-.2,.12);
+float w=smin(d.x,uv,.55);if(w<d.x-.004)d=vec2(w,uv<d.x?4.:d.y);
+float t=9.;for(int i=0;i<6;i++){float f=float(i),x=.42+f*.66-(i>0?.06:0.)-(i>2?.05*(f-2.):0.);
+if(x>2.7)x=2.5+(x-2.7)*.12;float z=-.55-.27*x*x-(f>3.?(f-3.)*.75:0.);
+float wd=i==0?.41:i==1?.31:.34,ht=i==0?.5:i==2?.5:.42;
+vec3 a=vec3(ax-x,p.y-(H-.55+.08*f*.0),p.z-z);float an=min(.32*x+.05,1.2),c=cos(an),s=sin(an);a.xz=mat2(c,s,-s,c)*a.xz;
+t=min(t,box(a,vec3(wd,ht,.2+(f>2.?.22:0.)),.15));
+a=vec3(ax-x*.92,p.y+(H-.42),p.z-z+.22);a.xz=mat2(c,s,-s,c)*a.xz;t=min(t,box(a,vec3(wd*.86,ht*.85,.17+(f>2.?.22:0.)),.14));}
+d=un(d,vec2(t,5.));
+float hp=hump()+max(0.,4.2-G)*.22,ty=-H+.45;
+float tg=ell(p-vec3(0,ty-.05,-1.6),vec3(1.95-.0*C,.75,3.2));
+float hr=1.9;tg=smin(tg,ell(p-vec3(0,hp-hr,-4.3),vec3(2.75,hr,1.9)),1.5);
+tg=smin(tg,ell(p-vec3(0,ty-.35,.5),vec3(1.55,.42,1.35)),.7);
+tg+=.07*exp(-p.x*p.x*22.)*smoothstep(-5.,-1.,p.z)+.012*ns(p*11.);
+d=un(d,vec2(tg,6.));
+return d;}
+vec3 nor(vec3 p,float e){vec2 k=vec2(1,-1);return normalize(k.xyy*map(p+k.xyy*e).x+k.yyx*map(p+k.yyx*e).x+k.yxy*map(p+k.yxy*e).x+k.xxx*map(p+k.xxx*e).x);}
+void main(){
+vec2 u=(gl_FragCoord.xy-.5*R)/R.y;
+vec3 ro=vec3(O.x*2.6,.25+O.y*1.8,17.),ta=vec3(0,.05,-3.2),f=normalize(ta-ro),r=normalize(cross(f,vec3(0,1,0))),up=cross(r,f);
+vec3 rd=normalize(f*2.05+u.x*r+u.y*up);
+float t=13.;vec2 h=vec2(1.);float m=0.;for(int i=0;i<110;i++){h=map(ro+rd*t);if(h.x<.0025*1.){m=h.y;break;}t+=h.x*.72;if(t>30.)break;}
+vec3 col=vec3(.02,.008,.008);
+if(t<30.){if(m==0.)m=h.y;vec3 p=ro+rd*t,n=nor(p,.012);
+float fr=m==6.?13.:m==1.?20.:m==3.?6.:m==5.?1.5:4.5,am=m==6.?.24:m==1.?.09:m==3.?.2:m==5.?.01:.07;float an=atan(p.y,p.x);vec3 q=m==3.?vec3(an*2.6,length(p.xy)*.5,p.z*.4):p;float b0=ns(q*fr);n=normalize(n+am*(vec3(ns(q*fr+vec3(.35,0,0)),ns(q*fr+vec3(0,.35,0)),ns(q*fr+vec3(0,0,.35)))-b0)*2.);
+vec3 lp=vec3(T.x*3.+.6,T.y*2.4+1.3,14.),L=normalize(lp-p),V=-rd,Hv=normalize(L+V);
+float dl=dot(n,L),w=clamp((dl+.35)/1.35,0.,1.);
+vec3 aim=normalize(vec3(T.x*2.2,T.y*1.6,-5.)-lp);float spot=smoothstep(.9,.995,dot(-L,aim));
+float ao=1.;for(int i=1;i<5;i++){float s=float(i)*.17;ao-=(s-map(p+n*s).x)*.55/float(i);}ao=clamp(ao,.12,1.);
+float sh=1.,s=.12;for(int i=0;i<18;i++){float g=map(p+L*s).x;sh=min(sh,9.*g/s);s+=clamp(g,.06,.5);if(sh<.02||s>9.)break;}sh=clamp(sh,0.,1.);
+float big=ns(p*1.1),mid=ns(p*3.3),v=smoothstep(.46,.5,ns(p*vec3(3.4,2.1,2.6)+ns(p*2.)*2.))*(1.-smoothstep(.5,.56,ns(p*vec3(3.4,2.1,2.6)+ns(p*2.)*2.)));
+vec3 a;float g=60.,sp=.3;vec3 ss=vec3(.5,.1,.06);
+float H=hy(),W=3.05-.12*G,ee=(length(p.xy/vec2(W,H))-1.)*min(W,H)*.92,lm=0.;if(m==1.||m==3.){lm=1.-smoothstep(.5,.72,ee+.1*(ns(p*3.)-.5)+(p.y>0.?.12*exp(-p.x*p.x*5.):-.12*exp(-p.x*p.x*.8)));m=1.;}
+if(m==1.){a=mix(vec3(.5,.26,.17),vec3(.58,.32,.21),big)*(.88+.2*mid);g=14.;sp=.07;ss=vec3(.32,.1,.05);a=mix(a,mix(vec3(.33,.085,.08),vec3(.43,.14,.125),mid),lm);sp-=.02*lm;g+=4.*lm;}
+else if(m==5.){a=mix(vec3(.82,.76,.62),vec3(.9,.86,.77),clamp(.5+(p.y>0.?-1.:1.)*(p.y-sign(p.y)*(hy()-.6)),0.,1.));g=90.;sp=.55;ss=vec3(.25,.2,.13);}
+else if(m==6.){a=mix(vec3(.5,.14,.14),vec3(.64,.29,.27),smoothstep(.3,.85,ns(p*26.))*.35+.3*mid);a=mix(a,vec3(.66,.42,.37),.3*(1.-smoothstep(-5.,-2.5,p.z)));g=48.;sp=.34;}
+else if(m==4.){a=mix(vec3(.58,.14,.12),vec3(.66,.21,.18),mid);g=70.;sp=.55;}
+else{a=mix(vec3(.48,.1,.09),vec3(.58,.17,.15),big);a=mix(a,vec3(.62,.3,.26),smoothstep(-2.6,-1.2,p.z)*smoothstep(.2,1.4,p.y)*.6);a=mix(a,vec3(.5,.07,.07),v*.55*(1.-smoothstep(-5.,-3.5,p.z)));g=60.;sp=.42;
+float th=1.-smoothstep(-7.4,-6.4,p.z);a=mix(a,vec3(.36,.05,.045),th*.8);sp*=1.-.85*th;}
+float dep=mix(1.,.5,1.-smoothstep(-10.,-4.,p.z)),am0=.17*ao;
+vec3 li=vec3(1.,.95,.87)*w*sh*(.22+1.25*spot)*dep;
+col=a*(li*1.1+am0*vec3(.8,.85,.95)*dep)+ss*a*w*(.3+.7*spot)*.35*dep;
+float fre=pow(1.-max(dot(n,V),0.),4.);
+col+=vec3(1.,.97,.92)*pow(max(dot(n,Hv),0.),g*2.2)*sp*(m==1.?.5:1.)*sh*(.3+spot)*dep*1.5+vec3(.8,.9,1.)*fre*.07*ao*dep;
+col*=mix(.6,1.,ao);}
+col*=.95;col=col*(2.51*col+.03)/(col*(2.43*col+.59)+.14);col=pow(clamp(col,0.,1.),vec3(.4545));
+col*=1.-.32*dot(u,u);col+=(h1(vec3(gl_FragCoord.xy,1.))-.5)*.018;
+gl_FragColor=vec4(col,1.);}`,HEAD=`vec2 un(vec2 a,vec2 b){return a.x<b.x?a:b;}
+vec2 map(vec3 p){
+float a=radians(C),c=cos(a),s=sin(a);vec3 q=p-vec3(0,0,0);q.xy=mat2(c,-s,s,c)*q.xy;q.z=abs(q.z);vec3 z=vec3(p.xy,abs(p.z));
+float cr=ell(q-vec3(.2,9.,0),vec3(9.6,8.2,7.4));cr=smin(cr,ell(q-vec3(4.6,8.2,0),vec3(6.2,7.2,6.5)),2.);
+float fc=ell(q-vec3(4.6+G*.1,2.6,0),vec3(5.5,6.6,5.6));
+vec3 ch=vec3(8.1+G,-4.4,0);
+float jaw=cap(q,vec3(.8,-.6,4.6),ch+vec3(-1.2,.3,.9),1.5,1.5);jaw=smin(jaw,length(q-ch)-1.75,1.4);
+float fl=cap(q,vec3(1.5,-1.2,0),ch+vec3(-1.6,.2,0),3.,1.5);
+float hd=smin(cr,fc,2.4);hd=smin(hd,smin(jaw,fl,2.),2.2);
+hd=smin(hd,cap(q,vec3(9.7,7.4,.8),vec3(8.9,7.3,3.6),.75,.6),1.1);
+float no=cap(q,vec3(9.9,6.6,0),vec3(12.,3.,0),.5,.85);no=smin(no,length((q-vec3(11.,2.7,1.05))*vec3(.85,1.1,1.))-.62,.7);hd=smin(hd,no,.9);
+hd=smax(hd,-(length((q-vec3(11.35,2.05,.62))*vec3(.8,1.4,1.3))-.36),.18);
+float lx=G*.12;
+hd=smax(hd,-(ell(q-vec3(10.,6.,3.),vec3(1.25,1.,1.6))),1.3);hd=smin(hd,ell(q-vec3(8.65,5.75,3.),vec3(1.3,1.1,1.5)),.6);
+hd=smax(hd,-(ell(q-vec3(9.95,5.35,3.1),vec3(.3,.07,1.3))),.12);
+float lip=smin(cap(q,vec3(9.98+lx,.4,0),vec3(8.9+lx,-.05,2.3),.5,.2),cap(q,vec3(9.8+lx*1.6,-.6,0),vec3(8.8+lx,-.3,2.2),.5,.2),.12);
+hd=smin(hd,lip,.4);
+vec3 e=q-vec3(-.2,4.2,6.9);e.xy=mat2(.97,.22,-.22,.97)*e.xy;float er=ell(e,vec3(1.75,3.,.8));er=smax(er,-ell(e-vec3(.25,.1,.75),vec3(1.05,2.1,.62)),.3);er=smin(er,ell(e-vec3(.9,-.2,.15),vec3(.4,.9,.5)),.3);hd=smin(hd,er,.35);
+float r=4.9+1.8*N,nk=cap(z,vec3(-1.6,1.5,0),vec3(-4.4,-13.5,0),r,r+.5);
+nk=smin(nk,ell(z-vec3(1.35+N*.6,-7.6,0),vec3(1.65,1.9,1.5)),1.9);
+nk=smin(nk,cap(z,vec3(-1.6,-1.,4.4),vec3(.2,-13.,1.4),1.1,.8),1.8);
+float to=ell(z-vec3(-5.2,-21.8,0),vec3(10.8,9.6,20.));nk=smin(nk,to,4.5);
+float b=smin(hd,nk,1.7+N*1.6);
+return vec2(b+.02*ns(p*1.7),lip<b+.09?3.:1.);}
+vec3 nor(vec3 p,float e){vec2 k=vec2(1,-1);return normalize(k.xyy*map(p+k.xyy*e).x+k.yyx*map(p+k.yyx*e).x+k.yxy*map(p+k.yxy*e).x+k.xxx*map(p+k.xxx*e).x);}
+void main(){
+vec2 u=(gl_FragCoord.xy-.5*R)/R.y;float y=O.x*.55+.12;
+vec3 ta=vec3(1.6,1.6,0),ro=ta+vec3(sin(y)*110.,8.+O.y*20.,cos(y)*110.),f=normalize(ta-ro),r=normalize(cross(f,vec3(0,1,0))),up=cross(r,f);
+vec3 rd=normalize(f*2.85+u.x*r+u.y*up);
+float t=78.;vec2 h=vec2(1.);float hit=0.;for(int i=0;i<120;i++){h=map(ro+rd*t);if(h.x<.012){hit=1.;break;}t+=h.x*.8;if(t>150.)break;}
+vec3 bg=mix(vec3(.018,.06,.065),vec3(.09,.2,.205),smoothstep(.95,.05,length(u-vec2(.12,.1)))),col=bg;
+if(hit>.5){vec3 p=ro+rd*t,n=nor(p,.03);float b0=ns(p*7.);n=normalize(n+.075*(vec3(ns(p*7.+vec3(.35,0,0)),ns(p*7.+vec3(0,.35,0)),ns(p*7.+vec3(0,0,.35)))-b0)*2.);
+vec3 L=normalize(vec3(.62+T.x,.6+T.y,.72)),L2=normalize(vec3(-.8,.25,-.35)),V=-rd,H=normalize(L+V);
+float dl=dot(n,L),w=clamp((dl+.28)/1.28,0.,1.);w*=w;
+float ao=1.;for(int i=1;i<5;i++){float s=float(i)*.6;ao-=(s-map(p+n*s).x)*.16/float(i);}ao=clamp(ao,.15,1.);
+float sh=1.,s=.3;for(int i=0;i<20;i++){float g=map(p+L*s).x;sh=min(sh,7.*g/s);s+=clamp(g,.2,2.);if(sh<.02||s>30.)break;}sh=clamp(sh,0.,1.);
+float big=ns(p*.35),mid=ns(p*1.4);vec3 a=mix(vec3(.5,.27,.18),vec3(.58,.33,.225),big)*(.9+.18*mid);a=mix(a,vec3(.56,.2,.14),.25*ns(p*.8+4.));if(h.y==3.)a=mix(a,vec3(.43,.13,.115),.75);
+col=a*(vec3(1.,.95,.88)*w*(.25+.75*sh)*1.5+vec3(.3,.42,.45)*ao*.34)+vec3(.4,.1,.05)*w*(1.-w)*.22;
+col+=vec3(.55,.85,.9)*pow(clamp(dot(n,L2)+.1,0.,1.),2.)*.28*ao;
+col+=vec3(1.)*pow(max(dot(n,H),0.),24.)*.1*sh+vec3(.6,.85,.9)*pow(1.-max(dot(n,V),0.),4.)*.16*ao;col*=mix(.7,1.,ao);}
+col=col*(2.51*col+.03)/(col*(2.43*col+.59)+.14);col=pow(clamp(col,0.,1.),vec3(.4545));col+=(h1(vec3(gl_FragCoord.xy,1.))-.5)*.016;
+gl_FragColor=vec4(col,1.);}`;
+const GL=(()=>{try{const c=document.createElement('canvas'),g=c.getContext('webgl',{preserveDrawingBuffer:true});if(!g)return null;const mk=(k,x)=>{const h=g.createShader(k);g.shaderSource(h,x);g.compileShader(h);if(!g.getShaderParameter(h,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(h));return h},prog=x=>{const p=g.createProgram();g.attachShader(p,mk(g.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}'));g.attachShader(p,mk(g.FRAGMENT_SHADER,GLSL+x));g.bindAttribLocation(p,0,'a');g.linkProgram(p);if(!g.getProgramParameter(p,g.LINK_STATUS))throw Error('link');return p};
+ const P={m:prog(MOUTH),h:prog(HEAD)};g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,2,g.FLOAT,false,0,0);
+ return(v,w,h,T,O)=>{if(g.isContextLost())return null;if(c.width!==w||c.height!==h){c.width=w;c.height=h}g.viewport(0,0,w,h);const p=P[v[0]],u=n=>g.getUniformLocation(p,n);g.useProgram(p);g.uniform2f(u('R'),w,h);g.uniform2f(u('T'),...T);g.uniform2f(u('O'),...O);g.uniform1f(u('C'),v[1]);g.uniform1f(u('G'),v[2]);g.uniform1f(u('N'),v[3]||0);g.drawArrays(g.TRIANGLES,0,3);return c}}catch{return null}})();
+let cur=['m',1,4.6],torch=[0,0],turn=0,later=0,queued=0;
+// A small, fast picture while something moves, then a sharp one.
+function render(sharp){const c=$('#cv');if(!c)return;const w=sharp?960:480,h=w*.75;let src=GL&&GL(cur,w,h,torch,[turn,0]);
+ if(!src){const im=new Image();im.onload=()=>c.getContext('2d').drawImage(im,0,0,c.width,c.height);im.src=cur[0]==='h'?'photos/neck.jpg':`photos/mouth${Math.round(cur[1])}.jpg`;return}
+ c.getContext('2d').drawImage(src,0,0,c.width,c.height)}
+function redraw(){if(queued)return;queued=1;requestAnimationFrame(()=>{queued=0;render(0);clearTimeout(later);later=setTimeout(()=>render(1),160)})}
+const view=(v,label)=>{cur=v;torch=[0,0];turn=0;return`<div class="view"><canvas id="cv" width="960" height="720" role="img" aria-label="${label||t('3D model for this step','موديل 3D للخطوة دي')}"></canvas><svg id="ov" viewBox="0 0 560 420"></svg></div>`};
+const note=()=>`<p class="sub">${t('Computer-generated 3D model, not a photograph and not a real person. Move the pointer or your finger across it to move the light.','موديل 3D معمول بالكمبيوتر، مش صورة ومش شخص حقيقي. حرّك الماوس أو صباعك عليه عشان تحرّك النور.')}</p>`;
+const stage=v=>`<div>${view(v)}${note()}</div>`,paint=()=>{render(1)};
+// Screen position of a point in the head model, with the same camera as the shader.
+const proj=(x,y,z)=>{const a=turn*.55+.12,ta=[1.6,1.6,0],ro=[ta[0]+Math.sin(a)*110,ta[1]+8,Math.cos(a)*110],nm=v=>{const l=Math.hypot(...v);return v.map(q=>q/l)},cr=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dt=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],f=nm(ta.map((q,i)=>q-ro[i])),r=nm(cr(f,[0,1,0])),u=cr(r,f),d=[x-ro[0],y-ro[1],z-ro[2]],k=2.85/dt(d,f)*420;return[280+dt(d,r)*k,210-dt(d,u)*k]};
+const chinAt=(e,g)=>{const a=e*Math.PI/180,x=9+g,y=-5.9;return[x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a)]},NOTCH=[2.9,-6.3],tmd=(e,g)=>{const c=chinAt(e,g);return Math.hypot(c[0]-NOTCH[0],c[1]-NOTCH[1])*.72};
+function tabs(){const d=due().length;$('#tabs').innerHTML=D.T.map(([k,n])=>`<button data-t="${k}" aria-pressed="${S.tab===k}">${n}${k==='book'&&d?` (${d})`:''}</button>`).join('')}
+const opts=c=>`<div class="opts" id="opts">${mix(c[5].map((x,i)=>[x,i])).map(([x,i])=>`<button data-i="${i}">${x}</button>`).join('')}</div>`;
+const keys=k=>!k.length?"":`<div class="key">${k.map(([x,b])=>`<span class="${b?'bad':''}">${x}</span>`).join('')}</div>`;
+const steps=c=>`<h3>${t('What to do','تعمل إيه')}</h3><ol>${c[7].map(x=>`<li>${x}</li>`).join('')}</ol>`;
+const photo=c=>stage(c[1]);
+const bt=(k,v,n)=>`<button data-k="${k}" data-v="${v}" aria-pressed="${String(S[k])===String(v)}">${n}</button>`,sld=(id,a,b,st,n)=>`<label for="${id}">${n}: <output id="o-${id}"></output></label><input type="range" id="${id}" min="${a}" max="${b}" step="${st}" value="${S[id]}">`,box=(id,n)=>`<div><b id="${id}"></b>${n}</div>`;
+const CLS=()=>[t('Class I: soft palate, uvula and pillars are visible.','Class I: الـ soft palate والـ uvula والـ pillars باينين.'),t('Class II: soft palate and uvula are visible, but the pillars are mostly hidden.','Class II: الـ soft palate والـ uvula باينين، بس الـ pillars أغلبها مستخبي.'),t('Class III: only the soft palate and the base of the uvula are visible.','Class III: باين الـ soft palate وقاعدة الـ uvula بس.'),t('Class IV: only the hard palate is visible.','Class IV: باين الـ hard palate بس.')],ROM=['I','II','III','IV'];
+// Sensitivity and specificity from the 2018 Cochrane review. Mallampati is for difficult intubation, the others for difficult laryngoscopy.
+const TEST={lip:[.67,.92],mal:[.51,.80],tmd:[.37,.89],gap:[.22,.94]};
+let q=null;const ask=()=>{q={c:1+Math.floor(Math.random()*4),g:4+Math.random(),a:0}};
+const V={
+look(){if(S.quiz&&!q)ask();$('#main').innerHTML=`<div class="cols"><div>${view(S.quiz?['m',q.c,q.g]:['m',S.cls,S.gap],t('3D open mouth seen from the front','فم مفتوح 3D من قدام'))}${note()}</div><div><h2>${S.quiz?t('Which class is this?','ده class كام؟'):t('Shine your torch','نوّر بالكشاف')}</h2><div class="seg" style="margin-top:12px">${bt('quiz',0,t('Explore','استكشف'))}${bt('quiz',1,t('Test me','اختبرني'))}</div>${S.quiz?`<div class="opts">${ROM.map((r,i)=>`<button data-m="${i+1}" ${q.a?'disabled':''}>Class ${r}</button>`).join('')}</div><div id="qs" aria-live="polite"></div><p id="qn"></p>`:`<p>${t('Make the tongue bigger and see what disappears first.','كبّر اللسان وشوف إيه اللي بيختفي الأول.')}</p>${sld('cls',1,4,.05,t('Tongue size','حجم اللسان'))}${sld('gap',1.4,5,.1,t('Mouth opening','فتحة الفم'))}<div class="seg" style="margin-top:12px">${bt('names',1,t('Show names','وري الأسامي'))}${bt('names',0,t('Hide names','خبّي الأسامي'))}</div><div class="say" id="r-cls" aria-live="polite"></div>`}</div></div>`;calc();render(1)},
+learn(){const p=D.P.find(p=>p[0]===S.part);
+ $('#main').innerHTML=`<div class="seg">${D.P.map((x,i)=>`<button data-p="${x[0]}" aria-pressed="${x[0]===S.part}">${i+1}. ${x[2]}</button>`).join('')}</div><div class="cols">${stage(p[1])}<div aria-live="polite"><h2>${p[2]}</h2><h3>${t('How','إزاي')}</h3><p>${p[3]}</p><h3>${t('When to worry','إمتى تقلق')}</h3><p>${p[4]}</p><h3>${t('What may become difficult','إيه اللي ممكن يبقى صعب')}</h3><ul class="pills">${[t('Face mask','Face mask'),t('Supraglottic airway','Supraglottic airway'),t('Tracheal tube','Tracheal tube'),t('Front of neck','Front of neck')].map((n,i)=>`<li class="${p[5][i]==='1'?'hit':''}">${n}</li>`).join('')}</ul><button class="go" id="next">${t('Next check','الفحص اللي بعده')}</button></div></div>`;paint()},
+lab(){$('#main').innerHTML=`<section class="lab"><h2>${t('Measure from chin to larynx','قيس من الدقن للحنجرة')}</h2><p>${t('Extend the neck first, then measure. A half-extended neck gives a false, short result.','افرد الرقبة الأول وبعدين قيس. لو الرقبة نص مفرودة القياس هيطلع أقصر من الحقيقة.')}</p><div class="cols"><div>${view(['h',S.ext,S.chin,0],t('3D head and neck from the side','راس ورقبة 3D من الجنب'))}${note()}</div><div>${sld('ext',0,35,1,t('Neck extension','فرد الرقبة'))}${sld('chin',-3,.5,.1,t('Lower jaw','الفك اللي تحت'))}<div class="res">${box('r-tmd',t('cm, chin to thyroid notch','cm من الدقن للـ thyroid notch'))}</div><div class="say" id="r-ts" aria-live="polite"></div></div></div></section>
+<section><h2>${t('What do the tests miss in 1,000 patients?','الاختبارات بتفوّت إيه في 1,000 مريض؟')}</h2><p>${t('Each dot is one patient. In this example 50 of them will be difficult.','كل نقطة مريض. وفي المثال ده 50 منهم هيبقوا صعبين.')}</p><div class="seg">${bt('test','lip',t('Upper lip bite','عض الشفة'))}${bt('test','mal','Mallampati')}${bt('test','tmd',t('Chin to larynx','الدقن للحنجرة'))}${bt('test','gap',t('Mouth opening','فتحة الفم'))}</div><div class="cols"><div><canvas id="crowd" width="1000" height="500" role="img" aria-label="${t('1,000 patients','1,000 مريض')}"></canvas><div class="leg"><span><i class="c1"></i>${t('Difficult, missed','صعب وفات')}</span><span><i class="c2"></i>${t('Difficult, found','صعب واتكشف')}</span><span><i class="c3"></i>${t('False alarm','إنذار كداب')}</span><span><i class="c4"></i>${t('Easy, test normal','سهل والاختبار طبيعي')}</span></div></div><div><div class="res">${box('r-miss',t('difficult patients missed','مريض صعب فات'))}${box('r-false',t('false alarms','إنذار كداب'))}${box('r-ppv',t('of alarms are real','من الإنذارات حقيقي'))}</div><p>${t('A bad result deserves respect. A normal result proves nothing. That is why you always have a backup plan.','النتيجة الوحشة لازم تحترمها. والنتيجة الطبيعية مش بتثبت حاجة. عشان كده لازم دايمًا خطة بديلة.')}</p><p class="sub">${t('Test accuracy from the 2018 Cochrane review (133 studies). Mallampati is for difficult intubation, the others for a difficult view. The 50 in 1,000 is an example, not a measured rate.','دقة الاختبارات من مراجعة Cochrane 2018 (133 دراسة). الـ Mallampati للـ difficult intubation، والباقي للرؤية الصعبة. و50 من 1,000 مثال مش نسبة مقاسة.')}</p></div></div></section>`;calc();render(1)},
+case(){const c=D.C[S.c];
+ if(!c){$('#main').innerHTML=`<h2>${t(`${6-S.bad.length} of 6 right first time`,`${6-S.bad.length} من 6 من أول مرة`)}</h2><p>${S.bad.length?t('Your mistakes are in the notebook, due tomorrow.','اللي غلطت فيه راح دفتر الأخطاء ومعاده بكرة.'):t('Excellent. Every decision was right first time.','ممتاز. كل قراراتك صح من أول مرة.')}</p><button class="go" id="next">${t('Start again','ابدأ من الأول')}</button>`;return}
+ $('#main').innerHTML=`<div class="cols">${photo(c)}<div id="q"><p>${t(`Case ${S.c+1} of 6`,`حالة ${S.c+1} من 6`)}</p><p>${c[2]}</p>${keys(c[3])}<h2 style="margin-top:14px">${c[4]}</h2>${S.done?`<div class="say"><b>${t('Correct','صح')}: ${c[5][0]}.</b> ${c[6]}</div>${steps(c)}<button class="go" id="next">${S.c<5?t('Next case','الحالة اللي بعدها'):t('See result','النتيجة')}</button>`:opts(c)+'<div id="say" aria-live="polite"></div>'}</div></div>`;paint()},
+book(){const d=due(),all=Object.keys(E).filter(by);if(d.length){const c=by(d[0]);$('#main').innerHTML=`<div class="cols">${photo(c)}<div><p>${t('Reviews due today','مراجعات النهارده')}: ${d.length}</p><p>${c[2]}</p>${keys(c[3])}<h2 style="margin-top:14px">${c[4]}</h2>${opts(c)}<div id="say" aria-live="polite"></div></div></div>`;paint();return}
+ $('#main').innerHTML=`<h2>${t('Notebook','دفتر الأخطاء')}</h2><p>${t('Every mistake comes back after 1, 3, 7 and 14 days.','كل غلطة بترجعلك بعد 1 و3 و7 و14 يوم.')} <span id="save">${t(...saved)}</span></p>`+(all.map(k=>{const c=by(k);return`<div class="item"><strong>${c[4]}</strong><p>${c[2]}</p><p>${c[6]}</p><span class="sub">${E[k].due?t('Next review: ','المراجعة الجاية: ')+esc(E[k].due):t('Mastered','اتقنتها')}</span></div>`}).join('')||`<p>${t('No mistakes yet. Start with the cases.','لسه مفيش أخطاء. ابدأ بالحالات.')}</p>`)}};
+const w=(i,x)=>{const e=$(i);if(e)e.textContent=x};
+function calc(){if(S.tab==='look'){if(S.quiz){if(q.a)$('#qs').innerHTML=`<div class="say"><b>${q.a===q.c?t('Correct.','صح.'):t('Not that one.','مش دي.')}</b> ${CLS()[q.c-1]}<p><button class="go" id="again">${t('Next mouth','الفم اللي بعده')}</button></p></div>`;w('#qn',S.asked?t(`${S.right} right of ${S.asked}`,`${S.right} صح من ${S.asked}`):'');return}
+  cur=['m',S.cls,S.gap];const c=Math.round(S.cls);w('#o-cls','Class '+ROM[c-1]);w('#o-gap',S.gap.toFixed(1)+' cm');w('#r-cls',CLS()[c-1]+' '+(S.gap<3?t('The opening is under 3 cm, so a blade may not fit.','الفتحة أقل من 3 cm، فالـ blade ممكن ما يدخلش.'):''));
+  const L=[['Hard palate',280,146,430,60],c<4&&['Soft palate',215,190,70,150],c<3&&['Uvula',280,212,455,170],c<2&&['Pillar',226,238,66,262],['Tongue',300,345,462,372]];$('#ov').innerHTML=S.names&&S.gap>=4?L.filter(Boolean).map(([n,x,y,a,b])=>`<line x1="${x}" y1="${y}" x2="${a}" y2="${b}"/><circle cx="${x}" cy="${y}" r="4" fill="#fff"/><text x="${a}" y="${b+(b<y?-4:18)}" text-anchor="middle">${n}</text>`).join(''):'';return}
+ if(S.tab!=='lab')return;cur=['h',S.ext,S.chin,0];const d=tmd(S.ext,S.chin),c=chinAt(S.ext,S.chin),A=proj(c[0],c[1],0),B=proj(...NOTCH,0);w('#o-ext',S.ext+'°');w('#o-chin',S.chin<-1.5?t('small','صغير'):t('normal','طبيعي'));w('#r-tmd',d.toFixed(1));
+ $('#ov').innerHTML=`<line x1="${A[0]}" y1="${A[1]}" x2="${B[0]}" y2="${B[1]}" style="stroke:#ffd83d;stroke-width:4"/>${[A,B].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="#c23f1b" stroke="#fff" stroke-width="2"/>`).join('')}<text x="${(A[0]+B[0])/2+16}" y="${(A[1]+B[1])/2+20}" style="font-size:22px">${d.toFixed(1)} cm</text>`;
+ w('#r-ts',S.ext<28?t('The neck is not fully extended yet. Do not trust this number.','الرقبة لسه مش مفرودة على الآخر. ما تعتمدش على الرقم ده.'):d<6?t('Under 6 cm. The tongue has little space to move into, so expect a difficult view.','أقل من 6 cm. اللسان مالوش مساحة يتزق فيها، فتوقّع رؤية صعبة.'):t('6 cm or more. Reassuring, but not proof.','6 cm أو أكتر. مطمئن بس مش دليل.'));
+ const[se,sp]=TEST[S.test],hit=Math.round(50*se),fa=Math.round(950*(1-sp)),x=$('#crowd').getContext('2d'),cs=getComputedStyle(document.querySelector('.leg .c4')).backgroundColor,bar=getComputedStyle(document.querySelector('.leg .c2')).backgroundColor;x.clearRect(0,0,1000,500);for(let i=0;i<1000;i++){const n=(i*387)%1000;x.fillStyle=n<50-hit?'#c23f1b':n<50?bar:n<50+fa?'#e2a72e':cs;x.beginPath();x.arc(10+i%50*20,12+Math.floor(i/50)*25,n<50?8.5:n<50+fa?6.5:4.5,0,7);x.fill()}
+ w('#r-miss',50-hit);w('#r-false',fa);w('#r-ppv',Math.round(hit/(hit+fa)*100)+'%')}
+function draw(){D=build();document.documentElement.lang=lang;document.documentElement.dir=t('ltr','rtl');$('#h').textContent=t('Day 6: read the airway','اليوم السادس: اقرا الـ airway');$('#lang').textContent=t('العربية','English');
+ $('#intro').textContent=t('Look, measure, ask, and then plan as if every test could be wrong.','بص، قيس، اسأل، وبعدين خطّط كأن كل اختبار ممكن يطلع غلط.');
+ $('#foot').innerHTML=`<p>${t('For education only. All cases are fictional. Doing well here does not authorise independent patient care. Your hospital protocol and the device manual always come first.','للتعليم بس، وكل الحالات خيالية. نجاحك هنا مش تصريح إنك تشتغل لوحدك مع مريض. بروتوكول المستشفى ودليل الجهاز دايمًا الأول.')}</p><p>${t('Sources','المراجع')}: <a href="https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008874.pub2/full">Cochrane review of bedside airway tests, 2018</a>, <a href="https://www.bjanaesthesia.org/article/S0007-0912(25)00693-2/fulltext">Difficult Airway Society guideline 2025</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7078877">DAS awake intubation guideline 2019</a>, <a href="https://research.regionh.dk/da/publications/diagnostic-accuracy-of-anaesthesiologists-prediction-of-difficult/">Danish database, 188,064 patients, 2015</a>, <a href="https://researchprofiles.ku.dk/da/publications/a-documented-previous-difficult-tracheal-intubation-as-a-prognost/">Previous difficult intubation, 2009</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/17065880/">Difficult mask ventilation, 2006</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/19293691/">Impossible mask ventilation, 2009</a>, <a href="https://www.ncbi.nlm.nih.gov/books/NBK470477/">Mallampati score, NCBI Bookshelf</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3800331">Upper lip bite test</a>, <a href="https://asa2.silverchair.com/anesthesiology/article/108/3/357/8266/Airway-Changes-during-Labor-and-Delivery">Airway changes in labour, 2008</a>, <a href="https://academic.oup.com/bja/article/104/1/67/264300">Mallampati during and after labour, 2010</a>, <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3674689/">Ludwig angina</a>, <a href="https://litfl.com/airway-assessment/">LITFL, airway assessment</a>. ${t('Checked through search excerpts, so read the originals.','اتراجعت من ملخصات البحث، فارجع للنص الأصلي.')}</p>`;
+ tabs();V[S.tab]()}
+$('#lang').onclick=()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('day6-lang',lang)}catch{}draw()};
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){S.tab=b.dataset.t;draw()}};
+const part=id=>{S.part=id;draw();$(`[data-p="${id}"]`).focus({preventScroll:true})};
+$('#main').onclick=e=>{const x=e.target,g=x.closest('[data-p]'),k=x.closest('[data-k]'),i=x.closest('[data-i]');
+ if(g)part(g.dataset.p);
+ else if(k){const y=k.dataset.k;S[y]=y==='quiz'||y==='names'?+k.dataset.v:k.dataset.v;if(y==='quiz'){q=null;S.right=S.asked=0}draw();$(`[data-k="${k.dataset.k}"][data-v="${k.dataset.v}"]`).focus({preventScroll:true})}
+ else if(x.closest('[data-m]')){if(!q.a){q.a=+x.closest('[data-m]').dataset.m;S.asked++;if(q.a===q.c)S.right++;document.querySelectorAll('[data-m]').forEach(b=>b.disabled=true);calc()}}
+ else if(x.id==='again'){ask();draw()}
+ else if(i){const ok=i.dataset.i==='0';
+  if(S.tab==='case'){const c=D.C[S.c];if(ok){S.done=1;draw();$('#q').scrollIntoView({block:'nearest'})}else{i.disabled=true;if(!S.bad.includes(c[0])){S.bad.push(c[0]);miss(c[0])}$('#say').innerHTML=`<div class="say"><b>${t('Not that one.','مش دي.')}</b> ${t('Look at the model again and try another answer.','بص على الموديل تاني وجرّب إجابة تانية.')}</div>`}}
+  else{const id=due()[0],c=by(id),n={...E[id]};if(ok){n.stage++;n.due=n.stage<4?day(GAP[n.stage]):null}else{n.stage=0;n.misses++;n.due=day(1)}
+   document.querySelectorAll('[data-i]').forEach(b=>b.disabled=true);put(id,n);$('#say').innerHTML=`<div class="say"><b>${ok?t('Correct.','صح.'):t('Answer: ','الإجابة: ')+c[5][0]+'.'}</b> ${c[6]}<p><button class="go" id="next">${t('Next','اللي بعده')}</button></p></div>`}}
+ else if(x.id==='next'){if(S.tab==='learn')part(D.P[(D.P.findIndex(p=>p[0]===S.part)+1)%8][0]);else{if(S.tab==='case'){if(D.C[S.c]){S.c++;S.done=0}else{S.c=S.done=0;S.bad=[]}}draw();$('#main').scrollIntoView({block:'start'})}}};
+$('#main').oninput=e=>{if(e.target.id in S){S[e.target.id]=+e.target.value;calc();if(e.target.id!=='test')redraw()}};
+$('#main').onkeydown=e=>{const g=e.target.closest('[data-p]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();part(g.dataset.p)}};
+try{E=JSON.parse(localStorage.getItem('day6-errors'))||{}}catch{}
+$('#main').onpointermove=e=>{if(e.target.id!=='cv')return;const r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*2-1,y=1-(e.clientY-r.top)/r.height*2;torch=cur[0]==='m'?[x*.8,y*.8]:[x*.9-.2,y*.7];redraw()};
+const start=s=>{if(s&&s.tab)S={...S,...s};draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);
+window.claude?.use?.('db').then(async d=>{if(!d)return;const r=await d.collection('errors').get();if(r.metadata?.fromCache&&!r.docs.length)return;
+ const local=E,remote={};r.docs.forEach(x=>remote[x.id]=x.data());E={...local,...remote};db=d;saved=['Saved to your account.','محفوظ في حسابك.'];for(const k in local)if(!remote[k])put(k,local[k]);tabs();if(S.tab==='book'&&!$('#opts'))draw()}).catch(()=>{});
+}
+</script>
+</body>
+</html>

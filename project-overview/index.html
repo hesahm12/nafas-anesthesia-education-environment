@@ -32,39 +32,42 @@ li{margin:8px 0}ul{padding-inline-start:22px}.t0{padding-top:0}
 .day2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px;align-items:center;margin:14px 0 20px}
 @media(max-width:760px){header,.two,.day2{grid-template-columns:minmax(0,1fr)}.nums,#shots{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr)}.row .m{display:none}.months span{font-size:13px}}
 @media(max-width:480px){#shots{grid-template-columns:minmax(0,1fr)}}
+a{color:var(--hot)}header a{color:#fff}.open{font:600 16px/1.2 "IBM Plex Sans",Arial,sans-serif;display:inline-block;padding:6px 14px;margin-inline-start:10px;border:1.5px solid;border-radius:8px;text-decoration:none}
 </style>
 </head>
 <body>
 <header><div><h1>Anesthesia training before the operating room</h1>
 <p>A simulation environment for new anesthesia residents. The learner sees the problem, makes the decision, and finds out why it was right or wrong.</p>
-<p>Days 1 to 5 are ready as interactive pages. The proposed plan covers the whole curriculum in six months.</p></div>
-<img src="../day1-simulator/photos/machine.jpg" width="1200" height="896" alt="Anesthesia workstation in an operating room"></header>
+<p>Days 1 to 6 are ready as interactive pages. The proposed plan covers the whole curriculum in six months.</p></div>
+<figure><img src="../day5-simulator/photos/running.jpg" width="1400" height="1052" alt="Anesthesia machine running by itself, with a live monitor and no staff in the room"><figcaption>The machine runs by itself, with no doctor in the room. <a class="" href="https://claude.ai/artifact/EwSDvHf2rDj7FPtnKQcjVN" target="_blank" rel="noopener">Open the running machine</a></figcaption></figure></header>
 <section><h2>What works today</h2>
-<h3 style="margin-top:14px">Day 1: the machine and its failures</h3>
+<h3 style="margin-top:14px">Day 1: the machine and its failures <a class="open" href="https://claude.ai/artifact/NDGM49DcUbUSiFNR6PFpUX" target="_blank" rel="noopener">Open</a></h3>
 <div class="nums"><div><b>16</b>machine parts, each explained and tested</div><div><b>6</b>picture cases: choose the part, then see why</div><div><b>5</b>equipment failures on a live monitor, with 11 decisions</div><div><b>14</b>steps in the machine check before a case</div></div>
-<h3 style="margin-top:26px">Day 2: gas supply and vaporisers</h3>
+<h3 style="margin-top:26px">Day 2: gas supply and vaporisers <a class="open" href="https://claude.ai/artifact/ViSk9nJq8CaDGJL9sj6Ur9" target="_blank" rel="noopener">Open</a></h3>
 <div class="day2"><img src="../day2-simulator/photos/vaporisers.jpg" width="1400" height="1050" alt="Two anesthesia vaporisers on a machine"><ul><li>Ten parts on two realistic pictures.</li><li>A calculator that shows how long an oxygen cylinder lasts.</li><li>A vaporiser lab: fill it with the wrong agent, or take it to altitude, and see what the patient receives.</li><li>Six cases, from an empty cylinder to an accidental overdose.</li></ul></div>
-<h3 style="margin-top:26px">Day 3: the live breathing circuit</h3>
+<h3 style="margin-top:26px">Day 3: the live breathing circuit <a class="open" href="https://claude.ai/artifact/NGUJ4kR1UCVshXuzqKanH9" target="_blank" rel="noopener">Open</a></h3>
 <div class="day2"><img src="../day3-simulator/photos/patient.jpg" width="1400" height="1050" alt="AI-generated picture of an anesthesia machine connected to a patient by two breathing hoses"><ul><li>Gas moves between the machine and the patient on a realistic picture.</li><li>Switch on a fault and watch the CO2 trace change.</li><li>See how oxygen falls at low flow, and how much gas each Mapleson system needs.</li><li>Six cases, from rebreathing to carbon monoxide.</li></ul></div>
-<h3 style="margin-top:26px">Day 4: read the monitor</h3>
+<h3 style="margin-top:26px">Day 4: read the monitor <a class="open" href="https://claude.ai/artifact/6gSz3Z35kSSbJxcQiu3DrE" target="_blank" rel="noopener">Open</a></h3>
 <div class="day2"><img src="../day4-simulator/photos/monitor.jpg" width="1400" height="880" alt="Live training monitor showing a shark fin CO2 wave"><ul><li>The patient monitor in the picture is live.</li><li>Eleven moving wave patterns, each with its cause and first action.</li><li>Stop the breathing and see how long SpO2 looks normal after CO2 has gone.</li><li>Six cases, each read from the moving trace.</li></ul></div>
-<h3 style="margin-top:26px">Day 5: heart and pressure</h3>
+<h3 style="margin-top:26px">Day 5: heart and pressure <a class="open" href="https://claude.ai/artifact/EwSDvHf2rDj7FPtnKQcjVN" target="_blank" rel="noopener">Open</a></h3>
 <div class="day2"><img src="../day5-simulator/photos/running.jpg" width="1400" height="1052" alt="Anesthesia machine running by itself with a live monitor"><ul><li>The machine runs by itself: the bellows move, gas flows and the monitor is live.</li><li>Twelve moving ECG and arterial line patterns, each with its cause and first action.</li><li>Labs for transducer height, damping, cuff size and ECG leads.</li><li>Six cases, including an ECG that looks normal with no pulse.</li></ul></div>
-<p>Every mistake goes into a notebook and returns for review after 1, 3, 7 and 14 days. There is also a chat-based trainer, and 20 general medicine cases from an outside source for practising history and diagnosis. All five days are available in English and Egyptian Arabic.</p></section>
+<h3 style="margin-top:26px">Day 6: read the airway <a class="open" href="https://claude.ai/artifact/YXF8n1MdgYkWmSEVxzkCtM" target="_blank" rel="noopener">Open</a></h3>
+<div class="day2"><img src="../day6-simulator/photos/mouth1.jpg" width="960" height="720" alt="Computer-generated 3D model of an open mouth showing the uvula and throat"><ul><li>A 3D mouth: move the light, change the tongue size and see what disappears.</li><li>A 3D head and neck to measure from chin to larynx.</li><li>1,000 patients as dots, to show how often each bedside test misses.</li><li>Six cases, from sleep apnoea to an airway that looks easy.</li></ul></div>
+<p>Every mistake goes into a notebook and returns for review after 1, 3, 7 and 14 days. There is also a chat-based trainer, and 20 general medicine cases from an outside source for practising history and diagnosis. All six days are available in English and Egyptian Arabic.</p></section>
 <section class="t0"><h2>Day 1 picture cases</h2><div id="shots"></div>
-<p>Equipment pictures are AI-generated illustrations, not photographs of real devices.</p></section>
+<p>Equipment pictures are AI-generated illustrations, not photographs of real devices. The Day 6 mouth and neck are computer-generated 3D models. The links open private pages, so they work only for people who have access.</p></section>
 <section class="t0"><h2>Proposed plan: 26 weeks</h2>
 <p>Based on two sessions a week: 42 sessions in 21 weeks, then 5 weeks of exams. If the pace changes, the dates move with it.</p>
 <div class="row head"><div class="m"></div><div class="months"><span>Month 1</span><span>Month 2</span><span>Month 3</span><span>Month 4</span><span>Month 5</span><span>Month 6</span></div></div>
 <div id="plan"></div></section>
 <section class="two"><div><h2>After six months</h2><ul>
-<li>All 42 sessions ready, with a simulation or picture lesson for each block at the level of Days 1 to 5.</li>
+<li>All 42 sessions ready, with a simulation or picture lesson for each block at the level of Days 1 to 6.</li>
 <li>Primary FRCA style vivas and full virtual shifts.</li>
 <li>Every dose and treatment step checked against the original guideline.</li>
 <li>A record for each learner of what is mastered and what needs review.</li></ul></div>
 <div><h2>What we need to get there</h2><ul>
 <li>A consultant anesthetist to review the clinical content before trainees use it.</li>
-<li>Full text of the references. Days 1 to 5 were checked against search excerpts only.</li>
+<li>Full text of the references. Days 1 to 6 were checked against search excerpts only.</li>
 <li>Department protocols, and manuals for the machines actually in use.</li>
 <li>Trainees to try each block and give feedback.</li></ul></div></section>
 <footer><p>For education only. All cases are fictional. Success in simulation does not authorise unsupervised patient care. This plan is a proposal and has not been approved.</p></footer>
