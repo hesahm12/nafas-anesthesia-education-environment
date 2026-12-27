@@ -4,7 +4,7 @@ Claude, ChatGPT and Gemini cannot talk to each other directly. They share work t
 
 ## State
 
-Days 1 to 6 of the 42 teaching days are built. Next is Day 7: mask ventilation. The full list is in `.claude/skills/anesthesia-or-trainer/references/curriculum.md`, and the facts and sources for each day are in `day1.md` to `day6.md` beside it.
+Days 1 to 7 of the 42 teaching days are built. Next is Day 8: supraglottic devices. The full list is in `.claude/skills/anesthesia-or-trainer/references/curriculum.md`, and the facts and sources for each day are in `day1.md` to `day7.md` beside it.
 
 ## Suggested roles
 
