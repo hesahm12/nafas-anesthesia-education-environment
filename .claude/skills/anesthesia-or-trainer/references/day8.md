@@ -4,12 +4,12 @@ Goal: choose the right patient, seat the mask behind the larynx, keep the cuff s
 
 ## Order of action
 
-1. Patient: fasted, low aspiration risk, lungs easy to inflate. Full stomach or bowel obstruction: cuffed tube.
+1. Patient: fasted, low aspiration risk, lungs easy to inflate. Full stomach or bowel obstruction: cuffed tube, and ask about a nasogastric tube before induction.
 2. Size from the package weight. Deflate the cuff, lubricate the back only. Patient deep enough.
 3. Jaw lift, slide along the hard palate, stop at definite resistance.
 4. Smallest cuff volume that seals. Measure, below 60 cmH2O (44 mmHg). Measure again with nitrous oxide.
 5. CO2 wave and chest movement. Leak test: APL closed, 3 L/min, note the pressure at the leak, stop at 40 cmH2O, then open the valve.
-6. Stiff bag, no CO2, patient deep: think of a folded epiglottis. Pull back, jaw lift, reinsert. If it fails, change size or device.
+6. Stiff bag, no CO2, patient deep: think of a folded epiglottis. Pull back, jaw lift, reinsert. If it fails, change size or device. If the patient is light, think of laryngospasm too.
 7. Leak: check depth, size and cuff, and whether the pressure is above the seal. Do not only add air.
 8. Failed intubation, mask works: stop and think. Wake, intubate through the mask, continue with the mask, or surgical airway.
 
@@ -46,6 +46,7 @@ Goal: choose the right patient, seat the mask behind the larynx, keep the cuff s
 - i-gel training sheet. https://nm.org/-/media/northwestern/resources/for-medical-professionals/ems-training/ems-education/mwlc-emss-i-gel-skills-sheet.pdf
 - UCSF, printed volume is a maximum. https://aam.ucsf.edu/node/411
 - Nitrous oxide and cuff pressure. https://pmc.ncbi.nlm.nih.gov/articles/PMC3590541
+- Nasogastric tube before induction in bowel obstruction. https://www.salg.ac.uk/salg-publications/patient-safety-update/patient-safety-update-november-2024-february-2025/airway-complications-3/
 - Leak pressure test. https://clinicaltrials.gov/study/NCT04286581
 
 Checked on 2026-12-27 through search excerpts, not full text. Standard teaching that was not confirmed in a source: the steps when stomach fluid appears during a mask case, removing the mask deep or awake but not in between, the definite resistance at the end of insertion, that gel on the front can block the opening, that forcing it can fold the tip, that a tube with rapid sequence induction is needed for bowel obstruction, and that too much cuff air may not improve the seal. The full supraglottic section of DAS 2025 was not read. The live patient is a simple teaching model of a 60 kg adult: breath size, leak pressure, stomach gas, SpO2 and CO2 are example values, and oxygen changes ten times faster than in life. The anatomy is drawn by code and is approximate.

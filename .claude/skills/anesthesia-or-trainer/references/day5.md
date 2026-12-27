@@ -21,6 +21,7 @@ Goal: compare the ECG with the pulse waves before acting, and know when a pressu
 - Level at the fourth intercostal space, mid-axillary line. Each 10 cm of height error is about 7.4 mmHg (one source rounds to 8). Transducer low reads high.
 - Overdamped: low systolic, high diastolic. Underdamped: high systolic, low diastolic. The mean is nearly unchanged in both.
 - Pulse pressure variation: mean threshold 11.5% in a meta-analysis of 40 studies. Needs full ventilation, tidal volume above 7 ml/kg, sinus rhythm and a closed chest.
+- Arrest in a monitored patient under anesthesia (NAP7, UK): small first adrenaline dose, 50 micrograms IV in adults, then 1 mg doses if the heart has not restarted after about 4 minutes of CPR.
 
 ## Sources
 
@@ -38,6 +39,7 @@ Goal: compare the ECG with the pulse waves before acting, and know when a pressu
 - VF from electrocautery. https://www.em-consulte.com/article/1186009/ventricular-fibrillation-caused-by-electrocautery-
 - Bradycardia during insufflation. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7294365/
 - UK Kidney Association, hyperkalaemia, July 2026. https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf
+- NAP7, cardiac arrest during surgery. https://pubmed.ncbi.nlm.nih.gov/38733063/
 
 Checked on 2026-12-26 through search excerpts, not full text. Standard teaching that was not looked up: CM5 electrode positions, causes and first treatment of atrial fibrillation and ST depression, insulin with glucose, synchronised shock for VT with a pulse, that low CO2 narrows brain arteries, and why the arterial notch appears. The live machine uses a simple formula for CO2 (150 ml dead space per breath) and example values for bleeding. The cuff error sizes are examples. Use the hospital protocol for doses.
 

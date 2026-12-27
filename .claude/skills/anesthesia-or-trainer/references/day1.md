@@ -31,13 +31,14 @@ Rule for every fault: patient first, call for help early. If you cannot fix it a
 | Fault | Clue | Action |
 |---|---|---|
 | O2 pipeline loss | Pipeline pressure falls, O2 alarm | Open the backup cylinder fully, confirm FiO2, low fresh gas flow, manual ventilation if the ventilator is oxygen driven, call engineering |
-| Pipeline crossover | FiO2 falls while pipeline pressure is normal | Disconnect the wall hose AND open the cylinder. Opening it alone fails because pipeline pressure is higher than the regulated cylinder pressure |
+| Pipeline crossover | FiO2 falls while pipeline pressure is normal | Disconnect the wall hose first, then open the cylinder. Opening it alone fails because pipeline pressure is higher than the regulated cylinder pressure |
 | Disconnection | Flat capnogram, low pressure alarm | Trace from patient to machine and reconnect. Bag if not found at once. Flat EtCO2 can also be cardiac arrest: check the pulse |
 | Exhausted soda lime | Capnogram baseline above zero | Raise fresh gas flow, change the absorbent |
 | Kinked tube | High peak pressure, shark-fin or falling capnogram | Hand ventilate, check tube, pass a suction catheter, then think bronchospasm and pneumothorax |
 
 ## Sources
 
+- Disconnect before opening the cylinder: OpenAnesthesia, https://www.openanesthesia.org/wall-oxygen-failure/
 - AAGBI Safety Guideline: Checking Anaesthetic Equipment 2012. doi:10.1111/j.1365-2044.2012.07163.x. The Association lists it as under review.
 - ASA Recommendations for Pre-Anesthesia Checkout Procedures, 2008. https://www.apsf.org/article/new-guidelines-available-for-pre-anesthesia-checkout/
 - Association of Anaesthetists: Standards of monitoring during anaesthesia and recovery, 2021.
