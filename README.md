@@ -1,6 +1,6 @@
 # nafas-anesthesia-education-environment
 
-Anesthesia residency training. The project and its pages are in English. Days 1 to 7 and the chat trainer also teach in Egyptian Arabic.
+Anesthesia residency training. The project and its pages are in English. Days 1 to 8 and the chat trainer also teach in Egyptian Arabic.
 
 Education only. All cases are fictional. Simulation performance never authorises independent patient care. Never add patient data to this repository.
 
@@ -16,11 +16,12 @@ Education only. All cases are fictional. Simulation performance never authorises
 - `day5-simulator/index.html`: ECG, NIBP and arterial line. A machine that runs by itself with moving bellows and a live monitor, twelve wave patterns, labs for transducer height, damping, cuff size and ECG leads, and six cases. English and Arabic switch. AI-generated pictures, with moving parts added to the machine picture. Hosted copy, private: https://claude.ai/artifact/EwSDvHf2rDj7FPtnKQcjVN
 - `day6-simulator/index.html`: airway assessment. A 3D mouth with a movable light, a Mallampati quiz, a 3D head and neck for thyromental distance, a 1,000-patient picture of what the tests miss, and six cases. English and Arabic switch. The models are drawn in the browser with WebGL; `photos/` holds still pictures of them for browsers without it. Hosted copy, private: https://claude.ai/artifact/YXF8n1MdgYkWmSEVxzkCtM
 - `day7-simulator/index.html`: mask ventilation. A see-inside 3D patient: tilt the head, lift the jaw, add an oral airway and squeeze, and watch oxygen reach the lungs or the stomach beside a live monitor. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. Hosted copy, private: https://claude.ai/artifact/2dNnqXMTb4bU6QxF4ezswk
-- `ai-room/index.html`: AI training room for Days 1 to 7. First a demonstration that plays by itself, then the learner controls the Day 7 patient beside an AI consultant that can move the patient, then an AI oral exam with scores. English and Arabic switch. The AI works only on the hosted copy, uses the viewer's own Claude account, and can be wrong. It reads the day notes, so run `python3 ai-room/update_notes.py` after changing them. Hosted copy, private: https://claude.ai/artifact/FRKsULFYFx9hB1xcjt9y5b
+- `day8-simulator/index.html`: supraglottic airways. A demonstration plays first: a laryngeal mask goes in, seen from inside the patient. Then the learner sets size, depth, jaw lift, cuff and squeeze beside an AI consultant that can move the mask. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. The AI works only on the hosted copy. Hosted copy, private: https://claude.ai/artifact/PEN327GfXBEEaxt9q5kvmK
+- `ai-room/index.html`: AI training room for Days 1 to 8. First a demonstration that plays by itself, then the learner controls the Day 7 patient beside an AI consultant that can move the patient, then an AI oral exam with scores. English and Arabic switch. The AI works only on the hosted copy, uses the viewer's own Claude account, and can be wrong. It reads the day notes, so run `python3 ai-room/update_notes.py` after changing them. Hosted copy, private: https://claude.ai/artifact/FRKsULFYFx9hB1xcjt9y5b
 - `AGENTS.md`: how several AI assistants share this project
 - `project-overview/index.html`: what is built and a proposed six-month plan, for showing the project to others
 - `simulators/fetch.sh`: downloads four reviewed third-party simulators at pinned commits
-- `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js [output folder] [ar.html]`, `node tests/check_day2.js [output folder]`, `node tests/check_day3.js [output folder]`, `node tests/check_day4.js [output folder]`, `node tests/check_day5.js [output folder]`, `node tests/check_day6.js [output folder]`, `node tests/check_day7.js [output folder]`, `node tests/check_ai_room.js [output folder] [watch|try|exam|phone]` (need Playwright)
+- `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js [output folder] [ar.html]`, `node tests/check_day2.js [output folder]`, `node tests/check_day3.js [output folder]`, `node tests/check_day4.js [output folder]`, `node tests/check_day5.js [output folder]`, `node tests/check_day6.js [output folder]`, `node tests/check_day7.js [output folder]`, `node tests/check_day8.js [output folder] [watch|try|learn|case|phone]`, `node tests/check_ai_room.js [output folder] [watch|try|exam|phone]` (need Playwright)
 
 ## Third-party simulators
 
@@ -35,5 +36,5 @@ Education only. All cases are fictional. Simulation performance never authorises
 
 - The original `nafas-anesthesia` package has not been supplied, so it is not here. `anesthesia-or-trainer` is an interim replacement.
 - Clinical sources were checked through search excerpts, not full text. See `.claude/skills/anesthesia-or-trainer/references/day1.md`.
-- The AI room was tested with a stand-in for the AI. The quality of its real answers and marks has not been reviewed.
+- The AI room and the Day 8 AI consultant were tested with a stand-in for the AI. The quality of its real answers and marks has not been reviewed.
 - Training progress is stored in `~/.anesthesia-trainer/progress.json`, outside this repository.
