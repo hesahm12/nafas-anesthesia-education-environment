@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Problems to review, Days 1 to 8</title>
+<meta name="claude:search" content="Review page for the anesthesia training project, Days 1 to 8, in English with an Egyptian Arabic switch. Lists nine medical points that an AI check corrected, with the old text, the new text and the source, then nine open questions for a human anesthesia consultant with answer buttons, notes and a copy button.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a2224);--ink:light-dark(#10292b,#e9f4f3);--soft:light-dark(#e3f0ef,#123437);--line:light-dark(#9dbfbe,#2f5b5e);--bar:light-dark(#1c7d82,#2c969b);--hot:#c23f17;--hotink:light-dark(#b23413,#ff9474)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans","IBM Plex Sans Arabic",Arial,sans-serif}
+h1,h2,h3{font-family:Alexandria,Arial,sans-serif;line-height:1.3;margin:0}
+h1{font-size:clamp(28px,5vw,42px)}h2{font-size:25px;margin-top:52px}h3{font-size:18px}
+p{margin:8px 0;max-width:68ch}a{color:var(--hotink)}
+.w{max-width:920px;margin:0 auto;padding:0 20px}
+header{background:#0d4a4f;color:#fff;padding:30px 0 26px}header .w{display:flex;gap:20px;justify-content:space-between;align-items:flex-start}
+button{font:600 15px/1.3 inherit;font-family:inherit;color:inherit;background:none;border:1.5px solid var(--line);border-radius:7px;padding:10px 15px;cursor:pointer;min-height:44px}
+button[aria-pressed=true]{background:#0d4a4f;border-color:#0d4a4f;color:#fff}header button{border-color:#7fb3b4;flex:none}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--hotink);outline-offset:2px}
+.go{background:var(--hot);border-color:var(--hot);color:#fff}
+article{border-top:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:210px 1fr;gap:6px 28px}
+h2+p+article,h2+article{margin-top:18px}
+.where{color:var(--hotink);font-weight:600;font-size:15px}dl{margin:0}dt{font-weight:600;font-size:14px;margin-top:8px}dl dt:first-child{margin-top:0}dd{margin:0;max-width:62ch}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}textarea{width:100%;font:inherit;font-size:16px;color:inherit;background:var(--soft);border:1px solid var(--line);border-radius:7px;padding:10px 12px}
+.sub{font-size:14px}footer{background:#0d4a4f;color:#fff;margin-top:56px;padding:24px 0}
+@media(max-width:680px){article{grid-template-columns:1fr}}
+@media print{.noprint{display:none}article{break-inside:avoid}header,footer{background:none;color:#000}}
+</style>
+</head>
+<body>
+<header><div class="w"><div><h1 id="h"></h1><p id="lead"></p></div><button id="lang" class="noprint"></button></div></header>
+<main class="w" id="m"></main>
+<footer><div class="w"><p id="f"></p></div></footer>
+<script>
+let lang='en';const t=(e,a)=>lang==='en'?e:a,$=q=>document.querySelector(q);
+let A={};try{A=JSON.parse(localStorage['review-answers']||'{}')}catch{}
+const save=()=>{try{localStorage['review-answers']=JSON.stringify(A)}catch{}};
+// where, title, before, now, sources
+const FIX=()=>[
+[t('Day 4, bronchospasm case','يوم 4، حالة bronchospasm'),t('Anaphylaxis had no treatment','الـ anaphylaxis كانت من غير علاج'),t('"Think anaphylaxis", with no action.','"فكّر في anaphylaxis"، من غير أي خطوة.'),t('Stop the trigger, call for help, and start with adrenaline 50 micrograms IV in adults under anesthesia. Start CPR if systolic pressure is below 50 mmHg.','وقّف السبب، اطلب مساعدة، وابدأ بـ adrenaline ⁦50 micrograms IV⁩ للبالغ تحت التخدير. وابدأ CPR لو الـ systolic أقل من ⁦50 mmHg⁩.'),[['Resuscitation Council UK','https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf']]],
+[t('Day 5, arrest with a normal ECG','يوم 5، arrest مع ECG طبيعي'),t('Adrenaline had no dose','الـ adrenaline كان من غير جرعة'),t('"Adrenaline as soon as possible."','"adrenaline بأسرع ما يمكن."'),t('In a monitored patient under anesthesia, start small: 50 micrograms IV in adults. If the heart has not restarted after about 4 minutes of CPR, give 1 mg doses.','لو المريض متراقب وتحت التخدير، ابدأ بجرعة صغيرة: ⁦50 micrograms IV⁩ للبالغ. ولو القلب ما رجعش بعد حوالي 4 دقايق CPR، ادي جرعات ⁦1 mg⁩.'),[['NAP7','https://pubmed.ncbi.nlm.nih.gov/38733063/']]],
+[t('Day 1, wrong gas in the pipeline','يوم 1، غاز غلط في الـ pipeline'),t('The order was not clear','الترتيب ما كانش واضح'),t('"Disconnect the hose and open the cylinder."','"افصل الخرطوم وافتح الـ cylinder."'),t('Disconnect the wall hose first. Then open the cylinder.','افصل الخرطوم من الحيطة الأول. وبعدين افتح الـ cylinder.'),[['OpenAnesthesia','https://www.openanesthesia.org/wall-oxygen-failure/']]],
+[t('Day 4, malignant hyperthermia','يوم 4، malignant hyperthermia'),t('Dantrolene had no dose','الـ dantrolene كان من غير جرعة'),t('"Give dantrolene by your hospital protocol."','"ادي dantrolene حسب بروتوكول المستشفى."'),t('2 to 3 mg/kg IV, then 1 mg/kg every 5 minutes until controlled. Charcoal filters on both limbs of the circuit.','⁦2‑3 mg/kg IV⁩، وبعدين ⁦1 mg/kg⁩ كل 5 دقايق لحد السيطرة. وcharcoal filters على الـ limbs الاتنين للـ circuit.'),[['Association of Anaesthetists 2020','https://pubmed.ncbi.nlm.nih.gov/33399225/'],[t('Crisis sheet','ورقة الطوارئ'),'https://rightdecisions.scot.nhs.uk/sjh-theatres-and-anaesthetics/anaesthetic-emergencies/3-8-malignant-hyperthermia-crisis']]],
+[t('Day 7, laryngospasm','يوم 7، laryngospasm'),t('No plan without an IV line','مفيش خطة لو مفيش IV line'),t('Only IV doses.','جرعات IV بس.'),t('Suxamethonium into a large muscle, up to 4 mg/kg. Have atropine ready.','‏suxamethonium في عضلة كبيرة، لحد ⁦4 mg/kg⁩. وجهّز atropine.'),[[t('Association of Paediatric Anaesthetists','Association of Paediatric Anaesthetists'),'https://www.apagbi.org.uk/downloads/hottopic/12hot-topic-sux.pdf']]],
+[t('Day 4, methaemoglobin','يوم 4، methaemoglobin'),t('One drug warning was missing','تحذير دواء كان ناقص'),t('Before methylene blue, ask about G6PD deficiency.','قبل methylene blue اسأل عن G6PD deficiency.'),t('Ask about antidepressants too, such as SSRIs. The mix can cause serotonin syndrome.','واسأل كمان عن أدوية الاكتئاب زي الـ SSRIs. الاتنين مع بعض ممكن يعملوا serotonin syndrome.'),[['FDA','https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-updated-information-about-drug-interaction-between-methylene-blue']]],
+[t('Day 8, bowel obstruction','يوم 8، bowel obstruction'),t('Emptying the stomach was not mentioned','تفريغ المعدة ما كانش مذكور'),t('Cuffed tube and rapid sequence induction.','أنبوبة بـ cuff وrapid sequence induction.'),t('Also ask your senior about a nasogastric tube before induction.','واسأل الـ senior كمان عن nasogastric tube قبل الـ induction.'),[['SALG','https://www.salg.ac.uk/salg-publications/patient-safety-update/patient-safety-update-november-2024-february-2025/airway-complications-3/']]],
+[t('Day 8, stiff bag after a laryngeal mask','يوم 8، البالونة ناشفة بعد الـ laryngeal mask'),t('Only one cause was given','سبب واحد بس كان مذكور'),t('A folded epiglottis.','الـ epiglottis متنية.'),t('If the patient is light, think of laryngospasm too, and deepen first.','لو التخدير خفيف، فكّر في laryngospasm كمان، وعمّق التخدير الأول.'),[]],
+[t('Day 1, oxygen cylinder','يوم 1، أسطوانة الـ O2'),t('Two pages gave different numbers','صفحتين فيهم رقمين مختلفين'),t('Day 1 said a full E cylinder holds about 600 L. Day 2 says 680 L.','يوم 1 قال إن الـ E cylinder المليانة حوالي 600 L. ويوم 2 بيقول 680 L.'),t('The number was removed from Day 1.','الرقم اتشال من يوم 1.'),[]]];
+const ASK=()=>[
+[t('Day 8, case 5','يوم 8، حالة 5'),t('Stomach fluid appears while a laryngeal mask is in place. The page says: stop surgery, 100% oxygen, head down, suction, deepen, prepare to intubate. Is this order right? Should the mask stay in at first?','سائل من المعدة ظهر والـ laryngeal mask في مكانه. الصفحة بتقول: وقف الجراحة، 100% O2، نزّل الراس، suction، عمّق التخدير، وجهّز للأنبوبة. الترتيب ده صح؟ والـ mask يفضل في الأول؟'),t('We found no source for this order. This is the most important question.','ما لقيناش مصدر للترتيب ده. ده أهم سؤال.')],
+[t('Day 5','يوم 5'),t('When do you start chest compressions in a patient under anesthesia with a very low arterial pressure?','تبدأ chest compressions إمتى لو المريض تحت التخدير والضغط واطي جدًا؟'),t('Below 50 mmHg systolic is used for anaphylaxis. For other causes we could not confirm one agreed number.','في الـ anaphylaxis الرقم هو systolic أقل من ⁦50 mmHg⁩. في الأسباب التانية ما قدرناش نأكد رقم متفق عليه.')],
+[t('Day 5, case 1','يوم 5، حالة 1'),t('Do you accept a small first dose of adrenaline (50 micrograms IV) in a monitored arrest under anesthesia?','موافق على أول جرعة adrenaline صغيرة (⁦50 micrograms IV⁩) في arrest لمريض متراقب تحت التخدير؟'),''],
+[t('Day 7, case 4','يوم 7، حالة 4'),t('Laryngospasm: the page gives propofol 0.25 to 0.5 mg/kg IV, then suxamethonium 0.1 to 0.5 mg/kg IV, or 1 to 2 mg/kg if severe. Do you teach these doses?','‏laryngospasm: الصفحة بتقول propofol ⁦0.25‑0.5 mg/kg IV⁩، وبعدين suxamethonium ⁦0.1‑0.5 mg/kg IV⁩، أو ⁦1‑2 mg/kg⁩ لو شديد. بتعلّموا الجرعات دي؟'),''],
+[t('Day 7, case 5','يوم 7، حالة 5'),t('Mask ventilation fails in severe obesity and no relaxant has been given. Do you agree with giving the relaxant, then a supraglottic airway or tube?','الـ mask ventilation فشل في سمنة شديدة ولسه مفيش relaxant. موافق ندي الـ relaxant، وبعدين supraglottic airway أو أنبوبة؟'),''],
+[t('Day 6, case 3','يوم 6، حالة 3'),t('Dental abscess with a very small mouth opening. Is awake nasal intubation, with a surgical airway ready, your first choice?','‏dental abscess وفتحة البق صغيرة جدًا. اختيارك الأول awake nasal intubation مع surgical airway جاهز؟'),''],
+[t('Day 8','يوم 8'),t('Is below 60 cmH2O your limit for laryngeal mask cuff pressure? Do you have a manometer?','الحد عندكم لضغط الـ cuff في الـ laryngeal mask أقل من ⁦60 cmH2O⁩؟ وعندكم manometer؟'),''],
+[t('All days','كل الأيام'),t('Which local rules in Egypt are different: cylinder colours, pipeline pressure, drug concentrations or emergency numbers?','إيه القواعد المختلفة في مصر: ألوان الأسطوانات، ضغط الـ pipeline، تركيز الأدوية، أو أرقام الطوارئ؟'),''],
+[t('All days','كل الأيام'),t('Is anything on the pages unsafe for a first-year resident?','في أي حاجة في الصفحات خطر على resident في أول سنة؟'),'']];
+const OPT=()=>[['ok',t('Correct','صح')],['change',t('Needs a change','محتاج تعديل')],['unsure',t('Not sure','مش متأكد')]];
+function draw(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';$('#lang').textContent=t('العربية','English');
+$('#h').textContent=t('Problems to review','مشاكل محتاجة مراجعة');$('#lead').textContent=t('Anesthesia training project, Days 1 to 8. An AI check found and fixed nine points. Nine questions still need a human consultant.','مشروع تدريب التخدير، الأيام 1 لـ 8. مراجعة بالـ AI لقت 9 نقط وصلّحتها. ولسه 9 أسئلة محتاجة consultant بشري.');
+$('#m').innerHTML=`<h2>${t('Questions for the consultant','أسئلة للـ consultant')}</h2><p>${t('Choose an answer and add a note if you want. Then press Copy my answers and send the text back.','اختار إجابة واكتب ملاحظة لو حابب. وبعدين دوس "انسخ إجاباتي" وابعت النص.')}</p>`+ASK().map((q,i)=>`<article><div class="where">${i+1}. ${q[0]}</div><div><h3>${q[1]}</h3>${q[2]?`<p>${q[2]}</p>`:''}${[1,7,8].includes(i)?'':`<div class="seg" role="group" aria-label="${t('Answer','الإجابة')} ${i+1}">${OPT().map(o=>`<button data-q="${i}" data-v="${o[0]}" aria-pressed="${A[i]?.v===o[0]}">${o[1]}</button>`).join('')}</div>`}<textarea rows="2" data-n="${i}" aria-label="${t('Note for question','ملاحظة على سؤال')} ${i+1}" placeholder="${t('Your wording or note','تعديلك أو ملاحظتك')}"></textarea></div></article>`).join('')
++`<div class="seg noprint"><button class="go" id="copy">${t('Copy my answers','انسخ إجاباتي')}</button><button id="print">${t('Print this page','اطبع الصفحة')}</button></div><p id="msg" class="sub" aria-live="polite">${t('Answers are kept on this device only. Do not write patient details.','الإجابات محفوظة على الجهاز ده بس. وما تكتبش بيانات مرضى.')}</p><textarea id="out" rows="8" hidden readonly aria-label="${t('Your answers as text','إجاباتك كنص')}"></textarea>
+<h2>${t('Nine points already fixed','9 نقط اتصلّحت')}</h2><p>${t('The most important come first. Please check these too.','الأهم الأول. ومحتاجين مراجعة برضه.')}</p>`+FIX().map(f=>`<article><div class="where">${f[0]}</div><div><h3>${f[1]}</h3><dl><dt>${t('Before','قبل')}</dt><dd>${f[2]}</dd><dt>${t('Now','دلوقتي')}</dt><dd>${f[3]}</dd><dt>${t('Source','المصدر')}</dt><dd>${f[4].length?f[4].map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join(', '):f[0].match(/laryngeal/)?t('Standard teaching. No source found.','تعليم متعارف عليه. ما لقيناش مصدر.'):t('Comparison of the two pages.','مقارنة بين الصفحتين.')}</dd></dl></div></article>`).join('');
+document.querySelectorAll('[data-n]').forEach(e=>e.value=A[e.dataset.n]?.n||'');
+$('#f').textContent=t('For education only. This was an AI check, not a consultant approval. Sources were read as search excerpts, not full text. The live answers of the AI consultant were not checked.','للتعليم بس. دي مراجعة بالـ AI، مش موافقة consultant. المصادر اتقرت كملخصات بحث، مش النص الكامل. وردود الـ AI consultant الحية ما اتراجعتش.')}
+$('#lang').onclick=()=>{lang=lang==='en'?'ar':'en';draw()};
+$('#m').oninput=e=>{const i=e.target.dataset.n;if(i){(A[i]??={}).n=e.target.value;save()}};
+$('#m').onclick=async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.q){const i=b.dataset.q,a=A[i]??={};a.v=a.v===b.dataset.v?'':b.dataset.v;save();b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',a.v===x.dataset.v));return}
+if(b.id==='print')return print();
+if(b.id==='copy'){const o=$('#out'),l=Object.fromEntries(OPT());o.value=ASK().map((q,i)=>`${i+1}. ${q[0]}: ${q[1]}\n${t('Answer','الإجابة')}: ${l[A[i]?.v]||(A[i]?.n?t('see note','شوف الملاحظة'):t('no answer','مفيش إجابة'))}${A[i]?.n?'\n'+t('Note','ملاحظة')+': '+A[i].n:''}`).join('\n\n');o.hidden=false;try{await navigator.clipboard.writeText(o.value);$('#msg').textContent=t('Copied. Paste it in the chat with Claude.','اتنسخ. الصقه في الشات مع Claude.')}catch{o.select();$('#msg').textContent=t('Select the text below and copy it.','حدّد النص اللي تحت وانسخه.')}}};
+draw();
+</script>
+</body>
+</html>

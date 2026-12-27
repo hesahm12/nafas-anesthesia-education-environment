@@ -19,6 +19,7 @@ Goal: open the airway first, then seal, squeeze gently, and confirm every breath
 - Relaxant: Warters 2011, difficult group score 4.2 to 1.9. Joffe 2015, 210 patients, none became impossible after it.
 - PreVent 2019, 401 ICU patients: SpO2 below 80% in 21 with mask breaths and 45 without. Aspiration 2.5% and 4%, not significant, trial too small to exclude an increase.
 - Laryngospasm: 100% oxygen with CPAP, Larson manoeuvre, then deepen. Propofol 0.25 to 0.5 mg/kg (NHS guide). Suxamethonium 0.1 to 0.5 mg/kg, or 1 to 2 mg/kg if severe (LITFL).
+- Laryngospasm without an IV line: suxamethonium IM up to 4 mg/kg. Sources quote 2 to 5 mg/kg. Atropine ready, because hypoxia with suxamethonium can cause bradycardia.
 
 ## Sources
 
@@ -36,6 +37,7 @@ Goal: open the airway first, then seal, squeeze gently, and confirm every breath
 - LITFL, laryngospasm. https://litfl.com/laryngospasm/
 - Oral airway size. https://www.gla.ac.uk/media/Media_955399_smxx.pdf
 - Core Topics in Airway Management, face mask ventilation. https://www.cambridge.org/core/books/core-topics-in-airway-management/face-mask-ventilation/404467A2BB912A9606666826A3FAA829
+- Suxamethonium, paediatric anaesthetists. https://www.apagbi.org.uk/downloads/hottopic/12hot-topic-sux.pdf
 
 Checked on 2026-12-27 through search excerpts, not full text. Standard teaching that was not confirmed: ear level with the breastbone in obesity, when to avoid a nasal airway, where each finger goes, the one second breath, that pressing the abdomen can bring up stomach contents, that gas starts to enter the stomach at 15 to 20 cmH2O, and the grade 1 and 2 wording of the Han scale. The live patient is a simple teaching model: breath size, leak, stomach gas, SpO2 and CO2 are example values, and oxygen changes ten times faster than in life. The anatomy is drawn by code and is approximate.
 
