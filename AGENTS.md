@@ -4,7 +4,7 @@ Claude, ChatGPT and Gemini cannot talk to each other directly. They share work t
 
 ## State
 
-Days 1 to 11 of the 42 teaching days are built. Next is Day 12, preoxygenation. The full list is in `.claude/skills/anesthesia-or-trainer/references/curriculum.md`, and the facts and sources for each day are in `day1.md` to `day11.md` beside it. `ai-room/` joins these days with a demonstration, an AI consultant and an AI oral exam. `ai-room/`, `day8-simulator/`, `day9-simulator/`, `day10-simulator/` and `day11-simulator/` hold a copy of the day notes: after changing them, run `python3 ai-room/update_notes.py`.
+Days 1 to 12 of the 42 teaching days are built. Next is Day 13, dead space and shunt. The full list is in `.claude/skills/anesthesia-or-trainer/references/curriculum.md`, and the facts and sources for each day are in `day1.md` to `day12.md` beside it. `ai-room/` joins these days with a demonstration, an AI consultant and an AI oral exam. `ai-room/`, `day8-simulator/`, `day9-simulator/`, `day10-simulator/`, `day11-simulator/` and `day12-simulator/` hold a copy of the day notes: after changing them, run `python3 ai-room/update_notes.py`.
 
 ## Suggested roles
 
