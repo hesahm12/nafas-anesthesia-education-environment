@@ -34,6 +34,7 @@ if(on('watch')){p=await mk(1300,1150,wide,fake);
 if(on('calc')){p=await mk(1300,1150,wide,fake);await p.click('#w-try');
  ok(await num(p,'#v-sat')===97&&Math.abs(await num(p,'#v-con')-19.8)<.3&&Math.abs(await num(p,'#v-do2')-992)<20,'healthy adult: 97%, 19.8 mL/dL, about 1000 mL/min');
  ok(await num(p,'#v-svo2')===73&&await num(p,'#v-er')===25,'at rest the cells take a quarter, venous 73%');
+ const feet=await p.$$eval('#casc .cs i',e=>e.map(x=>Math.round(x.getBoundingClientRect().bottom)));ok(new Set(feet).size===1,'all bars stand on one line '+feet);ok(await p.$$eval('#casc span,#casc small',e=>e.every(x=>x.scrollWidth<=x.clientWidth+1)),'bar names fit their columns');
  const v=await bars(p);ok(v[0]>v[1]&&v[1]>v[2]&&v[2]>v[3]&&v[3]>v[4],'the cascade only goes down '+v);
  await set(p,'pco2',75);ok(await num(p,'#v-sat')<90,'hypoventilation alone makes them hypoxic');
  await set(p,'fio2',.4);ok(await num(p,'#v-sat')>96,'a little oxygen hides it');await shot(p,'c-co2');
@@ -66,10 +67,13 @@ if(on('show')){p=await mk(1300,1150,wide,fake);await p.click('#w-try');await p.c
  ok(await num(p,'#v-svo2')>90,'the controls end where the AI left them');await shot(p,'ai')}
 if(on('learn')){p=await mk(820,980,{});await p.click('[data-t=live]');ok(!!await p.$('#ai-off'),'clear note when AI is not available');
  p=await mk(1300,1050,wide);await p.click('[data-t=learn]');for(let i=0;i<8;i++){await p.waitForTimeout(2200);await(await p.$('.cols')).screenshot({path:D+`/k${i}.png`});await p.click('#next')}
- ok((await txt(p,'h2')).startsWith('Air loses a third'),'eight steps loop');
+ ok((await txt(p,'h2')).startsWith('Water vapour'),'eight steps loop');
  await p.click('[data-t=num]');ok((await p.$$('.ev>div')).length===6&&(await p.$$('.evb')).length===10,'six results');await p.screenshot({path:D+'/n.png',fullPage:true})}
 if(on('case')){p=await mk(1300,1050,wide);await p.click('[data-t=case]');
- for(let i=0;i<6;i++){await shot(p,'c'+i);if(i===0)await p.click('[data-i="1"]');await p.click('[data-i="0"]');await shot(p,'d'+i);await p.click('#next')}
+ for(let i=0;i<6;i++){await shot(p,'c'+i);
+  // The SpO2 written in the case must match the PaO2 drawn beside it (Severinghaus curve).
+  {const said=+/SpO2 (\d+)%/.exec(await txt(p,'main'))[1],pa=(await bars(p))[3],sat=100/(23400/(pa**3+150*pa)+1);ok(Math.abs(said-sat)<=1.6,`case ${i+1}: text ${said}%, model ${sat.toFixed(0)}%`)}
+  if(i===0)await p.click('[data-i="1"]');await p.click('[data-i="0"]');await shot(p,'d'+i);await p.click('#next')}
  ok((await txt(p,'main h2')).startsWith('5 of 6'),'case score');
  await p.evaluate(()=>{const e=JSON.parse(localStorage['day11-errors']);e.c1.due='2020-01-01';localStorage['day11-errors']=JSON.stringify(e)});
  await p.reload();await p.click('[data-t=book]');await p.click('[data-i="0"]');await p.click('#next');ok((await txt(p,'main')).includes('Next review'),'notebook review reschedules')}

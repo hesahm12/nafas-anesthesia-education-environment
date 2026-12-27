@@ -12,7 +12,7 @@ Everything on the page is adult physiology at a steady state. The cases are fict
 | In the alveolus | about 100 mmHg | PAO2 = PiO2 − PaCO2 / 0.8 (alveolar gas equation, R = 0.8) |
 | In the artery | about 95 mmHg | alveolar value minus the shunt and the normal A–a difference |
 | Mixed venous | about 40 mmHg, SvO2 70 to 75% | after the tissue takes about 25% of the oxygen delivered |
-| In the mitochondria | about 1 to 5 mmHg | intramyocyte PO2 20 to 30 mmHg at rest, 2 to 5 mmHg at maximal exercise; mitochondria keep working down to about 0.5 to 4 mmHg |
+| Inside a hard-working muscle cell | 2 to 5 mmHg (20 to 30 at rest) | measured in human muscle; shown on the chart, not calculated |
 
 ## The equations the page uses
 
@@ -28,32 +28,32 @@ Everything on the page is adult physiology at a steady state. The cases are fict
 
 ## Numbers used on the page, with sources
 
-- **Atelectasis under general anesthesia**: detected on CT in about 90% of patients; 20 to 25% of lung
-  poorly aerated or collapsed. Anesthesiology review 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9869183
-- **FRC falls 15 to 20% at induction**, and 30 to 40% inspired oxygen is usually enough to correct the
-  resulting hypoxaemia in healthy lungs. Lumb, BJA Education 2019, https://pmc.ncbi.nlm.nih.gov/articles/PMC7807960
-- **Shunt under anesthesia is commonly 5 to 10% of the cardiac output.** Same 2022 review.
-- **Capillary transit time** about 0.25 to 0.75 s at rest; equilibration takes roughly a third of it.
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC8315793
-- **Extraction ratio**: whole body about 25% at rest, heart about 60%, kidney under 15%; the critical
-  value for the whole body is about 70%, after which consumption follows delivery and lactate rises.
-  LITFL, https://litfl.com/oxygen-extraction-ratio/ (a teaching summary, not a study).
-- **Mitochondrial PO2**: intramyocyte 20 to 30 mmHg at rest, 2 to 5 mmHg at maximal exercise; critical
-  mitochondrial PO2 about 0.5 to 4 mmHg. https://pmc.ncbi.nlm.nih.gov/articles/PMC8890444
-- **Anaemia with a normal saturation**: halving haemoglobin halves content with an unchanged curve.
+- **Atelectasis under general anesthesia**: found on CT in 90% of patients without cardiopulmonary disease,
+  with up to 20 to 25% of lung collapsed or poorly aerated. Anesthesiology review 2022,
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC9869183 Lumb gives 75 to 90%.
+- **FRC falls 15 to 20%** within seconds of induction. Overall shunt fraction (atelectasis plus low V/Q) is
+  about 10%. Going to 30 to 40% oxygen corrects low V/Q and hypercapnia, not atelectasis. PEEP limits
+  atelectasis; a recruitment manoeuvre of 30 to 40 cm H2O re-opens it. Lumb, BJA Education 2019, read in full,
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC7807960
+- **Time in the lung capillary**: about 0.75 s at rest and about 0.25 s in heavy exercise; oxygen is level with
+  the alveolus in the first third. StatPearls, search excerpt only, https://www.statpearls.com/point-of-care/26710
+- **Extraction ratio**: whole body 25% at rest, heart above 60%, kidney below 15%; the ceiling is believed to be
+  about 70%, after which lactate rises. LITFL teaching summary, https://litfl.com/oxygen-extraction-ratio/
+- **Oxygen inside human muscle cells**: 20 to 30 mmHg at rest, 2 to 5 mmHg in heavy exercise. The critical value
+  quoted there from Chance 1978 is 0.1 to 0.5 mmHg. Review 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8890444
+- **Anaemia**: halving haemoglobin halves content with little or no change in saturation or PaO2.
   Collins 2015, https://pmc.ncbi.nlm.nih.gov/articles/PMC4666443
-- **Healthy volunteers at Hb 5 g/dL**: 32 resting healthy adults, isovolaemic haemodilution to 5 g/dL
-  with no sign of inadequate oxygen delivery; a separate 2000 study found worse memory at 5 g/dL but not
-  at 6. Weiskopf, JAMA 1998, https://pubmed.ncbi.nlm.nih.gov/9438742/ — read as abstract and summaries
-  only. **This is not a transfusion threshold for a sick patient.**
-- **Everest**: four climbers at 8,400 m breathing air had a mean PaO2 of 24.6 mmHg (3.3 kPa, range 2.5
-  to 3.9) with a mean alveolar-to-arterial difference of 5.4 mmHg. Grocott, NEJM 2009,
-  https://pubmed.ncbi.nlm.nih.gov/19129527/ — read as abstract and summaries only.
-  Barometric pressure at the summit is about 253 mmHg, giving an inspired PO2 of about 43 mmHg (West).
-- **Histotoxic hypoxia (cyanide)**: oxygen arrives and is not used, so venous saturation is high while
-  lactate rises; lactate above 10 mmol/L after smoke inhalation supports the diagnosis. Treatment follows
-  local protocol. LITFL, https://litfl.com/cyanide-poisoning-ccc/
-- **Carbon monoxide**: a standard pulse oximeter reads falsely high. Collins 2015 (above).
+- **Haemoglobin 5 g/dL**: 32 conscious healthy resting people (11 before surgery, 21 volunteers), blood volume
+  kept normal, no evidence of inadequate delivery. Weiskopf 1998, https://pubmed.ncbi.nlm.nih.gov/9438742/
+  In 9 volunteers memory was worse at 5 g/dL but not at 6. Weiskopf 2000,
+  https://pubmed.ncbi.nlm.nih.gov/10839915/ Abstracts only. **Not a transfusion threshold for a sick patient.**
+- **Everest**: at 8,400 m, four samples had a mean PaO2 of 24.6 mmHg and a mean alveolar-arterial difference of
+  5.4 mmHg; mean PaCO2 was 13.3 mmHg. Grocott 2009, abstract only, https://pubmed.ncbi.nlm.nih.gov/19129527/
+  Summit values from West: pressure 253, inspired PO2 43, alveolar PO2 35, alveolar PCO2 7.5 mmHg (excerpts).
+  The page's model gives an alveolar PO2 of 33 there.
+- **Cyanide**: high venous saturation on oxygen with raised lactate; above 10 mmol/L supports it. Smoke
+  inhalation is a cause, and carbon monoxide may be present too. LITFL, https://litfl.com/cyanide-poisoning-ccc/
+- **Carbon monoxide**: most pulse oximeters read it as normal saturation. Collins 2015 (above).
 
 ## What the model cannot show
 
@@ -66,10 +66,13 @@ Everything on the page is adult physiology at a steady state. The cases are fict
   methaemoglobin. The page says so under the controls.
 - VO2 is set by the learner rather than following delivery, except that blocked cells drop it to 70 mL/min.
   The 70 mL/min figure is a teaching choice, not a measurement.
-- The mitochondrial step on the chart is drawn as a range (1 to 5 mmHg), not calculated.
+- The last bar on the chart is a measured range (2 to 5 mmHg), not calculated.
+- It has no hypoxic pulmonary vasoconstriction and holds cardiac output still, so 100% oxygen with a 25% shunt
+  gives a PaO2 of about 150 mmHg. A real patient can differ a lot.
 
 ## Not confirmed
 
+- Only Lumb 2019 was read from start to end. The other papers were searched for the facts above.
 - The exact shape of the "critical oxygen delivery" knee in people. The page uses extraction above 70%
   as the point where lactate rises, which is the usual teaching figure, not a measured threshold for an
   individual patient.
@@ -80,5 +83,5 @@ Everything on the page is adult physiology at a steady state. The cases are fict
 
 1. Start with the cascade chart, not the equation. Break one step and let the learner watch the rest fall.
 2. Ask: "SpO2 is 100%. Name three patients whose cells are still starving." (anaemia, low output, blocked cells)
-3. Shunt is the step extra oxygen cannot fix. Everything else gives way to oxygen, at least a little.
+3. On 100% oxygen a shunt patient can show a normal SpO2. The clue is the gap between alveolar and arterial PO2.
 4. End with the four causes of tissue hypoxia: hypoxaemic, anaemic, stagnant, histotoxic.

@@ -40,6 +40,6 @@ Education only. All cases are fictional. Simulation performance never authorises
 ## Still open
 
 - The original `nafas-anesthesia` package has not been supplied, so it is not here. `anesthesia-or-trainer` is an interim replacement.
-- Clinical sources for Days 1 to 8 were checked through search excerpts, not full text. For Day 9, eight sources were read in full. For Day 10, the official 2025 action cards and three papers were read in full, but not the full 2025 guideline paper. For Day 11, five papers were read in full; the Everest and volunteer studies were read as abstracts and summaries only. Each day note says what was not confirmed.
+- Clinical sources for Days 1 to 8 were checked through search excerpts, not full text. For Day 9, eight sources were read in full. For Day 10, the official 2025 action cards and three papers were read in full, but not the full 2025 guideline paper. For Day 11, one short paper was read in full; the others were searched for the facts used, and the Everest, low haemoglobin and capillary time figures come from abstracts and search excerpts. Each day note says what was not confirmed.
 - The AI room and the Day 8 to Day 11 AI consultants were tested with a stand-in for the AI. The quality of its real answers and marks has not been reviewed.
 - Training progress is stored in `~/.anesthesia-trainer/progress.json`, outside this repository.
