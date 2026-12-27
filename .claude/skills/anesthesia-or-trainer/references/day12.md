@@ -7,7 +7,7 @@ stops the breathing, and watches the clock. All cases are fictional.
 ## What the page teaches
 
 1. The lung is a small oxygen tank. On air it holds about 310 mL of oxygen in a 2.5 litre lung
-   (textbooks quote 400 to 450 mL for a 3 litre lung: the figure follows the FRC), against a body
+   (LITFL gives about 450 mL for an average healthy adult: the figure follows the FRC), against a body
    that uses about 250 mL a minute.
 2. Oxygen washes the nitrogen out and makes the same lung hold four to six times as much.
 3. A full tank buys about 8 minutes of apnoea in a healthy adult, about 35 seconds without.
@@ -28,7 +28,9 @@ Forward Euler, 0.25 s steps, recomputed from the start state whenever the learne
 - **Apnoea**: uptake = cardiac output × (CaO2 − CvO2). With an open airway, gas is drawn up from the
   pharynx at (uptake − CO2 returned), carrying whatever is waiting there; with a blocked airway nothing
   is drawn in and the FRC shrinks instead. Mixed venous content falls as the body keeps taking its VO2.
-- **PaCO2** rises 8 mmHg in the first minute, then 2 mmHg a minute (the usual teaching figures).
+- **PaCO2** rises 8 mmHg in the first minute, then 2 mmHg a minute. The slow rate was
+  chosen to match the trial below (measured 0.23 kPa, about 1.7 mmHg, a minute); the first-minute jump is a
+  teaching figure without a checked source.
 - **Saturation**: Severinghaus 1979, as on Day 11.
 - **Patients**: healthy FRC 2.50 L, VO2 250 mL/min, Hb 14, shunt 5%, cardiac output 5.0 L/min;
   obesity (BMI 45) 1.45 L, 360 mL/min, shunt 12%; 38 weeks pregnant 1.95 L, 320 mL/min, Hb 11.5;
@@ -71,19 +73,24 @@ Forward Euler, 0.25 s steps, recomputed from the start state whenever the learne
   The paper's "3 minutes beats 8 vital capacity breaths" line is about the bi-nasal cannulae, not the facemask.
 - **Apnoeic oxygenation in morbid obesity**: 80 patients, apnoea continued on purpose; median apnoea time
   18 minutes in both arms; desaturation to 92% in 5 of 41 with high-flow nasal oxygen against 14 of 39 with
-  low-flow (hazard ratio 0.27, 95% CI 0.11 to 0.65); PaCO2 rose to a mean of 10.7 (1.1) kPa.
+  15 L/min by a sealed facemask (hazard ratio 0.27, 95% CI 0.11 to 0.65); PaCO2 rose to a mean of 10.7 (1.1) kPa.
   British Journal of Anaesthesia 2023, read in full, https://pmc.ncbi.nlm.nih.gov/articles/PMC9875910
 - **Obesity airway guideline 2025**: ramped position of at least 30 degrees, Grade A; start preoxygenation as
-  early as is practical, Grade D; nasal oxygen alongside the facemask, Grade A; flag a BMI above 40 to the
-  team, Grade D. Preoxygenation sections read, https://pmc.ncbi.nlm.nih.gov/articles/PMC12351209
+  early as is practical, Grade D; nasal oxygen alongside the facemask, Grade A; discuss the BMI at the team
+  brief, Grade D. Written by SOBA UK, endorsed by the Difficult Airway Society. Preoxygenation sections read, https://pmc.ncbi.nlm.nih.gov/articles/PMC12351209
 - **Head-up preoxygenation in obesity**: 40 patients, 214 (28) s against 162 (38) s to a saturation of 90%
   (Altermatt 2005); 25 degrees head-up gave 201 against 155 s and a higher PaO2 (Dixon 2005).
-  Both through PMC and LITFL summaries, abstracts only.
-- **Pregnancy**: a published simulation gave 4 minutes 52 seconds against 7 minutes 25 seconds in a
-  non-pregnant adult. Reported in LITFL, https://litfl.com/apnoeic-oxygenation/ Secondary source.
+  Abstracts and search results only, https://pubmed.ncbi.nlm.nih.gov/15915022/ and
+  https://pubmed.ncbi.nlm.nih.gov/16306734/ Dixon timed the fall to 92%, not 90%.
+- **Obesity and safe apnoea time**: 24 patients, 364 s at normal weight, 247 s obese, 163 s morbidly obese.
+  Jense 1991, abstract only, https://pubmed.ncbi.nlm.nih.gov/2003967/
+- **Pregnancy**: a computer simulation (three pregnant, three non-pregnant subjects) gave a median of 4 min 52 s
+  (range 3:43 to 6:17) against 7 min 25 s (5:49 to 9:42) to a saturation below 90%. McClelland 2008, abstract
+  only, https://pubmed.ncbi.nlm.nih.gov/18289232/
 - **Tank sizes, consumption and the apnoea rule**: lung oxygen about 450 mL on air and about 3,000 mL on
   100% oxygen; VO2 about 250 mL/min; in apnoea only 8 to 20 mL/min of carbon dioxide returns, which is why
-  gas is drawn in. LITFL, https://litfl.com/apnoeic-oxygenation/ and https://litfl.com/pre-oxygenation/
+  gas is drawn in. LITFL, https://litfl.com/preoxygenation/ and https://litfl.com/apnoeic-oxygenation/
+- **Oxygen on haemoglobin**, 800 to 900 mL: worked out, not quoted (1.34 x Hb 14 g/dL x about 5 litres of blood).
 - **Target**: an end-tidal oxygen of 90%, with above 85% called adequate, is the figure used throughout
   the sources above. A non-rebreather at 15 L/min gives only 60 to 70% inspired oxygen.
 
@@ -102,8 +109,8 @@ Forward Euler, 0.25 s steps, recomputed from the start state whenever the learne
 
 ## Not confirmed
 
-- Only the four papers marked "read in full" above were read from start to end. The others were searched
-  for the facts quoted, and two (Altermatt, Dixon) are abstracts plus a teaching summary.
+- Only the three papers marked "read in full", and the LITFL preoxygenation page, above were read from start to end. The others were searched
+  for the facts quoted, and four (Jense, Altermatt, Dixon, McClelland) are abstracts only.
 - Edmark 2003 (36 women, 100 / 80 / 60% oxygen) is often quoted with times of 411 / 303 / 213 seconds.
   Those exact figures were found only on a blog, so they are **not** stated on the page.
 - The exact FiO2 of a nasal cannula with an open mouth varies widely between people; 0.62 is a
