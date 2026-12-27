@@ -14,7 +14,7 @@ Goal: get a view, watch the tube pass, and prove with sustained exhaled CO2 that
 8. Proof: sustained exhaled CO2, said aloud by two people. All four: rises in expiration and falls in inspiration, steady or growing over at least 7 breaths, more than 1 kPa (7.5 mmHg) above baseline, and fits the patient.
 9. If any part is missing: remove the tube and ventilate with a mask or laryngeal mask. If removal seems dangerous: look again at once with a videolaryngoscope or a flexible scope.
 10. Depth about 21 cm in women and 23 cm in men at the teeth. Cuff 20 to 30 cmH2O, measured. Tie, write it down, check again after every move.
-11. Few attempts, oxygen between them. SpO2 falling or repeated failure: say "failed intubation", call for help, go to Plan B.
+11. At most 3 attempts, plus 1 by a more experienced person (DAS 2025), with oxygen between them. SpO2 falling or repeated failure: say "failed intubation", call for help, go to Plan B.
 
 ## Grades of view (Cormack and Lehane)
 
@@ -43,6 +43,7 @@ Goal: get a view, watch the tube pass, and prove with sustained exhaled CO2 that
 - Royal College of Anaesthetists, sustained exhaled CO2: https://rcoa.ac.uk/sustained-exhaled-co2
 - No trace = wrong place, background: https://rcoa.ac.uk/safety-standards-quality/guidance-resources/capnography-no-trace-wrong-place
 - Difficult Airway Society guideline 2025: https://pubmed.ncbi.nlm.nih.gov/41203471/
+- Difficult Airway Society 2025, plan figures: https://das.uk.com/guidelines/das_intubation_guidelines/
 - Cochrane 2022, videolaryngoscopy: https://www.doi.org/10.1002/14651858.CD011136.pub3
 - Shiga 2005, difficult intubation: https://doi.org/10.1097/00000542-200508000-00027
 - BEAM 2018, bougie: https://pmc.ncbi.nlm.nih.gov/articles/PMC6134434
@@ -55,4 +56,4 @@ Goal: get a view, watch the tube pass, and prove with sustained exhaled CO2 that
 - LITFL, direct laryngoscopy: https://litfl.com/direct-laryngoscopy/
 - Tips for a hyperangulated blade: https://acepnow.com/article/tips-for-using-a-hyperangulated-video-laryngoscope
 
-Checked on 2026-12-27. Read in the full articles: the 2022 oesophageal intubation guideline, BEAM, BOUGIE, Sitzwohl, Sengupta, Cochrane 2022 (journal version), the grades table and LITFL. Checked through search excerpts only: DAS 2025, Shiga, Seegobin, IRIS, the Royal College of Anaesthetists pages and the hyperangulated blade tips. Not confirmed in a source: the exact attempt limit in DAS 2025, the four-part plan wording for a routine case, preoxygenation details for this page, and withdrawing a hyperangulated blade a little (the source says that too deep a blade makes the tube harder to pass). The live patient is a simple teaching model of a 70 kg man: cords 15 cm and carina 27 cm from the teeth, breath size, pressure, SpO2 and CO2 are example values, and oxygen changes ten times faster than in life. The grade comes from a line drawn in the model from the upper teeth past the blade, tongue and epiglottis. The anatomy is drawn by code and is approximate.
+Checked on 2026-12-27. Read in the full articles: the 2022 oesophageal intubation guideline, BEAM, BOUGIE, Sitzwohl, Sengupta, Cochrane 2022 (journal version), the grades table and LITFL. The DAS 2025 plan figures were read on das.uk.com, not the full paper. Checked through search excerpts only: Shiga, Seegobin, IRIS, the Royal College of Anaesthetists pages and the hyperangulated blade tips. Not confirmed in a source: preoxygenation details for this page, and withdrawing a hyperangulated blade a little (the source says that too deep a blade makes the tube harder to pass). The live patient is a simple teaching model of a 70 kg man: cords 15 cm and carina 27 cm from the teeth, breath size, pressure, SpO2 and CO2 are example values, and oxygen changes ten times faster than in life. The grade comes from a line drawn in the model from the upper teeth past the blade, tongue and epiglottis. The anatomy is drawn by code and is approximate.
