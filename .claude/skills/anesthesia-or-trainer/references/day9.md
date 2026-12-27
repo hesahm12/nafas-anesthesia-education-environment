@@ -6,8 +6,8 @@ Goal: get a view, watch the tube pass, and prove with sustained exhaled CO2 that
 
 1. Say the plan aloud: A tube, B laryngeal mask, C face mask, D front-of-neck airway. Check suction, two blades, two tube sizes, bougie, capnograph.
 2. Preoxygenate to end-tidal oxygen 90%. In obesity: ramp and head up.
-3. Head extended on a flexed neck, ear hole level with the sternal notch. Suspected neck injury: do not extend.
-4. Blade in on the right, sweep the tongue left, find the epiglottis, tip in the vallecula.
+3. Head extended on a flexed neck, ear hole level with the sternal notch, face level with the ceiling. Too much extension can hide the epiglottis. Suspected neck injury: do not extend.
+4. Blade in on the right, keep the tongue on the left (a hard sweep is not needed), find the epiglottis, tip in the vallecula.
 5. Lift along the handle, about 40 degrees, wrist straight. Never lever on the upper teeth. Tip position matters more than force.
 6. Poor view: change one thing with a reason. Head position, blade depth, pressure on the larynx from outside, bougie, videolaryngoscope. Never push blindly.
 7. Watch the tip and cuff pass between the cords. Hold the tube. This is not proof.
@@ -22,9 +22,9 @@ Goal: get a view, watch the tube pass, and prove with sustained exhaled CO2 that
 
 ## Mistakes
 
-- Food pipe: a few small CO2 waves can appear and then fade. SpO2 stays high for minutes after preoxygenation. Mist, chest movement and breath sounds can mislead.
+- Food pipe: a few small CO2 waves can appear and then fade. SpO2 stays high for minutes after preoxygenation. Mist, chest movement, breath sounds, bougie hold-up and a chest X-ray must not be used to exclude it.
 - Right main bronchus: CO2 wave normal, pressure up, SpO2 down, left lung collapses. 100% oxygen, cuff down, withdraw, check again.
-- Cardiac arrest: with a tube in the airway and good compressions some CO2 is still seen. A flat trace needs active exclusion of oesophageal intubation. The Royal College of Anaesthetists has retired "no trace = wrong place" and uses "sustained exhaled CO2".
+- Cardiac arrest: with a tube in the airway and good compressions some CO2 is still seen. If the peak is below 1 kPa (7.5 mmHg): check for a pulse, start compressions if there is none, and if it stays low treat the criteria as not met. A flat trace needs active exclusion of oesophageal intubation. The Royal College of Anaesthetists has retired "no trace = wrong place" and uses "sustained exhaled CO2".
 - Hyperangulated video blade: good picture, tube does not reach. Use a stylet shaped to the blade and withdraw the blade a little. Watch the mouth, not the screen, while the stylet goes in.
 
 ## Facts
@@ -55,4 +55,4 @@ Goal: get a view, watch the tube pass, and prove with sustained exhaled CO2 that
 - LITFL, direct laryngoscopy: https://litfl.com/direct-laryngoscopy/
 - Tips for a hyperangulated blade: https://acepnow.com/article/tips-for-using-a-hyperangulated-video-laryngoscope
 
-Checked on 2026-12-27 through search excerpts, not full text. Not confirmed in a source: the exact attempt limit in DAS 2025, the four-part plan wording for a routine case, the ear to sternal notch rule, entering on the right and sweeping the tongue left, the tube from the right corner of the mouth, and withdrawing a hyperangulated blade a little (the source says that too deep a blade makes the tube harder to pass). The live patient is a simple teaching model of a 70 kg man: cords 15 cm and carina 27 cm from the teeth, breath size, pressure, SpO2 and CO2 are example values, and oxygen changes ten times faster than in life. The grade comes from a line drawn in the model from the upper teeth past the blade, tongue and epiglottis. The anatomy is drawn by code and is approximate.
+Checked on 2026-12-27. Read in the full articles: the 2022 oesophageal intubation guideline, BEAM, BOUGIE, Sitzwohl, Sengupta, Cochrane 2022 (journal version), the grades table and LITFL. Checked through search excerpts only: DAS 2025, Shiga, Seegobin, IRIS, the Royal College of Anaesthetists pages and the hyperangulated blade tips. Not confirmed in a source: the exact attempt limit in DAS 2025, the four-part plan wording for a routine case, preoxygenation details for this page, and withdrawing a hyperangulated blade a little (the source says that too deep a blade makes the tube harder to pass). The live patient is a simple teaching model of a 70 kg man: cords 15 cm and carina 27 cm from the teeth, breath size, pressure, SpO2 and CO2 are example values, and oxygen changes ten times faster than in life. The grade comes from a line drawn in the model from the upper teeth past the blade, tongue and epiglottis. The anatomy is drawn by code and is approximate.

@@ -38,6 +38,6 @@ Education only. All cases are fictional. Simulation performance never authorises
 ## Still open
 
 - The original `nafas-anesthesia` package has not been supplied, so it is not here. `anesthesia-or-trainer` is an interim replacement.
-- Clinical sources were checked through search excerpts, not full text. See `.claude/skills/anesthesia-or-trainer/references/day1.md`.
+- Clinical sources for Days 1 to 8 were checked through search excerpts, not full text. For Day 9, eight sources were read in full. Each day note says what was not confirmed.
 - The AI room and the Day 8 and Day 9 AI consultants were tested with a stand-in for the AI. The quality of its real answers and marks has not been reviewed.
 - Training progress is stored in `~/.anesthesia-trainer/progress.json`, outside this repository.
