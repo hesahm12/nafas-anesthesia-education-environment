@@ -21,7 +21,7 @@ Days 1 to 12 of the 42 teaching days are built. Next is Day 13, dead space and s
 - Pictures are realistic, high quality and unique, with no text or logos. Label them as AI-generated, or as a computer-generated 3D model.
 - Name a source for every number. Say what was not checked. Never invent a reference.
 - If two assistants disagree, record both views with sources. An anesthesia consultant decides, not a vote between AIs.
-- Work on a branch, run the tests in `README.md`, and do not merge to `main` without the owner's approval.
+- Work on a branch, run the tests in `CONTRIBUTING.md`, and do not merge to `main` without the owner's approval.
 
 ## Review format
 

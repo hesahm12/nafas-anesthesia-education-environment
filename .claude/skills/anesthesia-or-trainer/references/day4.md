@@ -37,4 +37,4 @@ Checked on 2026-12-25 through search excerpts, not full text. Standard teaching 
 
 ## Day 4 web page
 
-The learner's private page: https://claude.ai/artifact/6gSz3Z35kSSbJxcQiu3DrE (slug `2dffb696-fde2-43ae-b1a1-9975dc59eb47`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: oesophageal tube, bronchospasm, disconnection, sudden fall, malignant hyperthermia, methaemoglobin.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/6gSz3Z35kSSbJxcQiu3DrE (slug `2dffb696-fde2-43ae-b1a1-9975dc59eb47`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: oesophageal tube, bronchospasm, disconnection, sudden fall, malignant hyperthermia, methaemoglobin.

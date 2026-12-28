@@ -48,4 +48,4 @@ Checked on 2026-12-26 through search excerpts, not full text. Standard teaching 
 
 ## Day 6 web page
 
-The learner's private page: https://claude.ai/artifact/YXF8n1MdgYkWmSEVxzkCtM (slug `ff44526d-dbbd-453e-a927-4af56037d356`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: sleep apnoea with class IV, fixed neck, dental abscess, old record of difficulty, labour, normal tests.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/YXF8n1MdgYkWmSEVxzkCtM (slug `ff44526d-dbbd-453e-a927-4af56037d356`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: sleep apnoea with class IV, fixed neck, dental abscess, old record of difficulty, labour, normal tests.

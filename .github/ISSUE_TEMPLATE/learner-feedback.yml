@@ -1,0 +1,31 @@
+name: Learner feedback
+description: Tell us what helped, what confused you, or what did not work
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public. Never include patient information.** English or Arabic is fine."
+  - type: input
+    id: day
+    attributes:
+      label: Which day did you try?
+    validations:
+      required: true
+  - type: textarea
+    id: learned
+    attributes:
+      label: What did you learn?
+  - type: textarea
+    id: confused
+    attributes:
+      label: What was confusing or did not work?
+  - type: input
+    id: device
+    attributes:
+      label: Phone or computer, and which browser?
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options: ["Anesthesia resident", "Anesthesia consultant or specialist", "Other doctor", "Nurse or technician", "Student", "Other"]

@@ -43,4 +43,4 @@ Checked on 2026-12-27 through search excerpts, not full text. Standard teaching 
 
 ## Day 7 web page
 
-The learner's private page: https://claude.ai/artifact/2dNnqXMTb4bU6QxF4ezswk (slug `0d2d57d6-c890-4bd7-abb0-7d0ba8391287`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: blocked airway, leak without teeth, stomach gas, laryngospasm, failed mask in obesity, ICU breaths before the tube.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/2dNnqXMTb4bU6QxF4ezswk (slug `0d2d57d6-c890-4bd7-abb0-7d0ba8391287`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: blocked airway, leak without teeth, stomach gas, laryngospasm, failed mask in obesity, ICU breaths before the tube.

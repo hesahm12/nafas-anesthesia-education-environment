@@ -35,4 +35,4 @@ Checked on 2026-12-25 through search excerpts, not full text. The normal pulse o
 
 ## Day 3 web page
 
-The learner's private page: https://claude.ai/artifact/NGUJ4kR1UCVshXuzqKanH9 (slug `ac38e39a-087c-49ab-957d-0e25791ad784`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: purple absorber, valve fault, low flow oxygen, dry absorbent, child dead space, faded indicator.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/NGUJ4kR1UCVshXuzqKanH9 (slug `ac38e39a-087c-49ab-957d-0e25791ad784`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: purple absorber, valve fault, low flow oxygen, dry absorbent, child dead space, faded indicator.

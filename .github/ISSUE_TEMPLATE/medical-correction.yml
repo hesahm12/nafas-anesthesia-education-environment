@@ -1,0 +1,46 @@
+name: Medical correction
+description: Something is wrong, unsafe or out of date
+title: "Correction: "
+labels: ["medical correction"]
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public. Never include patient information.** English or Arabic is fine."
+  - type: input
+    id: where
+    attributes:
+      label: Day and case or step
+      placeholder: Day 8, case 5
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What does the page say?
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What should it say, and why?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to a guideline, paper or textbook. Write "my experience" if there is none.
+    validations:
+      required: true
+  - type: dropdown
+    id: danger
+    attributes:
+      label: Could it harm a patient if someone followed it?
+      options: ["Yes", "No", "Not sure"]
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options: ["Anesthesia consultant or specialist", "Anesthesia resident", "Other doctor", "Nurse or technician", "Student", "Other"]

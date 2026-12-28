@@ -32,4 +32,4 @@ Checked on 2026-12-25 through search excerpts, not full text. Tipping and colour
 
 ## Day 2 web page
 
-The learner's private page: https://claude.ai/artifact/ViSk9nJq8CaDGJL9sj6Ur9 (slug `e8893e0a-742f-4ad5-86ce-3d4a8d234716`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: N2O gauge, cylinder time, wrong gas, tipped vaporiser, wrong agent, no agent delivered.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/ViSk9nJq8CaDGJL9sj6Ur9 (slug `e8893e0a-742f-4ad5-86ce-3d4a8d234716`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: N2O gauge, cylinder time, wrong gas, tipped vaporiser, wrong agent, no agent delivered.

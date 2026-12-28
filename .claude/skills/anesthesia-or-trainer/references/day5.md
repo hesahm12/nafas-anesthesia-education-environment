@@ -45,4 +45,4 @@ Checked on 2026-12-26 through search excerpts, not full text. Standard teaching 
 
 ## Day 5 web page
 
-The learner's private page: https://claude.ai/artifact/EwSDvHf2rDj7FPtnKQcjVN (slug `70e0829e-06e0-4a3b-ad5c-e93c70bcee3d`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: pulseless electrical activity, diathermy noise, transducer height, insufflation bradycardia, ventricular fibrillation, overdamped line.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/EwSDvHf2rDj7FPtnKQcjVN (slug `70e0829e-06e0-4a3b-ad5c-e93c70bcee3d`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: pulseless electrical activity, diathermy noise, transducer height, insufflation bradycardia, ventricular fibrillation, overdamped line.

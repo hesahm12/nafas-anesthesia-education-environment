@@ -1,46 +1,68 @@
-# nafas-anesthesia-education-environment
+# Anesthesia training before the operating room
 
-Anesthesia residency training. The project and its pages are in English. Days 1 to 10 and the chat trainer also teach in Egyptian Arabic.
+Interactive simulators for new anesthesia residents. Watch what happens inside the patient, take control, make the decision, and see why it was right or wrong. In English and Egyptian Arabic. Free and open source.
 
-Education only. All cases are fictional. Simulation performance never authorises independent patient care. Never add patient data to this repository.
+![Day 10, a failed intubation: the head and neck cut in half with a laryngoscope in the mouth, the four airway plans, and a monitor with no carbon dioxide wave](docs/day10.jpg)
 
-## Contents
+> **Education only.** All cases are fictional. No anesthesia consultant has reviewed the content yet. Success in a simulation never authorises unsupervised patient care. Always follow your supervisor and local protocols.
 
-- `.claude/skills/`: four skills that Claude Code loads when it opens this repository
-  - `anesthesia-or-trainer`: virtual shifts, vivas, error notebook and 1/3/7/14-day review. Start with "Start Day 1".
-  - `anesthesiologist`, `clinical-case-simulator`, `med-mentor`: third-party, see `THIRD_PARTY.md`
-- `day1-simulator/index.html`: Day 1 page with machine parts, six picture scenarios, pre-use check, five equipment failures and an error notebook. `ar.html` is the Egyptian Arabic version. `photos/` holds AI-generated equipment pictures (made with Higgsfield), not photographs of real devices. Opened from here it saves in the browser only. The hosted copy is private: https://claude.ai/artifact/NDGM49DcUbUSiFNR6PFpUX
-- `day2-simulator/index.html`: gas supply and vaporisers, with an oxygen cylinder calculator, a vaporiser lab and six cases. One file, with an English and Arabic switch. Its pictures are AI-generated too. Hosted copy, private: https://claude.ai/artifact/ViSk9nJq8CaDGJL9sj6Ur9
-- `day3-simulator/index.html`: breathing systems and CO2 absorption. A machine connected to a patient with moving gas, faults, a live CO2 trace, low flow and Mapleson calculators, and six cases. English and Arabic switch. AI-generated pictures. Hosted copy, private: https://claude.ai/artifact/NGUJ4kR1UCVshXuzqKanH9
-- `day4-simulator/index.html`: capnography and pulse oximetry. A live monitor inside a realistic picture, eleven wave patterns, an apnoea comparison, the oxygen dissociation curve and six cases. English and Arabic switch. AI-generated picture. Hosted copy, private: https://claude.ai/artifact/6gSz3Z35kSSbJxcQiu3DrE
-- `day5-simulator/index.html`: ECG, NIBP and arterial line. A machine that runs by itself with moving bellows and a live monitor, twelve wave patterns, labs for transducer height, damping, cuff size and ECG leads, and six cases. English and Arabic switch. AI-generated pictures, with moving parts added to the machine picture. Hosted copy, private: https://claude.ai/artifact/EwSDvHf2rDj7FPtnKQcjVN
-- `day6-simulator/index.html`: airway assessment. A 3D mouth with a movable light, a Mallampati quiz, a 3D head and neck for thyromental distance, a 1,000-patient picture of what the tests miss, and six cases. English and Arabic switch. The models are drawn in the browser with WebGL; `photos/` holds still pictures of them for browsers without it. Hosted copy, private: https://claude.ai/artifact/YXF8n1MdgYkWmSEVxzkCtM
-- `day7-simulator/index.html`: mask ventilation. A see-inside 3D patient: tilt the head, lift the jaw, add an oral airway and squeeze, and watch oxygen reach the lungs or the stomach beside a live monitor. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. Hosted copy, private: https://claude.ai/artifact/2dNnqXMTb4bU6QxF4ezswk
-- `day8-simulator/index.html`: supraglottic airways. A demonstration plays first: a laryngeal mask goes in, seen from inside the patient. Then the learner sets size, depth, jaw lift, cuff and squeeze beside an AI consultant that can move the mask. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. The AI works only on the hosted copy. Hosted copy, private: https://claude.ai/artifact/PEN327GfXBEEaxt9q5kvmK
-- `day9-simulator/index.html`: intubation and confirmation. Three linked pictures: the head from inside with the line of sight, the larynx as seen past the blade, and a drawn chest view. A demonstration plays first, including three common mistakes. Then the learner positions, lifts, passes the tube and proves it with seven CO2 waves, beside an AI consultant that can move the blade and tube. Stiff neck, videolaryngoscope, stylet and bougie. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. The AI works only on the hosted copy. Hosted copy, private: https://claude.ai/artifact/NkC3mL7qW5oFpFX1hc2xFU
-- `day10-simulator/index.html`: failed intubation and front-of-neck access. Two linked 3D models: the front of the neck, and the head and neck cut in half. A demonstration walks from Plan A to Plan D. Then the learner runs the emergency against the clock, says each failure aloud, and does scalpel, bougie, tube, beside an AI consultant that can do the steps. Patients differ: sometimes a mask works and waking up is right. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. The AI works only on the hosted copy. Hosted copy, private: https://claude.ai/artifact/Luj8DdseBoUHu8qqoEtWxE
-- `day11-simulator/index.html`: the oxygen cascade. Two linked 3D models: an alveolus with its capillary, and working tissue with its mitochondria. A demonstration walks the six steps from the air in the room to the inside of a cell. Then the learner sets inspired oxygen, breathing, shunt, altitude, haemoglobin, cardiac output and the cells themselves, and watches the cascade, the content, the delivery and the extraction move together, beside an AI consultant that can change the patient. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. The AI works only on the hosted copy. Hosted copy, private: https://claude.ai/artifact/M3F7W8Bu7QyVMdGY2KaUuQ
-- `day12-simulator/index.html`: preoxygenation. The first page that moves in time. Two linked 3D models: the inside of a lung, with the gas coloured by how much oxygen it holds, and the breathing bag on its hose. A demonstration fills the tank, stops the breathing and runs the clock. Then the learner picks the patient, the position, the device and the leak, drags the two time sliders and watches end-tidal oxygen, saturation, the store in millilitres and the safe apnoea time move together on one chart, beside an AI consultant that can change the patient. Eight steps, six study results and six cases. English and Arabic switch. Drawn with WebGL; `photos/` holds still pictures for browsers without it. The AI works only on the hosted copy. Hosted copy, private: https://claude.ai/artifact/XYMDHHL7pQc22KJ3KkypoR
-- `ai-room/index.html`: AI training room for Days 1 to 12. First a demonstration that plays by itself, then the learner controls the Day 7 patient beside an AI consultant that can move the patient, then an AI oral exam with scores. English and Arabic switch. The AI works only on the hosted copy, uses the viewer's own Claude account, and can be wrong. It reads the day notes, so run `python3 ai-room/update_notes.py` after changing them. Hosted copy, private: https://claude.ai/artifact/FRKsULFYFx9hB1xcjt9y5b
-- `reviews/`: content reviews. `days1-8-claude.md` is an AI review with a checklist for a human anesthesia consultant
-- `consultant-review/index.html`: the problems found so far and nine questions for a human consultant, with answer buttons and a copy button. English and Arabic switch
-- `AGENTS.md`: how several AI assistants share this project
-- `project-overview/index.html`: what is built and a proposed six-month plan, for showing the project to others
-- `simulators/fetch.sh`: downloads four reviewed third-party simulators at pinned commits
-- `tests/`: `python3 tests/check_skills.py` (needs PyYAML) and `node tests/check_simulator.js [output folder] [ar.html]`, `node tests/check_day2.js [output folder]`, `node tests/check_day3.js [output folder]`, `node tests/check_day4.js [output folder]`, `node tests/check_day5.js [output folder]`, `node tests/check_day6.js [output folder]`, `node tests/check_day7.js [output folder] [live|learn|case|phone]`, `node tests/check_day8.js [output folder] [watch|try|learn|case|phone]`, `node tests/check_day9.js [output folder] [watch|try|hard|ai|learn|case|phone]`, `node tests/check_day10.js [output folder] [watch|plan|neck|slim|false|ai|show|learn|case|phone]`, `node tests/check_day11.js [output folder] [watch|calc|rules|ai|show|learn|case|phone]`, `node tests/check_day12.js [output folder] [watch|calc|rules|ai|show|learn|case|phone]`, `node tests/check_ai_room.js [output folder] [watch|try|exam|phone]` (need Playwright)
+## Start
 
-## Third-party simulators
+1. Download this repository: the green **Code** button, then **Download ZIP**. Unzip it.
+2. Open `index.html` in a browser. There is nothing to install.
 
-| Simulator | Licence | Status |
+Each page is one HTML file. Your answers stay in your own browser.
+
+## What is ready
+
+12 of 42 planned days, in folders `day1-simulator` to `day12-simulator`. Each has six cases and a notebook that brings mistakes back after 1, 3, 7 and 14 days.
+
+| Day | Topic | What you do |
 |---|---|---|
-| SimTIVA | GPL-3.0 | Page loads. Contacts an analytics service |
-| Patient-Monitor | AGPL-3.0 | Display loads. Remote control uses the public relay ntfy.sh |
-| Open Vent Sim | MIT | Not run. Needs a Node build |
-| AReS | MIT | Not run. Needs Python packages |
+| 1 | The machine and its failures | Learn 16 parts, check the machine, handle five failures |
+| 2 | Gas supply and vaporisers | Work out how long a cylinder lasts, fill a vaporiser with the wrong agent |
+| 3 | Breathing circuit | Switch on faults and watch the CO2 trace change |
+| 4 | Capnography and pulse oximetry | Read eleven moving waves |
+| 5 | ECG and blood pressure | Read twelve patterns, set the transducer, damping and cuff |
+| 6 | Airway assessment | Examine a 3D mouth and neck, see how often bedside tests miss |
+| 7 | Mask ventilation | Tilt, lift and squeeze, and see where the oxygen goes |
+| 8 | Supraglottic airways | Place a laryngeal mask, seen from inside |
+| 9 | Intubation and confirmation | Pass the tube, then prove where it is |
+| 10 | Failed intubation, front-of-neck access | Go from Plan A to Plan D against the clock |
+| 11 | Oxygen cascade | Follow oxygen from the room to the inside of a cell |
+| 12 | Preoxygenation | Fill the lung with oxygen, stop the breathing, watch the time |
 
-## Still open
+![Day 12, preoxygenation: a 3D model of air sacs inside a lung, with end-tidal oxygen, saturation and safe apnoea time beside it](docs/day12.jpg)
 
-- The original `nafas-anesthesia` package has not been supplied, so it is not here. `anesthesia-or-trainer` is an interim replacement.
-- Clinical sources for Days 1 to 8 were checked through search excerpts, not full text. For Day 9, eight sources were read in full. For Day 10, the official 2025 action cards and three papers were read in full, but not the full 2025 guideline paper. For Day 11, one short paper was read in full; the others were searched for the facts used, and the Everest, low haemoglobin and capillary time figures come from abstracts and search excerpts. For Day 12, three papers and one teaching page were read in full, and the preoxygenation sections of the 2025 obesity guideline; the obesity, head-up and pregnancy times come from abstracts, and the model's own times are tabulated against the published ones in `day12.md`. Each day note says what was not confirmed.
-- The AI room and the Day 8 to Day 12 AI consultants were tested with a stand-in for the AI. The quality of its real answers and marks has not been reviewed.
-- Training progress is stored in `~/.anesthesia-trainer/progress.json`, outside this repository.
+- **AI training room** (`ai-room/`): a demonstration, an AI consultant beside you, and an AI oral exam.
+- **Chat trainer** (`.claude/skills/anesthesia-or-trainer/`): open this repository in Claude Code and type "Start Day 1".
+- **Project overview** (`project-overview/`): what is built, and a proposed six-month plan.
+- **Next:** Day 13, dead space and shunt. The full list is in the [curriculum](.claude/skills/anesthesia-or-trainer/references/curriculum.md).
+
+The AI consultant and AI exam need a copy of the page hosted on claude.ai, and use the viewer's own Claude account. Everything else works from the downloaded files.
+
+## You can help
+
+**Doctors:** no coding is needed. Tell us what is wrong, or answer the nine questions in `consultant-review/index.html`. **Residents:** try a day and say what confused you. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## What has not been checked
+
+- No human anesthesia consultant has reviewed the content. `reviews/` holds an AI review of Days 1 to 8.
+- Sources for Days 1 to 8 were checked through search excerpts, not full text. For Days 9 to 12, some papers were read in full and others only as abstracts.
+- The simulators are teaching models, not validated ones. They are not for predicting what a real patient will do.
+- The AI consultants were tested with a stand-in, so the quality of real AI answers has not been reviewed.
+- The Arabic text has not been reviewed line by line.
+
+Each [day note](.claude/skills/anesthesia-or-trainer/references/) lists its sources, what its model cannot show, and what was not confirmed.
+
+## How it was made
+
+Claude, an AI, wrote most of the code, lessons and Arabic text under the direction of the repository's owner. Equipment pictures are AI-generated. Patients and organs in Days 6 to 12 are computer-generated 3D models, not photographs.
+
+## Tests
+
+The commands are in [CONTRIBUTING.md](CONTRIBUTING.md#tests). `AGENTS.md` has the rules for AI assistants.
+
+## License
+
+[MIT](LICENSE) for this project's own work. The three third-party skills keep their own licenses, listed in [THIRD_PARTY.md](THIRD_PARTY.md).

@@ -53,4 +53,4 @@ Checked on 2026-12-27 through search excerpts, not full text. Standard teaching 
 
 ## Day 8 web page
 
-The learner's private page: https://claude.ai/artifact/PEN327GfXBEEaxt9q5kvmK (slug `b406aec4-fdaf-4dce-8afe-f5a43d8dbff6`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: folded epiglottis, high cuff pressure, leak in laparoscopy, bowel obstruction, stomach fluid in the drain, mask working after failed intubation.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/PEN327GfXBEEaxt9q5kvmK (slug `b406aec4-fdaf-4dce-8afe-f5a43d8dbff6`). Its database collection `errors` holds misses, stage and due for cases `c1` to `c6`: folded epiglottis, high cuff pressure, leak in laparoscopy, bowel obstruction, stomach fluid in the drain, mask working after failed intubation.

@@ -48,4 +48,4 @@ These were checked on 2026-12-24 through search excerpts, not full text. Read th
 
 ## Day 1 web simulator
 
-The learner's private page: https://claude.ai/artifact/NDGM49DcUbUSiFNR6PFpUX (slug `abc64b54-b59f-4cba-a48d-2dc6a657f008`). Its database collection `errors` holds the web notebook: question, lesson, misses, stage, due. Read it with the artifact database tools before planning a review. Document ids starting `p-` are machine parts, `f1` to `f5` are the faults in the table above.
+A hosted copy that opens only for its owner: https://claude.ai/artifact/NDGM49DcUbUSiFNR6PFpUX (slug `abc64b54-b59f-4cba-a48d-2dc6a657f008`). Its database collection `errors` holds the web notebook: question, lesson, misses, stage, due. Read it with the artifact database tools before planning a review. Document ids starting `p-` are machine parts, `f1` to `f5` are the faults in the table above.
