@@ -50,6 +50,7 @@ These need Python 3 with PyYAML, and Node with Playwright and its Chromium brows
 | Day 9 | `node tests/check_day9.js out [watch\|try\|hard\|ai\|learn\|case\|phone]` |
 | Day 10 | `node tests/check_day10.js out [watch\|plan\|neck\|slim\|false\|ai\|show\|learn\|case\|phone]` |
 | Days 11 and 12 | `node tests/check_day11.js out [watch\|calc\|rules\|ai\|show\|learn\|case\|phone]` |
+| Day 13 | `node tests/check_day13.js out [watch\|calc\|rules\|sums\|ai\|show\|learn\|case\|phone]` |
 | AI room | `node tests/check_ai_room.js out [watch\|try\|exam\|phone]` |
 
 The word in brackets runs one part. Leave it out to run all of them.

@@ -8,9 +8,10 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent.parent
 refs = root / '.claude/skills/anesthesia-or-trainer/references'
-pages = {'ai-room/index.html': range(1, 13), 'day8-simulator/index.html': [8],
+pages = {'ai-room/index.html': range(1, 14), 'day8-simulator/index.html': [8],
          'day9-simulator/index.html': [9], 'day10-simulator/index.html': [10],
-         'day11-simulator/index.html': [11], 'day12-simulator/index.html': [12]}
+         'day11-simulator/index.html': [11], 'day12-simulator/index.html': [12],
+         'day13-simulator/index.html': [13]}
 
 
 def note(day):

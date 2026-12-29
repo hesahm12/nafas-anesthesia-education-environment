@@ -15,7 +15,7 @@ Each page is one HTML file. Your answers stay in your own browser.
 
 ## What is ready
 
-12 of 42 planned days, in folders `day1-simulator` to `day12-simulator`. Each has six cases and a notebook that brings mistakes back after 1, 3, 7 and 14 days.
+13 of 42 planned days, in folders `day1-simulator` to `day13-simulator`. Each has six cases and a notebook that brings mistakes back after 1, 3, 7 and 14 days.
 
 | Day | Topic | What you do |
 |---|---|---|
@@ -31,13 +31,14 @@ Each page is one HTML file. Your answers stay in your own browser.
 | 10 | Failed intubation, front-of-neck access | Go from Plan A to Plan D against the clock |
 | 11 | Oxygen cascade | Follow oxygen from the room to the inside of a cell |
 | 12 | Preoxygenation | Fill the lung with oxygen, stop the breathing, watch the time |
+| 13 | Dead space and shunt | Block the air, then block the blood, and see which number moves |
 
-![Day 12, preoxygenation: a 3D model of air sacs inside a lung, with end-tidal oxygen, saturation and safe apnoea time beside it](docs/day12.jpg)
+![Day 13, dead space and shunt: three lung units cut open in 3D, one with its airway plugged and one with its artery clotted, with PaO2, saturation, PaCO2, end-tidal CO2 and the gap between them beside it](docs/day13.jpg)
 
 - **AI training room** (`ai-room/`): a demonstration, an AI consultant beside you, and an AI oral exam.
 - **Chat trainer** (`.claude/skills/anesthesia-or-trainer/`): open this repository in Claude Code and type "Start Day 1".
 - **Project overview** (`project-overview/`): what is built, and a proposed six-month plan.
-- **Next:** Day 13, dead space and shunt. The full list is in the [curriculum](.claude/skills/anesthesia-or-trainer/references/curriculum.md).
+- **Next:** Day 14, ventilator modes. The full list is in the [curriculum](.claude/skills/anesthesia-or-trainer/references/curriculum.md).
 
 The AI consultant and AI exam need a copy of the page hosted on claude.ai, and use the viewer's own Claude account. Everything else works from the downloaded files.
 
@@ -48,7 +49,7 @@ The AI consultant and AI exam need a copy of the page hosted on claude.ai, and u
 ## What has not been checked
 
 - No human anesthesia consultant has reviewed the content. `reviews/` holds an AI review of Days 1 to 8.
-- Sources for Days 1 to 8 were checked through search excerpts, not full text. For Days 9 to 12, some papers were read in full and others only as abstracts.
+- Sources for Days 1 to 8 were checked through search excerpts, not full text. For Days 9 to 13, some papers were read in full and others only as abstracts.
 - The simulators are teaching models, not validated ones. They are not for predicting what a real patient will do.
 - The AI consultants were tested with a stand-in, so the quality of real AI answers has not been reviewed.
 - The Arabic text has not been reviewed line by line.
@@ -57,7 +58,7 @@ Each [day note](.claude/skills/anesthesia-or-trainer/references/) lists its sour
 
 ## How it was made
 
-Claude, an AI, wrote most of the code, lessons and Arabic text under the direction of the repository's owner. Equipment pictures are AI-generated. Patients and organs in Days 6 to 12 are computer-generated 3D models, not photographs.
+Claude, an AI, wrote most of the code, lessons and Arabic text under the direction of the repository's owner. Equipment pictures are AI-generated. Patients and organs in Days 6 to 13 are computer-generated 3D models, not photographs.
 
 ## Tests
 
